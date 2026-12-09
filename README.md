@@ -56,7 +56,7 @@ pip install numpy pandas matplotlib imageio pillow
 
 Kiểm tra: `python --version` (phải ≥ 3.9) và `python -c "import pandas, matplotlib"` không báo lỗi.
 
-> Luôn chạy lệnh **từ thư mục gốc `dynpath/`** (nơi có `tests.py`) để Python tìm thấy gói `dynpath`.
+> Luôn chạy lệnh **từ thư mục gốc repository** (nơi có `tests.py`) để Python tìm thấy gói `dynpath`.
 
 ---
 
@@ -130,7 +130,7 @@ và sẽ không còn đối chiếu được với báo cáo.
 ```
 dynpath/
 ├── dynpath/                    # thư viện thuật toán (chỉ dùng thư viện chuẩn)
-│   ├── grid.py                 # lưới 2D, heuristic, sinh bản đồ, đọc .map MovingAI
+��   ├── grid.py                 # lưới 2D, heuristic, sinh bản đồ, đọc .map MovingAI
 │   ├── astar.py                # A*, Dijkstra, Greedy, Weighted A*, dijkstra_map
 │   ├── spacetime.py            # A* không-thời-gian (ST-A*), vật cản tuần tra, baseline  [Mức 2]
 │   ├── dynamic_env.py          # môi trường động, tầm nhìn giới hạn                         [Mức 3]
@@ -404,8 +404,8 @@ g = Grid(3, 3, blocked=[bool(x) for row in m for x in row])
 | `ModuleNotFoundError: No module named 'pandas'` (hoặc matplotlib, imageio) | Chưa cài thư viện: `pip install numpy pandas matplotlib imageio pillow`; kiểm tra đã kích hoạt môi trường ảo. |
 | `make_figures.py` báo không tìm thấy `results/level1_raw.csv` | Chưa chạy thí nghiệm: `python experiments.py` trước. |
 | Hình có chữ tiếng Việt bị ô vuông | Cài font hỗ trợ tiếng Việt (DejaVu Sans, Arial, Segoe UI) hoặc đổi `font.family` trong `make_figures.py`. |
-| Thời gian ms khác với báo cáo | Bình thường: ms phụ thuộc máy (dao động ~±10% giữa các lần chạy). Số nút mở rộng, chi phí và tỉ lệ thì giống hệt khi dùng cùng seed. |
-| Mức 3 chạy rất chậm | Giảm số lượt (`--quick`) hoặc kích thước bản đồ; replan mỗi tick là cấu hình tốn nhất. |
+| Thời gian ms khác với báo cáo | Bình thường: ms phụ thuộc máy (có thể dao động giữa các lần chạy). Số nút mở rộng, chi phí và tỉ lệ thì giống hệt khi dùng cùng seed. |
+| Mức 3 chạy rất chậm | Giảm số lư���t (`--quick`) hoặc kích thước bản đồ; replan mỗi tick là cấu hình tốn nhất. |
 | `AssertionError` khi chạy `tests.py` | Thuật toán bị sửa sai. Dòng báo lỗi chỉ ra kiểm thử nào; xem mục 3.6 của báo cáo về các lỗi hay gặp (sai số khoá số thực, g cũ ở ô bị chặn, ô đích bị chiếm). |
 | `LPAStar`/`DStarLite` cho kết quả sai sau khi đổi bản đồ | Phải **sửa `grid.b` trước**, rồi mới gọi `cells_changed([...])` với đúng các ô đã đổi. |
 | `st_astar` không tìm thấy đường | Vật cản chặn kín trong `horizon` tick, hoặc Start/Goal bị chiếm ở `t = 0`; tăng `horizon` hoặc đổi cặp Start–Goal. |
@@ -426,3 +426,10 @@ g = Grid(3, 3, blocked=[bool(x) for row in m for x in row])
 * Koenig, Likhachev (2002) - D* Lite. Koenig, Likhachev, Furcy (2004) - Lifelong Planning A*.
 * Silver (2005) - Cooperative Pathfinding (A* không-thời-gian).
 * Sturtevant (2012) - Benchmarks for grid-based pathfinding (MovingAI).
+
+
+### Kiểm thử và đo hiệu năng sau tối ưu
+
+Trên Windows, dùng `python -X utf8 tests.py` để tránh lỗi mã hóa console. Cài thư viện báo cáo bằng `python -m pip install -r requirements.txt`.
+
+Chạy `python -X utf8 benchmark_core.py --profile` để đo A*, LPA*, D* Lite trên cùng chuỗi thay đổi xác định trước. Xem [OPTIMIZATION_REPORT.md](OPTIMIZATION_REPORT.md) về phạm vi và giới hạn phép đo.

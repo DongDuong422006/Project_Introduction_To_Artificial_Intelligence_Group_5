@@ -246,7 +246,7 @@ def export_inc():
 
 
 data = dict(l1=export_l1(), l2=export_l2(), l3=export_l3(), inc=export_inc(),
-            meta=dict(l1=2250, l2=810, l3=900, inc=69))
+            meta=dict(l1=2250, l2=810, l3=900, inc=len(pd.read_csv('results/incremental.csv'))))
 tpl = open("web/template.html", encoding="utf-8").read()
 html = tpl.replace("/*__DATA__*/null", json.dumps(data, separators=(",", ":"), ensure_ascii=False))
 open("web/index.html", "w", encoding="utf-8").write(html)

@@ -23,6 +23,24 @@ DIRS4 = [(-1, 0), (1, 0), (0, -1), (0, 1)]
 DIAGS = [(-1, -1), (-1, 1), (1, -1), (1, 1)]
 
 
+from functools import lru_cache
+
+
+@lru_cache(maxsize=2)
+def _geometry(h, w):
+    """Immutable adjacency shared by grids with identical dimensions."""
+    result = []
+    for u in range(h * w):
+        r, c = divmod(u, w)
+        cardinal = tuple((r+dr)*w+c+dc for dr, dc in DIRS4
+                         if 0 <= r+dr < h and 0 <= c+dc < w)
+        diagonal = tuple(((r+dr)*w+c+dc, r*w+c+dc, (r+dr)*w+c)
+                         for dr, dc in DIAGS
+                         if 0 <= r+dr < h and 0 <= c+dc < w)
+        result.append((cardinal, diagonal))
+    return tuple(result)
+
+
 class Grid:
     def __init__(self, h, w, blocked=None, diagonal=True, diag_cost=SQRT2):
         self.h, self.w = h, w
@@ -30,6 +48,7 @@ class Grid:
         self.b = list(blocked) if blocked is not None else [False] * (h * w)
         self.diagonal = diagonal
         self.diag_cost = diag_cost
+        self._geometry = _geometry(h, w)
 
     # ---------- tiện ích toạ độ ----------
     def idx(self, r, c):
@@ -46,27 +65,31 @@ class Grid:
 
     # ---------- đồ thị ----------
     def neighbors(self, u):
-        """Trả về [(v, cost)] các ô kề đi được từ u. Ô bị chặn không có cạnh nào."""
-        b, w, h = self.b, self.w, self.h
+        """Return legal edges; cache geometry only, never obstacle state."""
+        b = self.b
         if b[u]:
             return []
-        r, c = divmod(u, w)
-        out = []
-        for dr, dc in DIRS4:
-            nr, nc = r + dr, c + dc
-            if 0 <= nr < h and 0 <= nc < w:
-                v = nr * w + nc
-                if not b[v]:
-                    out.append((v, 1.0))
+        edges = self._geometry[u]
+        out = [(v, 1.0) for v in edges[0] if not b[v]]
         if self.diagonal:
-            for dr, dc in DIAGS:
-                nr, nc = r + dr, c + dc
-                if 0 <= nr < h and 0 <= nc < w:
-                    v = nr * w + nc
-                    # không cắt góc: hai ô vai phải trống
-                    if not b[v] and not b[r * w + nc] and not b[nr * w + c]:
-                        out.append((v, self.diag_cost))
+            out.extend((v, self.diag_cost) for v, a, c in edges[1]
+                       if not b[v] and not b[a] and not b[c])
         return out
+
+    def is_valid_move(self, u, v):
+        """Check a single edge, including diagonal shoulder cells."""
+        if not (0 <= u < self.n and 0 <= v < self.n):
+            return False
+        b, w = self.b, self.w
+        if b[u] or b[v]:
+            return False
+        ur, uc = divmod(u, w)
+        vr, vc = divmod(v, w)
+        dr, dc = abs(ur - vr), abs(uc - vc)
+        if dr + dc == 1:
+            return True
+        return (self.diagonal and dr == dc == 1
+                and not b[ur * w + vc] and not b[vr * w + uc])
 
     def cost(self, u, v):
         ur, uc = divmod(u, self.w)

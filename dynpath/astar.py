@@ -41,6 +41,8 @@ def astar(grid, start, goal, heuristic="octile", weight=1.0, greedy=False):
     hoặc Weighted A*)."""
     t0 = time.perf_counter()
     H = grid.heuristic(heuristic)
+    if not (0 <= start < grid.n and 0 <= goal < grid.n) or grid.b[start] or grid.b[goal]:
+        return SearchResult([], INF, 0, 0, time.perf_counter() - t0)
     g = {start: 0.0}
     parent = {start: None}
     h0 = H(start, goal)
