@@ -155,13 +155,15 @@ def incremental(quick, hook=None):
                         ref = astar(ga, s, t)
                         if ref.found:
                             break
-                    else:
-                        for u in prev: ga.b[u] = base.b[u]
+                        # Roll back rejected candidate before retrying.
                         for u in new: ga.b[u] = base.b[u]
+                    else:
+                        for u in prev: ga.b[u] = True
                         continue
                     changed = list(set(prev) | set(new))
                     for u in changed:
                         gl.b[u] = ga.b[u]; gd.b[u] = ga.b[u]
+                    assert ga.b == gl.b == gd.b, "Benchmark grids diverged"
                     if hook:
                         lpa.trace.clear(); dsl.trace.clear()
                     t0 = time.perf_counter(); lpa.cells_changed(changed)

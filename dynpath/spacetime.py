@@ -91,9 +91,11 @@ def st_astar(grid, start, goal, schedule, h_map=None, t_max=None):
     (ô lặp lại nghĩa là robot đứng chờ)."""
     t0 = time.perf_counter()
     T = schedule.T if t_max is None else min(t_max, schedule.T)
+    if not (0 <= start < grid.n and 0 <= goal < grid.n) or grid.b[start] or grid.b[goal] or start in schedule.occ[0]:
+        return SearchResult([], math.inf, 0, 0, time.perf_counter() - t0)
     if h_map is None:
         h_map = dijkstra_map(grid, goal)
-    if start != goal and h_map[start] == math.inf:
+    if h_map[start] > T:
         return SearchResult([], math.inf, 0, 0, time.perf_counter() - t0)
     s0 = (start, 0)
     parent = {s0: None}
@@ -117,7 +119,7 @@ def st_astar(grid, start, goal, schedule, h_map=None, t_max=None):
         for v in cand:
             if (v, t + 1) in parent or schedule.collides(u, v, t):
                 continue
-            if h_map[v] == math.inf:
+            if t + 1 + h_map[v] > T:
                 continue
             parent[(v, t + 1)] = (u, t)
             heapq.heappush(open_list, (t + 1 + h_map[v], t + 1, v))

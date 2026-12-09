@@ -33,7 +33,12 @@ class AStarLazyAgent:
         self.path, self.i = res.path, 0
 
     def decide(self, pos, changed):
-        blocked = (not self.path) or any(self.belief.b[c] for c in self.path[self.i:])
+        # Validate edges as well as vertices: a new obstacle beside a diagonal
+        # invalidates that edge even when neither endpoint is blocked.
+        blocked = not self.path or any(
+            not self.belief.is_valid_move(u, v)
+            for u, v in zip(self.path[self.i:], self.path[self.i + 1:])
+        )
         if blocked:
             self._plan(pos)
         if len(self.path) < 2 or self.i + 1 >= len(self.path):

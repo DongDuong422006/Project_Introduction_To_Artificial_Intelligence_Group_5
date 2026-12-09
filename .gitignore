@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+.venv/
+*_core.json
+*_profile.txt
