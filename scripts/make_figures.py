@@ -1,4 +1,4 @@
-"""make_figures.py - Vẽ toàn bộ hình cho báo cáo từ results/*.csv:  python make_figures.py"""
+"""make_figures.py - Vẽ toàn bộ hình cho báo cáo từ results/*.csv:  python -m scripts.make_figures"""
 import math, random
 import numpy as np, pandas as pd
 import matplotlib

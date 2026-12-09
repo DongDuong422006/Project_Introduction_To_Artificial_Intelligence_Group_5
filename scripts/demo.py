@@ -2,10 +2,10 @@
 demo.py - Xem robot chạy trên bản đồ có vật cản động.
 
 Ví dụ:
-    python demo.py                                  # lưu demo.gif (D* Lite, bản đồ phòng)
-    python demo.py --show                           # mở cửa sổ xem trực tiếp (cần màn hình)
-    python demo.py --agent astar_every --map maze   # đổi thuật toán / bản đồ
-    python demo.py --movers 30 --radius 3 --seed 7  # nhiều vật cản hơn, tầm nhìn hẹp hơn
+    python -m scripts.demo                                  # lưu demo.gif (D* Lite, bản đồ phòng)
+    python -m scripts.demo --show                           # mở cửa sổ xem trực tiếp (cần màn hình)
+    python -m scripts.demo --agent astar_every --map maze   # đổi thuật toán / bản đồ
+    python -m scripts.demo --movers 30 --radius 3 --seed 7  # nhiều vật cản hơn, tầm nhìn hẹp hơn
 
 Chú giải: ô đen = tường | ô đỏ = vật cản động | chấm xanh lá = robot |
           sao vàng = đích | đường xanh dương = quỹ đạo đã đi | khung xanh lá nét đứt = tầm nhìn

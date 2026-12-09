@@ -1,4 +1,4 @@
-"""Reproducible microbenchmark (stdlib only). Run python -X utf8 benchmark_core.py."""
+"""Reproducible microbenchmark (stdlib only). Run python -X utf8 -m benchmarks.benchmark_core."""
 import argparse
 import cProfile
 import json

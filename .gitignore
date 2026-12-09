@@ -3,3 +3,5 @@ __pycache__/
 .venv/
 *_core.json
 *_profile.txt
+.ipynb_checkpoints/
+.pytest_cache/
