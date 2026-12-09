@@ -12,8 +12,8 @@ Bốn phần của trang, mỗi phần được đối chiếu với CSV của b
   Tăng dần (LPA*, D* Lite)  <-> results/incremental.csv (nút mở rộng trung bình trên TOÀN BỘ các đợt)
 Chỉ cần một con số lệch là script dừng và không ghi file. Thời gian (ms) lấy từ CSV vì phụ thuộc máy.
 
-Chạy:  python experiments.py         (tạo đủ 4 file CSV, bản đầy đủ, không --quick)
-       python export_web.py          (ghi web/index.html)
+Chạy:  python -m experiments         (tạo đủ 4 file CSV, bản đầy đủ, không --quick)
+       python -m scripts.export_web          (ghi web/index.html)
 """
 import json, math, random, sys
 import pandas as pd
@@ -32,7 +32,7 @@ N_BATCH = 5     # Tăng dần: số đợt thay đổi đầu tiên xuất cho m
 def need(path, rows):
     df = pd.read_csv(path)
     if len(df) != rows:
-        sys.exit(f"{path} phải là bản chạy ĐẦY ĐỦ ({rows} dòng, hiện {len(df)}). Chạy: python experiments.py")
+        sys.exit(f"{path} phải là bản chạy ĐẦY ĐỦ ({rows} dòng, hiện {len(df)}). Chạy: python -m experiments")
     return df
 
 
@@ -203,7 +203,7 @@ REG = {"gần start": "gần Start", "gần goal": "gần Goal", "ngẫu nhiên"
 def export_inc():
     df = pd.read_csv("results/incremental.csv")
     if int(df.batches.max()) != 30:
-        sys.exit("results/incremental.csv phải là bản chạy đầy đủ (30 đợt/cấu hình). Chạy: python experiments.py --level inc")
+        sys.exit("results/incremental.csv phải là bản chạy đầy đủ (30 đợt/cấu hình). Chạy: python -m experiments --level inc")
     cfgs, cur, sums = [], {}, {}
 
     def hook(ev, d):
@@ -245,10 +245,15 @@ def export_inc():
     return dict(algos=INC, cfgs=cfgs)
 
 
-data = dict(l1=export_l1(), l2=export_l2(), l3=export_l3(), inc=export_inc(),
-            meta=dict(l1=2250, l2=810, l3=900, inc=len(pd.read_csv('results/incremental.csv'))))
-tpl = open("web/template.html", encoding="utf-8").read()
-html = tpl.replace("/*__DATA__*/null", json.dumps(data, separators=(",", ":"), ensure_ascii=False))
-open("web/index.html", "w", encoding="utf-8").write(html)
-print("Đã đối chiếu với CSV: Mức 1, Mức 2, Mức 3 và tăng dần đều KHỚP 100%.")
-print(f"Ghi web/index.html ({len(html)/1e6:.2f} MB)")
+
+def main():
+    data = dict(l1=export_l1(), l2=export_l2(), l3=export_l3(), inc=export_inc(),
+                meta=dict(l1=2250, l2=810, l3=900, inc=len(pd.read_csv('results/incremental.csv'))))
+    tpl = open("web/template.html", encoding="utf-8").read()
+    html = tpl.replace("/*__DATA__*/null", json.dumps(data, separators=(",", ":"), ensure_ascii=False))
+    open("web/index.html", "w", encoding="utf-8").write(html)
+    print("Đã đối chiếu với CSV: Mức 1, Mức 2, Mức 3 và tăng dần đều KHỚP 100%.")
+    print(f"Ghi web/index.html ({len(html)/1e6:.2f} MB)")
+
+if __name__ == "__main__":
+    main()

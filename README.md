@@ -26,15 +26,15 @@ thí nghiệm sinh số liệu + hình cho báo cáo.
 
 ## 1. Yêu cầu và cài đặt
 
-**Yêu cầu:** Python 3.9 trở lên (đã chạy thử trên 3.12). Phần lõi thuật toán (`dynpath/`) và `tests.py`
+**Yêu cầu:** Python 3.9 trở lên (đã chạy thử trên 3.12). Phần lõi thuật toán (`dynpath/`) và `tests/`
 **chỉ dùng thư viện chuẩn của Python**, không cần cài gì thêm. Các thư viện bên ngoài chỉ cần khi chạy
 thí nghiệm và vẽ hình:
 
 | Thư viện | Dùng cho |
 |---|---|
-| `pandas` | `experiments.py` (tổng hợp, xuất CSV), `make_figures.py` |
-| `numpy`, `matplotlib` | `make_figures.py` (vẽ hình) |
-| `imageio`, `pillow` | `make_figures.py` (xuất ảnh động GIF) |
+| `pandas` | `experiments/` (tổng hợp, xuất CSV), `scripts/make_figures.py` |
+| `numpy`, `matplotlib` | `scripts/make_figures.py` (vẽ hình) |
+| `imageio`, `pillow` | `scripts/make_figures.py` (xuất ảnh động GIF) |
 
 ### Cài đặt (khuyến nghị dùng môi trường ảo)
 
@@ -56,25 +56,25 @@ pip install numpy pandas matplotlib imageio pillow
 
 Kiểm tra: `python --version` (phải ≥ 3.9) và `python -c "import pandas, matplotlib"` không báo lỗi.
 
-> Luôn chạy lệnh **từ thư mục gốc repository** (nơi có `tests.py`) để Python tìm thấy gói `dynpath`.
+> Luôn chạy lệnh **từ thư mục gốc repository** (nơi có dynpath/) để Python tìm thấy gói `dynpath`.
 
 ---
 
 ## 2. Chạy nhanh trong 3 bước
 
 ```bash
-python tests.py          # 1) kiểm thử: phải in dòng cuối "TẤT CẢ KIỂM THỬ ĐẠT"
-python experiments.py    # 2) chạy thí nghiệm (khoảng 1 phút) -> results/*.csv
-python make_figures.py   # 3) vẽ hình -> figures/*.png và figures/demo_dstar_lite.gif
+python -m tests          # 1) kiểm thử: phải in dòng cuối "TẤT CẢ KIỂM THỬ ĐẠT"
+python -m experiments    # 2) chạy thí nghiệm (khoảng 1 phút) -> results/*.csv
+python -m scripts.make_figures   # 3) vẽ hình -> figures/*.png và figures/demo_dstar_lite.gif
 ```
 
-Chỉ muốn thử nhanh (khoảng 10 giây): `python experiments.py --quick`.
+Chỉ muốn thử nhanh: `python -m experiments --quick`. **Lưu ý:** lệnh này ghi đè CSV báo cáo; hãy chạy trong bản clone/worktree riêng.
 
 ### Xem robot chạy trên bản đồ (ảnh động)
 
 ```bash
-python demo.py            # tạo file demo.gif trong thư mục hiện tại (mở bằng trình duyệt hoặc trình xem ảnh)
-python demo.py --show     # mở cửa sổ xem trực tiếp (cần máy có màn hình)
+python -m scripts.demo            # tạo file demo.gif trong thư mục hiện tại (mở bằng trình duyệt hoặc trình xem ảnh)
+python -m scripts.demo --show     # mở cửa sổ xem trực tiếp (cần máy có màn hình)
 ```
 Cần đã cài `matplotlib`, `numpy`, `pillow` (xem mục 1). Chú giải: ô xám = tường, ô vuông đỏ = vật cản động,
 chấm xanh lá = robot, sao vàng = đích, đường xanh dương = quỹ đạo đã đi, khung xanh nét đứt = tầm nhìn.
@@ -82,9 +82,9 @@ Lệnh in ra kết quả một dòng: số tick, số bước, số lần chờ,
 
 Đổi kịch bản bằng tham số:
 ```bash
-python demo.py --agent astar_every --map maze         # đổi thuật toán (astar_lazy | astar_every | dstar_lite) và bản đồ
-python demo.py --movers 30 --radius 3 --seed 7        # nhiều vật cản, tầm nhìn hẹp; đổi --seed để có kịch bản khác
-python demo.py --map random-20 --size 64 --out a.gif  # chọn họ bản đồ, kích thước, tên file đầu ra
+python -m scripts.demo --agent astar_every --map maze         # đổi thuật toán (astar_lazy | astar_every | dstar_lite) và bản đồ
+python -m scripts.demo --movers 30 --radius 3 --seed 7        # nhiều vật cản, tầm nhìn hẹp; đổi --seed để có kịch bản khác
+python -m scripts.demo --map random-20 --size 64 --out a.gif  # chọn họ bản đồ, kích thước, tên file đầu ra
 ```
 Bản đồ hợp lệ: `random-10`, `random-20`, `random-30`, `rooms`, `maze`.
 
@@ -110,16 +110,16 @@ Tính năng của trang:
 * Ở Mức 2, lượt mà A\* replan không đến được đích cũng được phát lại (robot đi lòng vòng đến hết 200 tick).
 
 Vì sao khớp: trang **không tự cài lại thuật toán**; nó phát lại các lượt chạy do chính mã Python ghi lại.
-Khi xuất, `export_web.py` chạy lại thí nghiệm và đối chiếu với CSV (nút mở rộng, chi phí, va chạm, số lần chờ, số lần
+Khi xuất, `scripts/export_web.py` chạy lại thí nghiệm và đối chiếu với CSV (nút mở rộng, chi phí, va chạm, số lần chờ, số lần
 cập nhật... tuỳ phần); chỉ cần một con số lệch là dừng và không ghi file. Thời gian (ms) lấy thẳng từ CSV.
 
 Tạo lại trang web (cần các CSV của bản chạy ĐẦY ĐỦ, không phải `--quick`):
 ```bash
-python experiments.py               # nếu chưa có hoặc đã lỡ chạy --quick
-python export_web.py                # in "KHỚP 100%" rồi ghi web/index.html (khoảng 30 giây)
+python -m experiments               # nếu chưa có hoặc đã lỡ chạy --quick
+python -m scripts.export_web                # in "KHỚP 100%" rồi ghi web/index.html (khoảng 30 giây)
 ```
-`web/template.html` là khung giao diện; sửa giao diện ở đó rồi chạy lại `export_web.py`.
-Muốn nhiều kịch bản hơn, đổi `N_PAIR1`, `N_EP2`, `N_EP3`, `N_BATCH` ở đầu `export_web.py` (file sẽ to hơn).
+`web/template.html` là khung giao diện; sửa giao diện ở đó rồi chạy lại `scripts/export_web.py`.
+Muốn nhiều kịch bản hơn, đổi `N_PAIR1`, `N_EP2`, `N_EP3`, `N_BATCH` ở đầu `scripts/export_web.py` (file sẽ to hơn).
 Giới hạn: chỉ phát lại các cấu hình đã có trong thí nghiệm; không nhập tham số tuỳ ý, vì khi đó phải tự tính lại
 và sẽ không còn đối chiếu được với báo cáo.
 
@@ -137,12 +137,12 @@ dynpath/
 │   ├── lpa_star.py             # LPA*  (lập kế hoạch tăng dần, Start cố định)
 │   ├── dstar_lite.py           # D* Lite (lập kế hoạch tăng dần cho robot di động)
 │   └── agents.py               # 3 tác tử + vòng mô phỏng run_episode                       [Mức 3]
-├── demo.py                     # xem robot chạy (ảnh động demo.gif hoặc cửa sổ trực tiếp)
-├── export_web.py               # xuất trang web phát lại, có đối chiếu với results/level3_raw.csv
+├── scripts/                    # demo, xuất web, vẽ hình
+├── tests/                      # kiểm thử theo module
+├── experiments/                # thí nghiệm theo từng mức
+├── notebooks/                  # notebook tương tác
+├── docs/                       # kiến trúc và báo cáo tối ưu
 ├── web/                        # index.html (trang phát lại, mở trực tiếp) và template.html (khung giao diện)
-├── tests.py                    # bộ kiểm thử tính đúng đắn
-├── experiments.py              # chạy thí nghiệm -> results/
-├── make_figures.py             # vẽ hình -> figures/
 ├── results/                    # CSV kết quả (đã chạy sẵn, có thể sinh lại)
 ├── figures/                    # hình PNG + demo_dstar_lite.gif
 ├── benchmarks/                 # nơi đặt file .map của MovingAI
@@ -162,8 +162,8 @@ dynpath/
 
 ## 4. Hướng dẫn từng lệnh
 
-### 4.1 `python tests.py`
-Chạy 9 kiểm thử, mỗi kiểm thử in một dòng `OK ...`:
+### 4.1 `python -m tests`
+Chạy 11 nhóm kiểm thử (gồm regression và kiểm tra kiến trúc); các nhóm chức năng in một dòng `OK ...`:
 
 | Kiểm thử | Kiểm tra điều gì |
 |---|---|
@@ -179,15 +179,15 @@ Chạy 9 kiểm thử, mỗi kiểm thử in một dòng `OK ...`:
 
 Nếu một kiểm thử sai, chương trình dừng ở dòng `AssertionError` tương ứng.
 
-### 4.2 `python experiments.py`
+### 4.2 `python -m experiments`
 ```bash
-python experiments.py                     # toàn bộ (Mức 1, 2, tăng dần, 3)
-python experiments.py --quick             # rút gọn để thử nhanh
-python experiments.py --level 1           # chỉ Mức 1
-python experiments.py --level 2           # chỉ Mức 2
-python experiments.py --level inc         # chỉ thí nghiệm tăng dần (LPA*/D* Lite, Start cố định)
-python experiments.py --level 3           # chỉ Mức 3
-python experiments.py --level 1 --movingai benchmarks/den312d.map   # thêm bản đồ MovingAI vào Mức 1
+python -m experiments                     # toàn bộ (Mức 1, 2, tăng dần, 3)
+python -m experiments --quick             # rút gọn để thử nhanh
+python -m experiments --level 1           # chỉ Mức 1
+python -m experiments --level 2           # chỉ Mức 2
+python -m experiments --level inc         # chỉ thí nghiệm tăng dần (LPA*/D* Lite, Start cố định)
+python -m experiments --level 3           # chỉ Mức 3
+python -m experiments --level 1 --movingai benchmarks/den312d.map   # thêm bản đồ MovingAI vào Mức 1
 ```
 
 | Tham số | Ý nghĩa |
@@ -200,8 +200,8 @@ Mỗi thí nghiệm ghi một file CSV vào `results/` (xem [mục 7](#7-định
 một dòng `== ... xong`. Mọi thí nghiệm dùng **seed cố định** nên chạy lại cho đúng cùng số nút mở rộng
 và chi phí (chỉ cột thời gian ms thay đổi nhẹ theo máy).
 
-### 4.3 `python make_figures.py`
-Đọc `results/*.csv` (phải chạy `experiments.py` trước) rồi tạo trong `figures/`:
+### 4.3 `python -m scripts.make_figures`
+Đọc `results/*.csv` (phải chạy `experiments/` trước) rồi tạo trong `figures/`:
 
 | File | Nội dung |
 |---|---|
@@ -356,7 +356,7 @@ Bản đồ trong báo cáo là **bản đồ sinh** (mô phỏng ba họ random
 
 1. Vào <https://movingai.com/benchmarks/grids.html>, tải một bộ bản đồ (ví dụ *Dragon Age: Origins*) và giải nén.
 2. Chép các file `.map` (ví dụ `den312d.map`) vào thư mục `benchmarks/`.
-3. Chạy: `python experiments.py --level 1 --movingai benchmarks/den312d.map`
+3. Chạy: `python -m experiments --level 1 --movingai benchmarks/den312d.map`
    (có thể liệt kê nhiều file). Kết quả nằm trong `results/level1_*.csv` với cột `map` là tên file.
 
 Dùng trong code:
@@ -400,13 +400,13 @@ g = Grid(3, 3, blocked=[bool(x) for row in m for x in row])
 
 | Triệu chứng | Nguyên nhân và cách xử lý |
 |---|---|
-| `ModuleNotFoundError: No module named 'dynpath'` | Chạy lệnh ngoài thư mục gốc. `cd dynpath` rồi chạy lại, hoặc `export PYTHONPATH=.` (Windows: `set PYTHONPATH=.`). |
+| `ModuleNotFoundError: No module named 'dynpath'` | Chạy lệnh ngoài thư mục gốc repository. Chuyển về thư mục gốc rồi chạy lại, hoặc `export PYTHONPATH=.` (Windows: `set PYTHONPATH=.`). |
 | `ModuleNotFoundError: No module named 'pandas'` (hoặc matplotlib, imageio) | Chưa cài thư viện: `pip install numpy pandas matplotlib imageio pillow`; kiểm tra đã kích hoạt môi trường ảo. |
-| `make_figures.py` báo không tìm thấy `results/level1_raw.csv` | Chưa chạy thí nghiệm: `python experiments.py` trước. |
-| Hình có chữ tiếng Việt bị ô vuông | Cài font hỗ trợ tiếng Việt (DejaVu Sans, Arial, Segoe UI) hoặc đổi `font.family` trong `make_figures.py`. |
+| `scripts/make_figures.py` báo không tìm thấy `results/level1_raw.csv` | Chưa chạy thí nghiệm: `python -m experiments` trước. |
+| Hình có chữ tiếng Việt bị ô vuông | Cài font hỗ trợ tiếng Việt (DejaVu Sans, Arial, Segoe UI) hoặc đổi `font.family` trong `scripts/make_figures.py`. |
 | Thời gian ms khác với báo cáo | Bình thường: ms phụ thuộc máy (có thể dao động giữa các lần chạy). Số nút mở rộng, chi phí và tỉ lệ thì giống hệt khi dùng cùng seed. |
-| Mức 3 chạy rất chậm | Giảm số lư���t (`--quick`) hoặc kích thước bản đồ; replan mỗi tick là cấu hình tốn nhất. |
-| `AssertionError` khi chạy `tests.py` | Thuật toán bị sửa sai. Dòng báo lỗi chỉ ra kiểm thử nào; xem mục 3.6 của báo cáo về các lỗi hay gặp (sai số khoá số thực, g cũ ở ô bị chặn, ô đích bị chiếm). |
+| Mức 3 chạy rất chậm | Giảm số lượt (`--quick`) hoặc kích thước bản đồ; replan mỗi tick là cấu hình tốn nhất. |
+| `AssertionError` khi chạy `tests/` | Thuật toán bị sửa sai. Dòng báo lỗi chỉ ra kiểm thử nào; xem mục 3.6 của báo cáo về các lỗi hay gặp (sai số khoá số thực, g cũ ở ô bị chặn, ô đích bị chiếm). |
 | `LPAStar`/`DStarLite` cho kết quả sai sau khi đổi bản đồ | Phải **sửa `grid.b` trước**, rồi mới gọi `cells_changed([...])` với đúng các ô đã đổi. |
 | `st_astar` không tìm thấy đường | Vật cản chặn kín trong `horizon` tick, hoặc Start/Goal bị chiếm ở `t = 0`; tăng `horizon` hoặc đổi cặp Start–Goal. |
 
@@ -430,6 +430,12 @@ g = Grid(3, 3, blocked=[bool(x) for row in m for x in row])
 
 ### Kiểm thử và đo hiệu năng sau tối ưu
 
-Trên Windows, dùng `python -X utf8 tests.py` để tránh lỗi mã hóa console. Cài thư viện báo cáo bằng `python -m pip install -r requirements.txt`.
+Trên Windows, dùng `python -X utf8 -m tests` để tránh lỗi mã hóa console. Cài thư viện báo cáo bằng `python -m pip install -r requirements.txt`.
 
-Chạy `python -X utf8 benchmark_core.py --profile` để đo A*, LPA*, D* Lite trên cùng chuỗi thay đổi xác định trước. Xem [OPTIMIZATION_REPORT.md](OPTIMIZATION_REPORT.md) về phạm vi và giới hạn phép đo.
+Chạy `python -X utf8 -m benchmarks.benchmark_core --profile` để đo A*, LPA*, D* Lite trên cùng chuỗi thay đổi xác định trước. Xem [OPTIMIZATION_REPORT.md](docs/OPTIMIZATION_REPORT.md) về phạm vi và giới hạn phép đo.
+
+## Jupyter Notebook
+
+Cài dependencies: `python -m pip install -r requirements-notebook.txt`. Mở JupyterLab từ thư mục gốc bằng `python -m jupyterlab` và chạy notebooks/01_dynamic_pathfinding.ipynb từ đầu đến cuối. Notebook chỉ import engine, không ghi đè CSV. Xem [kiến trúc](docs/ARCHITECTURE.md).
+
+Chạy test: `python -X utf8 -m tests` hoặc cài requirements-dev.txt rồi `python -m pytest`.
