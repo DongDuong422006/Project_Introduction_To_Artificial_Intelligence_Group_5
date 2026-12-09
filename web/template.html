@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Phát lại lượt chạy: A*, ST-A*, LPA*, D* Lite (số liệu từ mã Python)</title>
+<style>
+:root{--bg:#eef1f4;--panel:#fff;--ink:#1c2733;--mut:#5d6b7a;--line:#d3dae1;--free:#fff;--wall:#2b3a4a;--obs:#e4572e;--rob:#12877a;--goal:#f2b134;--trk:#3066be;--acc:#3066be;--exp:#bcd7ec;--path:#e0731f}
+@media(prefers-color-scheme:dark){:root{--bg:#10161d;--panel:#18212b;--ink:#e6ecf2;--mut:#98a6b5;--line:#2c3947;--free:#1f2b37;--wall:#66798d;--trk:#6fa0ff;--acc:#6fa0ff;--exp:#2d4a66;--path:#ff9a4d}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Segoe UI",system-ui,sans-serif;padding:max(10px,env(safe-area-inset-top)) 12px 28px}
+h1{font-size:1.25rem;margin:10px 0 2px}p.sub{margin:0 0 10px;color:var(--mut);max-width:80ch}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 12px;max-width:1080px}
+.tabs button{flex:0 1 auto;padding:8px 14px}.tabs button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600}
+.wrap{display:grid;grid-template-columns:270px minmax(0,1fr);gap:14px;max-width:1080px}
+@media(max-width:780px){.wrap{grid-template-columns:1fr}}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:12px}
+label{display:block;font-weight:600;margin:10px 0 3px}label:first-child{margin-top:0}
+select{width:100%;padding:6px;border:1px solid var(--line);border-radius:4px;background:var(--free);color:var(--ink);font:inherit}
+input[type=range]{width:100%}
+.btns{display:flex;gap:6px;flex-wrap:wrap;margin-top:14px}
+button{flex:1;padding:8px 10px;border:1px solid var(--line);border-radius:4px;background:var(--free);color:var(--ink);font:inherit;cursor:pointer}
+button.p{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:1px}
+canvas{display:block;width:100%;max-width:672px;aspect-ratio:1;border:1px solid var(--line);border-radius:4px;background:var(--free)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin-top:10px}
+.stats div{border:1px solid var(--line);border-radius:4px;padding:6px 8px;background:var(--panel)}.stats b{display:block;font-size:1.15rem}.stats span{color:var(--mut);font-size:.82rem}
+.leg{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:10px;color:var(--mut);font-size:.85rem}.leg i{display:inline-block;width:11px;height:11px;margin-right:5px;vertical-align:-1px;border-radius:2px}
+#msg{margin-top:8px;font-weight:600;min-height:1.4em}
+h2{font-size:1rem;margin:18px 0 4px;max-width:1080px}
+.tw{overflow-x:auto;max-width:1080px}table{border-collapse:collapse;width:100%;font-size:.88rem;min-width:560px}th,td{border:1px solid var(--line);padding:4px 7px;text-align:right}th:first-child,td:first-child{text-align:left}th{background:var(--bg);font-weight:600}tr.cur td{background:color-mix(in srgb,var(--acc) 14%,transparent);font-weight:600}
+.note{color:var(--mut);font-size:.85rem;margin:6px 0;max-width:1080px}
+.multi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:1080px}
+@media(max-width:900px){.multi{grid-template-columns:1fr}}
+.multi figure{margin:0}.multi figcaption{font-weight:600;margin-bottom:4px}.multi canvas{max-width:100%}
+.mstat{font-size:.82rem;color:var(--mut);margin-top:4px;min-height:2.6em}
+#scrub{margin-top:8px;max-width:672px}
+.chk{display:flex;gap:8px;align-items:center;margin-top:14px;font-weight:600}.chk input{width:auto}
+</style></head><body>
+<h1>Phát lại lượt chạy từ mã Python của dự án</h1>
+<p class="sub">Mọi lượt chạy trong trang này do mã Python tạo ra và đã được đối chiếu từng con số với các file CSV của báo cáo. Trang chỉ phát lại, không tính lại thuật toán.</p>
+<div class="tabs" id="tabs" role="group" aria-label="Chọn mức thí nghiệm"></div>
+<p class="sub" id="desc"></p>
+<div class="wrap"><div class="panel"><div id="ctl"></div>
+<label for="speed">Tốc độ</label><input id="speed" type="range" min="1" max="30" value="12">
+<label class="chk"><input type="checkbox" id="cmp">Xem cạnh nhau 3 thuật toán</label>
+<div class="btns"><button class="p" id="run">Chạy</button><button id="step">1 bước</button><button id="reset">Làm lại</button></div>
+</div><div>
+<div id="single"><canvas id="cv" width="672" height="672" role="img" aria-label="Bản đồ và lượt chạy"></canvas>
+<div class="stats" id="stats"></div></div>
+<div id="multi" class="multi" hidden><figure><figcaption id="mn0"></figcaption><canvas id="m0" width="480" height="480" role="img" aria-label="Lượt chạy 1"></canvas><div class="mstat" id="mt0"></div></figure><figure><figcaption id="mn1"></figcaption><canvas id="m1" width="480" height="480" role="img" aria-label="Lượt chạy 2"></canvas><div class="mstat" id="mt1"></div></figure><figure><figcaption id="mn2"></figcaption><canvas id="m2" width="480" height="480" role="img" aria-label="Lượt chạy 3"></canvas><div class="mstat" id="mt2"></div></figure></div>
+<input id="scrub" type="range" min="0" max="0" value="0" aria-label="Tua theo thời gian">
+<div id="msg" aria-live="polite"></div>
+<div class="leg" id="leg"></div>
+<p class="note">Phím tắt: Space chạy hoặc tạm dừng, ←/→ lùi hoặc tiến một bước, Home về đầu. Địa chỉ trang tự ghi nhớ lựa chọn nên có thể gửi đúng đường link của kịch bản đang xem.</p>
+</div></div>
+<div id="tabs2"></div>
+<p class="note" id="foot"></p>
+<script>
+const D=/*__DATA__*/null;
+const $=id=>document.getElementById(id);let cv=$('cv'),cx=cv.getContext('2d');
+const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const f1=x=>x.toFixed(1),f2=x=>x.toFixed(2),pc=x=>(x*100).toFixed(1)+'%',nf=x=>Math.round(x).toLocaleString('vi');
+let M='l1',X=null,k=0,timer=null;
+function paint(w,walls,extra){const n=cv.width/w;cx.clearRect(0,0,cv.width,cv.height);cx.fillStyle=css('--wall');
+ for(let u=0;u<walls.length;u++)if(walls[u]==='1'||(extra&&extra.has(u)))cx.fillRect((u%w)*n,((u/w)|0)*n,n+.5,n+.5);return n}
+const cell=(w,n,u,c,i)=>{cx.fillStyle=c;cx.fillRect((u%w)*n+i,((u/w)|0)*n+i,n-2*i,n-2*i)};
+const dot=(w,n,u,c,r)=>{cx.fillStyle=c;cx.beginPath();cx.arc((u%w+.5)*n,(((u/w)|0)+.5)*n,r,0,7);cx.fill()};
+function line(w,n,a,c,lw){cx.strokeStyle=c;cx.lineWidth=lw;cx.beginPath();a.forEach((u,i)=>{const x=(u%w+.5)*n,y=(((u/w)|0)+.5)*n;i?cx.lineTo(x,y):cx.moveTo(x,y)});cx.stroke()}
+function tbl(head,rows,cur){return '<tr>'+head.map(h=>'<th>'+h+'</th>').join('')+'</tr>'+rows.map((r,i)=>'<tr'+(i===cur?' class="cur"':'')+'>'+r.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('')}
+const MODES={
+l1:{tab:'Mức 1: bản đồ tĩnh',desc:'Bản đồ không có vật cản động. Các nút A*, Dijkstra, Greedy… mở rộng theo đúng thứ tự do mã Python ghi lại, rồi đến đường đi tìm được.',
+ ctl:[['Loại bản đồ',()=>D.l1.maps.map(m=>m.label)],['Cặp Start–Goal',()=>[1,2,3].map(i=>'Cặp '+i)],['Thuật toán',()=>D.l1.algos]],
+ build(v,o){o=o||{};const cur=o.cur!==undefined?o.cur:v[2];const m=D.l1.maps[v[0]],c=m.cases[v[1]],r=c.runs[v[2]],E=r.exp.length,st=o.step||Math.max(1,Math.ceil(E/150)),F=Math.max(1,Math.ceil(E/st)),cnt=f=>Math.min(E,f*st),w=m.w;
+  return{frames:F,E:typeof E==='undefined'?0:E,
+   draw(f){const n=paint(w,m.walls);for(let i=0;i<cnt(f);i++)cell(w,n,r.exp[i],css('--exp'),0);if(f===F)line(w,n,r.path,css('--path'),3);cell(w,n,c.t,css('--goal'),n*.1);dot(w,n,c.s,css('--rob'),n*.45)},
+   stats:f=>[[nf(cnt(f)),'nút đã mở rộng'],[nf(E),'tổng nút mở rộng'],[f===F?f1(r.cost):'…','chi phí đường đi'],[f===F?f1((r.cost/c.opt-1)*100)+'%':'…','vượt chi phí tối ưu'],[r.ms.toFixed(2),'ms (Python)']],
+   msg:f=>f===F?'Xong. Vùng xanh nhạt là các nút đã mở rộng, đường cam là đường đi.':'',
+   tables:[['Cùng cặp Start–Goal này, 9 thuật toán',tbl(['Thuật toán','Nút mở rộng','Chi phí','Vượt tối ưu','Thời gian (ms)'],c.runs.map((q,i)=>[D.l1.algos[i],nf(q.expansions),f1(q.cost),f2((q.cost/c.opt-1)*100)+'%',q.ms.toFixed(2)]),cur)],
+    ['Trung bình '+m.agg[0].n+' cặp Start–Goal của loại bản đồ này (số liệu trong báo cáo)',tbl(['Thuật toán','Nút mở rộng TB','Vượt tối ưu TB','Tệ nhất','Thời gian TB (ms)'],m.agg.map((q,i)=>[D.l1.algos[i],nf(q.exp),f2(q.over)+'%',f1(q.worst)+'%',q.ms.toFixed(2)]),cur)]]}}},
+l2:{tab:'Mức 2: biết trước quỹ đạo',desc:'Các vật cản tuần tra đi qua lại theo lịch mà robot biết trước. Xem robot né (hoặc đâm vào) vật cản; vòng đỏ đánh dấu chỗ va chạm.',
+ ctl:[['Cấu hình',()=>D.l2.cfgs.map(c=>c.label)],['Kịch bản',()=>[1,2,3].map(i=>'Kịch bản '+i)],['Thuật toán',()=>D.l2.algos]],
+ build(v,o){o=o||{};const cur=o.cur!==undefined?o.cur:v[2];const c=D.l2.cfgs[v[0]],sc=c.scen[v[1]],K=['static','reactive','st'],r=sc.runs[K[v[2]]],w=sc.w,P=r.path,F=Math.max(P.length-1,0);
+  const colAt=f=>r.col.filter(t=>t+1<=f).length,waitAt=f=>{let q=0;for(let i=1;i<=f;i++)if(P[i]===P[i-1])q++;return q};
+  return{frames:F,E:typeof E==='undefined'?0:E,
+   draw(f){const n=paint(w,sc.walls);sc.obs[Math.min(f,sc.obs.length-1)].forEach(u=>cell(w,n,u,css('--obs'),1));
+    if(P.length)line(w,n,P.slice(0,f+1),css('--trk'),2.5);cell(w,n,sc.t,css('--goal'),n*.1);
+    r.col.filter(t=>t+1<=f).forEach(t=>{const u=P[t+1];cx.strokeStyle=css('--obs');cx.lineWidth=2.5;cx.beginPath();cx.arc((u%w+.5)*n,(((u/w)|0)+.5)*n,n*.75,0,7);cx.stroke()});
+    dot(w,n,P.length?P[f]:sc.s,css('--rob'),n*.4)},
+   stats:f=>[[f,'tick'],[colAt(f),'va chạm'],[waitAt(f),'lần chờ'],[r.found?F:'không đến','thời gian đến đích (tick)'],[nf(r.expansions),'nút mở rộng (cả lượt)']],
+   msg:f=>f<F?'':!r.found?'Không đến được đích trong 200 tick (có '+r.ncol+' va chạm).':(r.ncol?'Đến đích nhưng va chạm '+r.ncol+' lần.':'Đến đích, không va chạm.'),
+   tables:[['Cùng kịch bản này, 3 cách lập kế hoạch',tbl(['Thuật toán','Không va chạm','Va chạm','Thời gian (tick)','Cận dưới','Nút mở rộng','Thời gian chạy (ms)'],K.map((q,i)=>{const z=sc.runs[q];return[D.l2.algos[i],z.ok?'có':'không',z.ncol,z.time===null?'không đến':z.time,sc.lb,nf(z.expansions),z.ms.toFixed(2)]}),cur)],
+    ['Trung bình '+c.agg[0].n+' kịch bản của cấu hình này (số liệu trong báo cáo)',tbl(['Thuật toán','Đến đích không va chạm','Va chạm TB','Thời gian / cận dưới','Nút mở rộng TB','Thời gian chạy TB (ms)'],c.agg.map((q,i)=>[D.l2.algos[i],pc(q.ok),f2(q.col),f2(q.slow),nf(q.exp),q.ms.toFixed(2)]),cur)]]}}},
+l3:{tab:'Mức 3: chỉ thấy trong tầm nhìn',desc:'Robot chỉ thấy vật cản trong khung nét đứt và phải lập lại kế hoạch khi bản đồ thay đổi. Vật cản đỏ là vật cản đi ngẫu nhiên hoặc bật lên rồi biến mất.',
+ ctl:[['Cấu hình thí nghiệm',()=>D.l3.cfgs.map(c=>c.label)],['Kịch bản',()=>[1,2,3].map(i=>'Kịch bản '+i)],['Thuật toán',()=>D.l3.algos]],
+ build(v,o){o=o||{};const cur=o.cur!==undefined?o.cur:v[2];const c=D.l3.cfgs[v[0]],sc=c.scen[v[1]],K=D.l3.keys,r=sc.runs[K[v[2]]],w=sc.w,R=c.radius,F=r.ticks;
+  const costAt=f=>{let s=0;for(let i=1;i<=f;i++){const a=r.traj[i-1],b=r.traj[i];if(a!==b)s+=(((a/w)|0)===((b/w)|0)||a%w===b%w)?1:Math.SQRT2}return s},waitAt=f=>{let q=0;for(let i=1;i<=f;i++)if(r.traj[i]===r.traj[i-1])q++;return q};
+  return{frames:F,E:typeof E==='undefined'?0:E,
+   draw(f){const n=paint(w,sc.walls),pos=r.traj[f];r.dyn[f].forEach(u=>cell(w,n,u,css('--obs'),1));line(w,n,r.traj.slice(0,f+1),css('--trk'),2.5);cell(w,n,sc.t,css('--goal'),n*.1);
+    cx.setLineDash([5,4]);cx.strokeStyle=css('--rob');cx.lineWidth=1.5;cx.strokeRect(((pos%w)-R)*n,(((pos/w)|0)-R)*n,(2*R+1)*n,(2*R+1)*n);cx.setLineDash([]);dot(w,n,pos,css('--rob'),n*.42)},
+   stats:f=>[[f,'tick'],[f1(costAt(f)),'chi phí đã đi'],[waitAt(f),'lần chờ'],[r.st[f][0],'lần cập nhật kế hoạch'],[nf(r.st[f][1]),'nút mở rộng']],
+   msg:f=>f===F?(r.success?'Robot đã đến đích.':'Dừng sau '+F+' bước: chưa đến được đích.'):'',
+   tables:[['Cùng kịch bản này, 3 thuật toán',tbl(['Thuật toán','Đến đích','Tick','Chi phí','Chi phí / A* tĩnh','Lần chờ','Cập nhật kế hoạch','Nút mở rộng','Thời gian (ms)'],K.map((a,i)=>{const q=sc.runs[a];return[D.l3.algos[i],q.success?'có':'không',q.ticks,f1(q.cost),f2(q.cost/q.base),q.waits,q.replans,nf(q.expansions),q.ms.toFixed(1)]}),cur)],
+    ['Trung bình 20 kịch bản của cấu hình này (số liệu trong báo cáo)',tbl(['Thuật toán','Thành công','Chi phí / A* tĩnh','Tick','Lần chờ','Cập nhật kế hoạch','Nút mở rộng','Thời gian (ms/lượt)'],K.map((a,i)=>{const q=c.agg[a];return[D.l3.algos[i],pc(q.success),f2(q.ratio),f1(q.ticks),f1(q.waits),f1(q.replans),nf(q.expansions),f1(q.ms)]}),cur)]]}}},
+inc:{tab:'Tăng dần: LPA* và D* Lite',desc:'Start và Goal cố định, mỗi đợt vài ô bị chặn rồi mở lại. Xem A* tính lại từ đầu mở rộng bao nhiêu nút so với LPA* và D* Lite chỉ sửa phần bị ảnh hưởng.',
+ ctl:[['Cấu hình',()=>D.inc.cfgs.map(c=>c.label)],['Đợt thay đổi',()=>D.inc.cfgs[0].batches.map((_,i)=>'Đợt '+(i+1))],['Thuật toán',()=>D.inc.algos]],
+ build(v,o){o=o||{};const cur=o.cur!==undefined?o.cur:v[2];const c=D.inc.cfgs[v[0]],b=c.batches[Math.min(v[1],c.batches.length-1)],r=b.runs[v[2]],E=r.exp.length,st=o.step||Math.max(1,Math.ceil(E/150)),F=Math.max(1,Math.ceil(E/st)),cnt=f=>Math.min(E,f*st),w=c.w,nw=new Set(b.new);
+  return{frames:F,E:typeof E==='undefined'?0:E,
+   draw(f){const n=paint(w,c.walls,nw);for(let i=0;i<cnt(f);i++)cell(w,n,r.exp[i],css('--exp'),0);cx.fillStyle=css('--wall');for(let u=0;u<c.walls.length;u++)if(c.walls[u]==='1')cx.fillRect((u%w)*n,((u/w)|0)*n,n+.5,n+.5);
+    b.new.forEach(u=>cell(w,n,u,css('--obs'),0));b.prev.forEach(u=>{cx.strokeStyle=css('--trk');cx.lineWidth=1.5;cx.strokeRect((u%w)*n+1,((u/w)|0)*n+1,n-2,n-2)});
+    if(f===F&&r.path.length)line(w,n,r.path,css('--path'),3);cell(w,n,c.t,css('--goal'),n*.1);dot(w,n,c.s,css('--rob'),n*.45)},
+   stats:f=>[[nf(cnt(f)),'nút đã mở rộng'],[nf(E),'tổng nút mở rộng ở đợt này'],[f1(b.cost),'chi phí đường đi'],[b.new.length,'ô mới bị chặn'],[b.prev.length,'ô được mở lại']],
+   msg:f=>f===F?'Xong. Ô đỏ là ô mới bị chặn, ô viền xanh là ô vừa được mở lại. Số nút chỉ tính phần việc của lần cập nhật này.':'',
+   tables:[['Cùng đợt thay đổi này, 3 thuật toán',tbl(['Thuật toán','Nút mở rộng'],b.runs.map((q,i)=>[D.inc.algos[i],nf(q.n)]),cur)],
+    ['Trung bình trên '+c.agg[0].nb+' đợt của cấu hình này (số liệu trong báo cáo)',tbl(['Thuật toán','Nút mở rộng TB / lần cập nhật','Thời gian TB (ms / lần cập nhật)'],c.agg.map((q,i)=>[D.inc.algos[i],nf(q.exp),q.ms.toFixed(2)]),cur)]]}}}
+};
+const LEG={l1:[['--wall','tường'],['--rob','Start',1],['--goal','đích'],['--exp','nút đã mở rộng'],['--path','đường đi tìm được']],
+l2:[['--wall','tường'],['--obs','vật cản tuần tra / vòng đỏ: va chạm'],['--rob','robot',1],['--goal','đích'],['--trk','quỹ đạo']],
+l3:[['--wall','tường'],['--obs','vật cản động'],['--rob','robot (khung nét đứt: tầm nhìn)',1],['--goal','đích'],['--trk','quỹ đạo']],
+inc:[['--wall','tường'],['--obs','ô mới bị chặn'],['--trk','ô vừa được mở lại (viền)'],['--rob','Start',1],['--goal','Goal'],['--exp','nút đã mở rộng'],['--path','đường đi tìm được']]};
+let multi=false;
+const IDS=()=>M==='l1'?[0,2,1]:[0,1,2];
+const total=()=>Math.max(0,...X.map(x=>x.frames));
+function vals(){return [...document.querySelectorAll('#ctl select')].map(s=>+s.value)}
+function buildCtl(pre){const m=MODES[M];$('ctl').innerHTML=m.ctl.map((c,i)=>'<label for="c'+i+'">'+c[0]+'</label><select id="c'+i+'">'+c[1]().map((t,j)=>'<option value="'+j+'">'+t+'</option>').join('')+'</select>').join('');
+ document.querySelectorAll('#ctl select').forEach(s=>s.onchange=load);
+ if(M==='l3'||M==='inc')$('c2').value=2;if(M==='l3')$('c0').value=4;
+ if(pre)pre.forEach((v,i)=>{const s=$('c'+i);if(s&&s.options[v])s.value=v})}
+function withCv(el,fn){const a=[cv,cx];cv=el;cx=el.getContext('2d');try{fn()}finally{cv=a[0];cx=a[1]}}
+function stop(){clearInterval(timer);timer=null;$('run').textContent='Chạy'}
+function render(){
+ if(multi){X.forEach((x,i)=>{const f=Math.min(k,x.frames),m=f===x.frames?x.msg(f):'';withCv($('m'+i),()=>x.draw(f));
+  $('mt'+i).textContent=x.stats(f).map(a=>a[0]+' '+a[1]).join(' · ')+(m?'  ▸ '+m:'')});$('msg').textContent=''}
+ else{const x=X[0];x.draw(k);$('stats').innerHTML=x.stats(k).map(a=>'<div><b>'+a[0]+'</b><span>'+a[1]+'</span></div>').join('');$('msg').textContent=x.msg(k)}
+ $('scrub').max=total();$('scrub').value=k}
+function applyMulti(){$('single').hidden=multi;$('multi').hidden=!multi;if($('c2'))$('c2').disabled=multi}
+function load(){stop();const v=vals();
+ if(multi){const ids=IDS(),b=ids.map(i=>MODES[M].build(v.slice(0,2).concat(i),{cur:-1})),mx=Math.max(...b.map(x=>x.E),0),
+   st=Math.max(1,Math.ceil(mx/150)),nm=MODES[M].ctl[2][1]();
+  X=ids.map(i=>MODES[M].build(v.slice(0,2).concat(i),{cur:-1,step:st}));ids.forEach((i,j)=>$('mn'+j).textContent=nm[i])}
+ else X=[MODES[M].build(v)];
+ k=0;$('tabs2').innerHTML=X[0].tables.map(t=>'<h2>'+t[0]+'</h2><div class="tw"><table>'+t[1]+'</table></div>').join('')+'<p class="note">Thời gian chạy đo bằng Python thuần trên máy chạy thí nghiệm nên chỉ để so sánh tương đối giữa các thuật toán.</p>';
+ render();try{history.replaceState(null,'','#'+[M,...v,multi?1:0].join('/'))}catch(e){}}
+function tick(){if(k<total()){k++;render()}if(k>=total())stop()}
+function setMode(m,pre){stop();M=m;[...$('tabs').children].forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===m));$('desc').textContent=MODES[m].desc;
+ $('leg').innerHTML=LEG[m].map(a=>'<span><i style="background:var('+a[0]+');'+(a[2]?'border-radius:50%':'')+'"></i>'+a[1]+'</span>').join('');
+ buildCtl(pre);applyMulti();load()}
+Object.keys(MODES).forEach(m=>{const b=document.createElement('button');b.textContent=MODES[m].tab;b.dataset.m=m;b.onclick=()=>setMode(m);$('tabs').appendChild(b)});
+$('run').onclick=()=>{if(timer){stop();return}if(k>=total())k=0;$('run').textContent='Tạm dừng';timer=setInterval(tick,1000/+$('speed').value)};
+$('step').onclick=()=>{stop();if(k>=total())k=0;tick()};$('reset').onclick=()=>{stop();k=0;render()};
+$('speed').oninput=()=>{if(timer){clearInterval(timer);timer=setInterval(tick,1000/+$('speed').value)}};
+$('scrub').oninput=()=>{stop();k=+$('scrub').value;render()};
+$('cmp').onchange=()=>{multi=$('cmp').checked;applyMulti();load()};
+document.addEventListener('keydown',e=>{if(e.target!==document.body)return;
+ if(e.key===' '){e.preventDefault();$('run').click()}else if(e.key==='ArrowRight'){$('step').click()}
+ else if(e.key==='ArrowLeft'){stop();k=Math.max(0,k-1);render()}else if(e.key==='Home'){$('reset').click()}});
+$('foot').textContent='Đã đối chiếu khi xuất trang, khớp 100% với CSV của báo cáo: Mức 1 '+nf(D.meta.l1)+' dòng, Mức 2 '+nf(D.meta.l2)+' dòng, Mức 3 '+nf(D.meta.l3)+' lượt, thí nghiệm tăng dần '+D.meta.inc+' dòng.';
+const h=location.hash.slice(1).split('/');
+if(MODES[h[0]]&&h.length>=5){multi=h[4]==='1';$('cmp').checked=multi;setMode(h[0],h.slice(1,4).map(Number))}else setMode('l1');
+</script></body></html>
