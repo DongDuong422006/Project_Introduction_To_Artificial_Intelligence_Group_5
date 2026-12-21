@@ -1,811 +1,811 @@
-map,n_obs,algo,ok,collisions,time_steps,expansions,ms,lb
-random-10,5,A* tĩnh (bỏ qua vật cản),False,1,26.0,41,0.5606000013358425,26.0
-random-10,5,A* replan (không dự đoán),True,0,28.0,510,6.143599999631988,26.0
-random-10,5,ST-A* (biết quỹ đạo),True,0,26.0,126,2.1164000027056318,26.0
-random-10,5,A* tĩnh (bỏ qua vật cản),True,0,16.0,21,0.161899999511661,16.0
-random-10,5,A* replan (không dự đoán),True,0,16.0,197,1.4468999979726505,16.0
-random-10,5,ST-A* (biết quỹ đạo),True,0,16.0,32,0.305800000205636,16.0
-random-10,5,A* tĩnh (bỏ qua vật cản),True,0,26.0,88,0.6614999983867165,26.0
-random-10,5,A* replan (không dự đoán),True,0,26.0,611,5.373199997848133,26.0
-random-10,5,ST-A* (biết quỹ đạo),True,0,26.0,97,0.8869000012055039,26.0
-random-10,5,A* tĩnh (bỏ qua vật cản),True,0,21.0,96,0.6796000016038306,21.0
-random-10,5,A* replan (không dự đoán),True,0,21.0,676,5.095499996969011,21.0
-random-10,5,ST-A* (biết quỹ đạo),True,0,21.0,33,0.37309999970602803,21.0
-random-10,5,A* tĩnh (bỏ qua vật cản),True,0,19.0,60,0.5144999995536637,19.0
-random-10,5,A* replan (không dự đoán),True,0,19.0,475,2.9782999990857206,19.0
-random-10,5,ST-A* (biết quỹ đạo),True,0,19.0,50,0.6178000003274065,19.0
-random-10,5,A* tĩnh (bỏ qua vật cản),True,0,16.0,59,0.389000000723172,16.0
-random-10,5,A* replan (không dự đoán),True,0,16.0,402,2.6528999987931456,16.0
-random-10,5,ST-A* (biết quỹ đạo),True,0,16.0,35,0.35569999818108045,16.0
-random-10,5,A* tĩnh (bỏ qua vật cản),True,0,21.0,91,0.7289999994100071,21.0
-random-10,5,A* replan (không dự đoán),True,0,21.0,647,4.542900001979433,21.0
-random-10,5,ST-A* (biết quỹ đạo),True,0,21.0,82,0.7587000000057742,21.0
-random-10,5,A* tĩnh (bỏ qua vật cản),True,0,22.0,131,0.9361999982502311,22.0
-random-10,5,A* replan (không dự đoán),True,0,22.0,1198,14.699199997266987,22.0
-random-10,5,ST-A* (biết quỹ đạo),True,0,22.0,70,0.647900000330992,22.0
-random-10,5,A* tĩnh (bỏ qua vật cản),True,0,23.0,80,1.190799997857539,23.0
-random-10,5,A* replan (không dự đoán),True,0,23.0,708,9.563700001308462,23.0
-random-10,5,ST-A* (biết quỹ đạo),True,0,23.0,80,1.5710000006947666,23.0
-random-10,5,A* tĩnh (bỏ qua vật cản),False,1,18.0,54,0.5273999995552003,18.0
-random-10,5,A* replan (không dự đoán),False,1,27.0,652,8.709400000952883,18.0
-random-10,5,ST-A* (biết quỹ đạo),True,0,18.0,70,0.8123000006889924,18.0
-random-10,5,A* tĩnh (bỏ qua vật cản),True,0,17.0,18,0.2930999980890192,17.0
-random-10,5,A* replan (không dự đoán),True,0,18.0,332,3.9113000020734034,17.0
-random-10,5,ST-A* (biết quỹ đạo),True,0,17.0,46,0.7483999979740474,17.0
-random-10,5,A* tĩnh (bỏ qua vật cản),True,0,17.0,18,0.2745000019785948,17.0
-random-10,5,A* replan (không dự đoán),True,0,17.0,170,2.4201999985962175,17.0
-random-10,5,ST-A* (biết quỹ đạo),True,0,17.0,36,0.715199999831384,17.0
-random-10,5,A* tĩnh (bỏ qua vật cản),True,0,21.0,93,0.7549000001745299,21.0
-random-10,5,A* replan (không dự đoán),True,0,21.0,659,4.486999998334795,21.0
-random-10,5,ST-A* (biết quỹ đạo),True,0,21.0,59,0.9950000021490268,21.0
-random-10,5,A* tĩnh (bỏ qua vật cản),True,0,27.0,248,1.7512999984319322,27.0
-random-10,5,A* replan (không dự đoán),True,0,27.0,1779,14.886400000250433,27.0
-random-10,5,ST-A* (biết quỹ đạo),True,0,27.0,185,1.743600001645973,27.0
-random-10,5,A* tĩnh (bỏ qua vật cản),True,0,19.0,22,0.3496999997878447,19.0
-random-10,5,A* replan (không dự đoán),True,0,19.0,221,3.4756999993987847,19.0
-random-10,5,ST-A* (biết quỹ đạo),True,0,19.0,72,1.3187000004108995,19.0
-random-10,5,A* tĩnh (bỏ qua vật cản),True,0,25.0,109,1.2801000011677388,25.0
-random-10,5,A* replan (không dự đoán),True,0,27.0,1161,13.745699998253258,25.0
-random-10,5,ST-A* (biết quỹ đạo),True,0,25.0,43,0.5024999991292134,25.0
-random-10,5,A* tĩnh (bỏ qua vật cản),True,0,27.0,32,0.49589999980526045,27.0
-random-10,5,A* replan (không dự đoán),True,0,27.0,454,6.907899998623179,27.0
-random-10,5,ST-A* (biết quỹ đạo),True,0,27.0,204,3.2304999986081384,27.0
-random-10,5,A* tĩnh (bỏ qua vật cản),True,0,18.0,22,0.25660000028437935,18.0
-random-10,5,A* replan (không dự đoán),True,0,18.0,220,2.626999998028623,18.0
-random-10,5,ST-A* (biết quỹ đạo),True,0,18.0,66,1.0256000023218803,18.0
-random-10,5,A* tĩnh (bỏ qua vật cản),True,0,21.0,58,0.47699999777250923,21.0
-random-10,5,A* replan (không dự đoán),True,0,21.0,611,4.69830000292859,21.0
-random-10,5,ST-A* (biết quỹ đạo),True,0,21.0,73,0.7010000008449424,21.0
-random-10,5,A* tĩnh (bỏ qua vật cản),True,0,16.0,18,0.24960000155260786,16.0
-random-10,5,A* replan (không dự đoán),True,0,16.0,155,2.345100001548417,16.0
-random-10,5,ST-A* (biết quỹ đạo),True,0,16.0,41,0.6475000009231735,16.0
-random-10,5,A* tĩnh (bỏ qua vật cản),True,0,22.0,134,1.3035000010859221,22.0
-random-10,5,A* replan (không dự đoán),True,0,24.0,1232,15.057300002808915,22.0
-random-10,5,ST-A* (biết quỹ đạo),True,0,22.0,90,1.3410000028670765,22.0
-random-10,5,A* tĩnh (bỏ qua vật cản),True,0,17.0,95,1.0289000019838568,17.0
-random-10,5,A* replan (không dự đoán),True,0,17.0,575,7.79559999864432,17.0
-random-10,5,ST-A* (biết quỹ đạo),True,0,17.0,80,1.5558000013697892,17.0
-random-10,5,A* tĩnh (bỏ qua vật cản),True,0,20.0,113,1.4654999977210537,20.0
-random-10,5,A* replan (không dự đoán),True,0,20.0,830,6.508700000267709,20.0
-random-10,5,ST-A* (biết quỹ đạo),True,0,20.0,95,2.1363999985624105,20.0
-random-10,5,A* tĩnh (bỏ qua vật cản),False,1,19.0,52,0.6006999974488281,19.0
-random-10,5,A* replan (không dự đoán),True,0,19.0,436,4.472499997064006,19.0
-random-10,5,ST-A* (biết quỹ đạo),True,0,19.0,33,0.6008999989717267,19.0
-random-10,5,A* tĩnh (bỏ qua vật cản),True,0,19.0,75,0.5638000002363697,19.0
-random-10,5,A* replan (không dự đoán),True,0,19.0,582,4.2868000018643215,19.0
-random-10,5,ST-A* (biết quỹ đạo),True,0,19.0,92,1.4120000014372636,19.0
-random-10,5,A* tĩnh (bỏ qua vật cản),False,1,20.0,75,0.5095000014989637,20.0
-random-10,5,A* replan (không dự đoán),False,1,23.0,770,4.961200000252575,20.0
-random-10,5,ST-A* (biết quỹ đạo),True,0,20.0,32,0.34670000241021626,20.0
-random-10,5,A* tĩnh (bỏ qua vật cản),True,0,28.0,43,0.396399998862762,28.0
-random-10,5,A* replan (không dự đoán),True,0,28.0,844,7.47140000021318,28.0
-random-10,5,ST-A* (biết quỹ đạo),True,0,28.0,156,1.3882999992347322,28.0
-random-10,5,A* tĩnh (bỏ qua vật cản),True,0,18.0,21,0.48919999971985817,18.0
-random-10,5,A* replan (không dự đoán),True,0,18.0,202,2.62039999870467,18.0
-random-10,5,ST-A* (biết quỹ đạo),True,0,18.0,72,1.5693999994255137,18.0
-random-10,5,A* tĩnh (bỏ qua vật cản),True,0,25.0,93,1.0036999992735218,25.0
-random-10,5,A* replan (không dự đoán),True,0,26.0,1309,17.312700001639314,25.0
-random-10,5,ST-A* (biết quỹ đạo),True,0,25.0,51,1.0242999996989965,25.0
-random-10,5,A* tĩnh (bỏ qua vật cản),True,0,28.0,38,0.3507000001263805,28.0
-random-10,5,A* replan (không dự đoán),True,0,28.0,556,5.021000000851927,28.0
-random-10,5,ST-A* (biết quỹ đạo),True,0,28.0,172,1.6931999998632818,28.0
-random-10,10,A* tĩnh (bỏ qua vật cản),True,0,23.0,55,0.762400002713548,23.0
-random-10,10,A* replan (không dự đoán),True,0,23.0,622,8.258599998953287,23.0
-random-10,10,ST-A* (biết quỹ đạo),True,0,23.0,52,0.8011999998416286,23.0
-random-10,10,A* tĩnh (bỏ qua vật cản),True,0,21.0,76,0.5663999982061796,21.0
-random-10,10,A* replan (không dự đoán),True,0,21.0,593,5.182199998671422,21.0
-random-10,10,ST-A* (biết quỹ đạo),True,0,21.0,91,0.8611999983259011,21.0
-random-10,10,A* tĩnh (bỏ qua vật cản),True,0,22.0,25,0.2440999996906612,22.0
-random-10,10,A* replan (không dự đoán),True,0,22.0,296,2.564499998698011,22.0
-random-10,10,ST-A* (biết quỹ đạo),True,0,22.0,98,1.5244999995047692,22.0
-random-10,10,A* tĩnh (bỏ qua vật cản),True,0,17.0,30,0.29859999995096587,17.0
-random-10,10,A* replan (không dự đoán),True,0,17.0,284,2.3689000008744188,17.0
-random-10,10,ST-A* (biết quỹ đạo),True,0,17.0,44,0.4498000016610604,17.0
-random-10,10,A* tĩnh (bỏ qua vật cản),False,1,19.0,40,0.5167000017536338,19.0
-random-10,10,A* replan (không dự đoán),True,0,21.0,361,4.451400000107242,19.0
-random-10,10,ST-A* (biết quỹ đạo),True,0,20.0,91,1.4460999991570134,19.0
-random-10,10,A* tĩnh (bỏ qua vật cản),True,0,17.0,38,0.3059999980905559,17.0
-random-10,10,A* replan (không dự đoán),True,0,21.0,357,4.561499998089857,17.0
-random-10,10,ST-A* (biết quỹ đạo),True,0,17.0,35,0.36019999970449135,17.0
-random-10,10,A* tĩnh (bỏ qua vật cản),False,1,18.0,47,0.6553000021085609,18.0
-random-10,10,A* replan (không dự đoán),False,1,24.0,509,6.724300001224037,18.0
-random-10,10,ST-A* (biết quỹ đạo),True,0,18.0,73,1.1811999975179788,18.0
-random-10,10,A* tĩnh (bỏ qua vật cản),True,0,20.0,23,0.1905999997688923,20.0
-random-10,10,A* replan (không dự đoán),False,1,33.0,550,5.579600001510698,20.0
-random-10,10,ST-A* (biết quỹ đạo),True,0,20.0,68,0.6886999981361441,20.0
-random-10,10,A* tĩnh (bỏ qua vật cản),True,0,17.0,18,0.24300000222865492,17.0
-random-10,10,A* replan (không dự đoán),True,0,17.0,170,2.07570000202395,17.0
-random-10,10,ST-A* (biết quỹ đạo),True,0,17.0,40,0.6696999989799224,17.0
-random-10,10,A* tĩnh (bỏ qua vật cản),True,0,19.0,35,0.39590000233147293,19.0
-random-10,10,A* replan (không dự đoán),True,0,20.0,282,4.487299996981164,19.0
-random-10,10,ST-A* (biết quỹ đạo),True,0,19.0,27,0.4732999987027142,19.0
-random-10,10,A* tĩnh (bỏ qua vật cản),True,0,20.0,37,0.4977999997208826,20.0
-random-10,10,A* replan (không dự đoán),True,0,22.0,348,4.159399999480229,20.0
-random-10,10,ST-A* (biết quỹ đạo),True,0,20.0,107,1.7298000020673499,20.0
-random-10,10,A* tĩnh (bỏ qua vật cản),False,1,19.0,79,0.9487000024819281,19.0
-random-10,10,A* replan (không dự đoán),True,0,19.0,474,5.690800000593299,19.0
-random-10,10,ST-A* (biết quỹ đạo),True,0,19.0,41,0.6652000010944903,19.0
-random-10,10,A* tĩnh (bỏ qua vật cản),True,0,24.0,172,1.89699999828008,24.0
-random-10,10,A* replan (không dự đoán),True,0,24.0,1527,18.037800000456627,24.0
-random-10,10,ST-A* (biết quỹ đạo),True,0,24.0,102,1.4461999999184627,24.0
-random-10,10,A* tĩnh (bỏ qua vật cản),True,0,26.0,163,1.8705999973462895,26.0
-random-10,10,A* replan (không dự đoán),True,0,26.0,1122,13.293799998791656,26.0
-random-10,10,ST-A* (biết quỹ đạo),True,0,26.0,94,1.550200002384372,26.0
-random-10,10,A* tĩnh (bỏ qua vật cản),True,0,27.0,156,0.9490000011282973,27.0
-random-10,10,A* replan (không dự đoán),True,0,27.0,1462,13.852100000804057,27.0
-random-10,10,ST-A* (biết quỹ đạo),True,0,27.0,106,0.9301999998569954,27.0
-random-10,10,A* tĩnh (bỏ qua vật cản),True,0,27.0,84,0.5710000004910398,27.0
-random-10,10,A* replan (không dự đoán),True,0,31.0,1191,8.25049999912153,27.0
-random-10,10,ST-A* (biết quỹ đạo),True,0,27.0,100,1.1113000000477768,27.0
-random-10,10,A* tĩnh (bỏ qua vật cản),True,0,26.0,33,0.2915999975812156,26.0
-random-10,10,A* replan (không dự đoán),True,0,26.0,475,4.160399999818765,26.0
-random-10,10,ST-A* (biết quỹ đạo),True,0,26.0,118,1.0918999978457578,26.0
-random-10,10,A* tĩnh (bỏ qua vật cản),True,0,16.0,17,0.18600000112201087,16.0
-random-10,10,A* replan (không dự đoán),True,0,16.0,153,1.4216999989002943,16.0
-random-10,10,ST-A* (biết quỹ đạo),True,0,16.0,69,0.6175999988045078,16.0
-random-10,10,A* tĩnh (bỏ qua vật cản),True,0,25.0,86,0.6236999979591928,25.0
-random-10,10,A* replan (không dự đoán),False,2,31.0,1358,14.777100001083454,25.0
-random-10,10,ST-A* (biết quỹ đạo),True,0,25.0,61,0.6420999998226762,25.0
-random-10,10,A* tĩnh (bỏ qua vật cản),True,0,27.0,110,1.317500002187444,27.0
-random-10,10,A* replan (không dự đoán),True,0,27.0,1108,11.61590000265278,27.0
-random-10,10,ST-A* (biết quỹ đạo),True,0,27.0,70,1.1476999970909674,27.0
-random-10,10,A* tĩnh (bỏ qua vật cản),False,1,26.0,101,1.279299998714123,26.0
-random-10,10,A* replan (không dự đoán),True,0,27.0,992,9.060000000317814,26.0
-random-10,10,ST-A* (biết quỹ đạo),True,0,26.0,67,1.1254999990342185,26.0
-random-10,10,A* tĩnh (bỏ qua vật cản),True,0,30.0,178,1.8717999992077239,30.0
-random-10,10,A* replan (không dự đoán),True,0,34.0,2030,22.14269999967655,30.0
-random-10,10,ST-A* (biết quỹ đạo),True,0,30.0,132,1.165899997431552,30.0
-random-10,10,A* tĩnh (bỏ qua vật cản),True,0,25.0,51,0.7333000030484982,25.0
-random-10,10,A* replan (không dự đoán),True,0,26.0,779,10.567199999059085,25.0
-random-10,10,ST-A* (biết quỹ đạo),True,0,25.0,118,1.941499998793006,25.0
-random-10,10,A* tĩnh (bỏ qua vật cản),True,0,21.0,119,1.6073000006144866,21.0
-random-10,10,A* replan (không dự đoán),True,0,21.0,1006,12.251600001036422,21.0
-random-10,10,ST-A* (biết quỹ đạo),True,0,21.0,42,0.703800000337651,21.0
-random-10,10,A* tĩnh (bỏ qua vật cản),True,0,26.0,45,0.36780000300495885,26.0
-random-10,10,A* replan (không dự đoán),True,0,26.0,664,5.271500001981622,26.0
-random-10,10,ST-A* (biết quỹ đạo),True,0,26.0,87,0.8720000005268957,26.0
-random-10,10,A* tĩnh (bỏ qua vật cản),True,0,17.0,28,0.3044000004592817,17.0
-random-10,10,A* replan (không dự đoán),True,0,20.0,320,2.289800002472475,17.0
-random-10,10,ST-A* (biết quỹ đạo),True,0,17.0,65,0.9616999996069353,17.0
-random-10,10,A* tĩnh (bỏ qua vật cản),False,1,17.0,118,0.8300999979837798,17.0
-random-10,10,A* replan (không dự đoán),True,0,22.0,917,6.983299997955328,17.0
-random-10,10,ST-A* (biết quỹ đạo),True,0,17.0,100,0.8744999977352563,17.0
-random-10,10,A* tĩnh (bỏ qua vật cản),True,0,29.0,112,0.8234999986598268,29.0
-random-10,10,A* replan (không dự đoán),True,0,29.0,1556,11.534999997820705,29.0
-random-10,10,ST-A* (biết quỹ đạo),True,0,29.0,145,1.2459999998100102,29.0
-random-10,10,A* tĩnh (bỏ qua vật cản),True,0,18.0,19,0.22909999825060368,18.0
-random-10,10,A* replan (không dự đoán),True,0,18.0,194,1.846899998781737,18.0
-random-10,10,ST-A* (biết quỹ đạo),True,0,18.0,50,0.49760000183596276,18.0
-random-10,10,A* tĩnh (bỏ qua vật cản),True,0,21.0,29,0.47669999912614003,21.0
-random-10,10,A* replan (không dự đoán),True,0,21.0,362,5.417700001999037,21.0
-random-10,10,ST-A* (biết quỹ đạo),True,0,21.0,128,1.4012999999977183,21.0
-random-10,20,A* tĩnh (bỏ qua vật cản),True,0,19.0,65,0.4661999992094934,19.0
-random-10,20,A* replan (không dự đoán),True,0,20.0,660,4.401700000016717,19.0
-random-10,20,ST-A* (biết quỹ đạo),True,0,19.0,32,0.3772999989450909,19.0
-random-10,20,A* tĩnh (bỏ qua vật cản),False,2,24.0,47,0.7315000002563465,24.0
-random-10,20,A* replan (không dự đoán),True,0,26.0,817,11.936099999729777,24.0
-random-10,20,ST-A* (biết quỹ đạo),True,0,24.0,138,2.556499999627704,24.0
-random-10,20,A* tĩnh (bỏ qua vật cản),False,1,25.0,64,0.5181999986234587,25.0
-random-10,20,A* replan (không dự đoán),True,0,27.0,1067,8.634499998152023,25.0
-random-10,20,ST-A* (biết quỹ đạo),True,0,25.0,133,1.2840000017604325,25.0
-random-10,20,A* tĩnh (bỏ qua vật cản),False,1,16.0,23,0.2342000007047318,16.0
-random-10,20,A* replan (không dự đoán),False,1,22.0,312,2.686899999389425,16.0
-random-10,20,ST-A* (biết quỹ đạo),True,0,17.0,48,0.4745999976876192,16.0
-random-10,20,A* tĩnh (bỏ qua vật cản),False,1,18.0,36,0.36550000004353933,18.0
-random-10,20,A* replan (không dự đoán),True,0,20.0,412,3.567700001440244,18.0
-random-10,20,ST-A* (biết quỹ đạo),True,0,18.0,59,0.5974000014248304,18.0
-random-10,20,A* tĩnh (bỏ qua vật cản),True,0,18.0,66,0.4824999996344559,18.0
-random-10,20,A* replan (không dự đoán),True,0,18.0,507,3.576200000679819,18.0
-random-10,20,ST-A* (biết quỹ đạo),True,0,18.0,55,0.492600000143284,18.0
-random-10,20,A* tĩnh (bỏ qua vật cản),True,0,22.0,62,0.8041000000957865,22.0
-random-10,20,A* replan (không dự đoán),False,1,27.0,811,10.175100000196835,22.0
-random-10,20,ST-A* (biết quỹ đạo),True,0,22.0,63,0.9891999980027322,22.0
-random-10,20,A* tĩnh (bỏ qua vật cản),False,1,29.0,126,1.4644000002590474,29.0
-random-10,20,A* replan (không dự đoán),False,1,38.0,2285,26.590400000714,29.0
-random-10,20,ST-A* (biết quỹ đạo),True,0,29.0,99,1.573699999426026,29.0
-random-10,20,A* tĩnh (bỏ qua vật cản),True,0,26.0,59,0.6758999988960568,26.0
-random-10,20,A* replan (không dự đoán),True,0,30.0,961,13.642099998833146,26.0
-random-10,20,ST-A* (biết quỹ đạo),True,0,26.0,65,1.0366999995312653,26.0
-random-10,20,A* tĩnh (bỏ qua vật cản),True,0,17.0,27,0.3741000000445638,17.0
-random-10,20,A* replan (không dự đoán),True,0,17.0,232,3.44549999863375,17.0
-random-10,20,ST-A* (biết quỹ đạo),True,0,17.0,37,0.6571000012627337,17.0
-random-10,20,A* tĩnh (bỏ qua vật cản),False,2,28.0,32,0.2779000024020206,28.0
-random-10,20,A* replan (không dự đoán),True,0,32.0,2144,19.421699998929398,28.0
-random-10,20,ST-A* (biết quỹ đạo),True,0,30.0,297,2.3762000018905383,28.0
-random-10,20,A* tĩnh (bỏ qua vật cản),True,0,26.0,91,1.1400000003050081,26.0
-random-10,20,A* replan (không dự đoán),True,0,30.0,1419,12.774200000421843,26.0
-random-10,20,ST-A* (biết quỹ đạo),True,0,26.0,132,2.1296000013535377,26.0
-random-10,20,A* tĩnh (bỏ qua vật cản),False,3,21.0,24,0.23530000180471689,21.0
-random-10,20,A* replan (không dự đoán),False,1,25.0,344,3.389099998457823,21.0
-random-10,20,ST-A* (biết quỹ đạo),True,0,21.0,88,0.7852999988244846,21.0
-random-10,20,A* tĩnh (bỏ qua vật cản),False,5,27.0,30,0.2822999995260034,27.0
-random-10,20,A* replan (không dự đoán),False,3,31.0,680,8.924400000978494,27.0
-random-10,20,ST-A* (biết quỹ đạo),True,0,27.0,75,0.7469999982276931,27.0
-random-10,20,A* tĩnh (bỏ qua vật cản),True,0,24.0,32,0.7033000001683831,24.0
-random-10,20,A* replan (không dự đoán),True,0,24.0,440,6.0521000013977755,24.0
-random-10,20,ST-A* (biết quỹ đạo),True,0,24.0,161,2.509599999029888,24.0
-random-10,20,A* tĩnh (bỏ qua vật cản),False,1,18.0,37,0.5178999999770895,18.0
-random-10,20,A* replan (không dự đoán),False,2,20.0,381,5.268599998089485,18.0
-random-10,20,ST-A* (biết quỹ đạo),True,0,18.0,86,1.4378999985638075,18.0
-random-10,20,A* tĩnh (bỏ qua vật cản),True,0,22.0,27,0.4661999992094934,22.0
-random-10,20,A* replan (không dự đoán),False,1,23.0,338,6.440700002713129,22.0
-random-10,20,ST-A* (biết quỹ đạo),True,0,22.0,130,2.1123000005900394,22.0
-random-10,20,A* tĩnh (bỏ qua vật cản),False,1,17.0,18,0.17129999832832254,17.0
-random-10,20,A* replan (không dự đoán),True,0,22.0,494,3.726800001459196,17.0
-random-10,20,ST-A* (biết quỹ đạo),True,0,17.0,41,0.44210000123712234,17.0
-random-10,20,A* tĩnh (bỏ qua vật cản),True,0,21.0,63,0.8419000005233102,21.0
-random-10,20,A* replan (không dự đoán),False,1,26.0,809,8.186200000636745,21.0
-random-10,20,ST-A* (biết quỹ đạo),True,0,21.0,35,0.6920000014360994,21.0
-random-10,20,A* tĩnh (bỏ qua vật cản),True,0,29.0,34,0.5048999992141034,29.0
-random-10,20,A* replan (không dự đoán),True,0,30.0,572,8.894599999621278,29.0
-random-10,20,ST-A* (biết quỹ đạo),True,0,29.0,101,1.9180999988748226,29.0
-random-10,20,A* tĩnh (bỏ qua vật cản),True,0,20.0,58,0.7637999988219235,20.0
-random-10,20,A* replan (không dự đoán),True,0,20.0,379,3.6010000003443565,20.0
-random-10,20,ST-A* (biết quỹ đạo),True,0,20.0,113,1.8330999992031138,20.0
-random-10,20,A* tĩnh (bỏ qua vật cản),True,0,20.0,121,0.804999999672873,20.0
-random-10,20,A* replan (không dự đoán),True,0,20.0,1082,9.910600001603598,20.0
-random-10,20,ST-A* (biết quỹ đạo),True,0,20.0,56,0.6239000031200703,20.0
-random-10,20,A* tĩnh (bỏ qua vật cản),True,0,18.0,25,0.1993000005313661,18.0
-random-10,20,A* replan (không dự đoán),True,0,19.0,275,2.1568000011029653,18.0
-random-10,20,ST-A* (biết quỹ đạo),True,0,18.0,63,0.5668000012519769,18.0
-random-10,20,A* tĩnh (bỏ qua vật cản),False,1,24.0,41,0.3566999985196162,24.0
-random-10,20,A* replan (không dự đoán),True,0,36.0,702,5.675399999745423,24.0
-random-10,20,ST-A* (biết quỹ đạo),True,0,24.0,168,1.4713999989908189,24.0
-random-10,20,A* tĩnh (bỏ qua vật cản),False,4,23.0,33,0.5157999985385686,23.0
-random-10,20,A* replan (không dự đoán),False,1,25.0,511,6.720600002154242,23.0
-random-10,20,ST-A* (biết quỹ đạo),True,0,23.0,52,0.896699999429984,23.0
-random-10,20,A* tĩnh (bỏ qua vật cản),True,0,23.0,24,0.44800000250688754,23.0
-random-10,20,A* replan (không dự đoán),False,1,30.0,726,9.704700001748279,23.0
-random-10,20,ST-A* (biết quỹ đạo),True,0,23.0,51,0.928999997995561,23.0
-random-10,20,A* tĩnh (bỏ qua vật cản),False,1,21.0,47,0.6388000001606997,21.0
-random-10,20,A* replan (không dự đoán),False,2,26.0,420,6.2763000023551285,21.0
-random-10,20,ST-A* (biết quỹ đạo),True,0,21.0,69,1.1343999976816121,21.0
-random-10,20,A* tĩnh (bỏ qua vật cản),True,0,24.0,214,1.52660000094329,24.0
-random-10,20,A* replan (không dự đoán),True,0,24.0,1650,10.992799998348346,24.0
-random-10,20,ST-A* (biết quỹ đạo),True,0,24.0,67,0.676499999826774,24.0
-random-10,20,A* tĩnh (bỏ qua vật cản),True,0,18.0,20,0.19669999892357737,18.0
-random-10,20,A* replan (không dự đoán),True,0,31.0,579,4.409299999679206,18.0
-random-10,20,ST-A* (biết quỹ đạo),True,0,18.0,60,0.5669000020134263,18.0
-random-10,20,A* tĩnh (bỏ qua vật cản),True,0,20.0,55,0.7200999971246347,20.0
-random-10,20,A* replan (không dự đoán),True,0,20.0,376,4.4476000002759974,20.0
-random-10,20,ST-A* (biết quỹ đạo),True,0,20.0,59,1.0077999977511354,20.0
-rooms,5,A* tĩnh (bỏ qua vật cản),True,0,26.0,168,1.1002999999618623,26.0
-rooms,5,A* replan (không dự đoán),True,0,26.0,1649,18.648899997060653,26.0
-rooms,5,ST-A* (biết quỹ đạo),True,0,26.0,37,0.3623999982664827,26.0
-rooms,5,A* tĩnh (bỏ qua vật cản),True,0,30.0,178,1.975200000742916,30.0
-rooms,5,A* replan (không dự đoán),True,0,31.0,1950,24.31820000128937,30.0
-rooms,5,ST-A* (biết quỹ đạo),True,0,30.0,62,1.0053000005427748,30.0
-rooms,5,A* tĩnh (bỏ qua vật cản),True,0,28.0,172,1.9642000006570015,28.0
-rooms,5,A* replan (không dự đoán),True,0,28.0,1972,15.793099999427795,28.0
-rooms,5,ST-A* (biết quỹ đạo),True,0,28.0,111,1.7903000007208902,28.0
-rooms,5,A* tĩnh (bỏ qua vật cản),True,0,32.0,187,1.7938000019057654,32.0
-rooms,5,A* replan (không dự đoán),True,0,36.0,2697,32.19549999994342,32.0
-rooms,5,ST-A* (biết quỹ đạo),True,0,32.0,116,1.153699999122182,32.0
-rooms,5,A* tĩnh (bỏ qua vật cản),True,0,20.0,69,0.804000002972316,20.0
-rooms,5,A* replan (không dự đoán),True,0,20.0,546,6.509000002552057,20.0
-rooms,5,ST-A* (biết quỹ đạo),True,0,20.0,38,0.6524999989778735,20.0
-rooms,5,A* tĩnh (bỏ qua vật cản),False,1,28.0,93,1.161099997261772,28.0
-rooms,5,A* replan (không dự đoán),True,0,36.0,2259,23.966299999301555,28.0
-rooms,5,ST-A* (biết quỹ đạo),True,0,29.0,79,1.1544000008143485,28.0
-rooms,5,A* tĩnh (bỏ qua vật cản),True,0,21.0,86,0.9307000000262633,21.0
-rooms,5,A* replan (không dự đoán),True,0,21.0,646,7.807800000591669,21.0
-rooms,5,ST-A* (biết quỹ đạo),True,0,21.0,37,0.6341000007523689,21.0
-rooms,5,A* tĩnh (bỏ qua vật cản),True,0,20.0,92,0.5761000029451679,20.0
-rooms,5,A* replan (không dự đoán),True,0,20.0,660,4.3484999987413175,20.0
-rooms,5,ST-A* (biết quỹ đạo),True,0,20.0,62,0.5861999998160172,20.0
-rooms,5,A* tĩnh (bỏ qua vật cản),False,2,28.0,183,1.1403000025893562,28.0
-rooms,5,A* replan (không dự đoán),True,0,33.0,2077,17.392499998095445,28.0
-rooms,5,ST-A* (biết quỹ đạo),True,0,29.0,137,1.109999997424893,28.0
-rooms,5,A* tĩnh (bỏ qua vật cản),False,1,27.0,113,1.448700000764802,27.0
-rooms,5,A* replan (không dự đoán),False,1,44.0,4869,48.083999998198124,27.0
-rooms,5,ST-A* (biết quỹ đạo),True,0,27.0,64,1.1118000002170447,27.0
-rooms,5,A* tĩnh (bỏ qua vật cản),True,0,18.0,75,0.7569999979750719,18.0
-rooms,5,A* replan (không dự đoán),True,0,20.0,645,4.407200001878664,18.0
-rooms,5,ST-A* (biết quỹ đạo),True,0,18.0,44,0.4259000015736092,18.0
-rooms,5,A* tĩnh (bỏ qua vật cản),True,0,25.0,70,0.5085999982838985,25.0
-rooms,5,A* replan (không dự đoán),True,0,25.0,881,9.7819000002346,25.0
-rooms,5,ST-A* (biết quỹ đạo),True,0,25.0,54,0.4899000014120247,25.0
-rooms,5,A* tĩnh (bỏ qua vật cản),True,0,17.0,22,0.28470000324887224,17.0
-rooms,5,A* replan (không dự đoán),True,0,17.0,204,2.8044999999110587,17.0
-rooms,5,ST-A* (biết quỹ đạo),True,0,17.0,40,0.6098000012570992,17.0
-rooms,5,A* tĩnh (bỏ qua vật cản),False,1,28.0,195,1.9578999999794178,28.0
-rooms,5,A* replan (không dự đoán),False,1,32.0,2573,18.573800000012852,28.0
-rooms,5,ST-A* (biết quỹ đạo),True,0,32.0,401,4.99610000042594,28.0
-rooms,5,A* tĩnh (bỏ qua vật cản),True,0,32.0,129,0.8845999982440844,32.0
-rooms,5,A* replan (không dự đoán),True,0,32.0,821,6.1760999997204635,32.0
-rooms,5,ST-A* (biết quỹ đạo),True,0,32.0,85,0.7831000002624933,32.0
-rooms,5,A* tĩnh (bỏ qua vật cản),False,1,19.0,41,0.5739999978686683,19.0
-rooms,5,A* replan (không dự đoán),True,0,34.0,1264,16.054600000643404,19.0
-rooms,5,ST-A* (biết quỹ đạo),True,0,20.0,84,1.059400001395261,19.0
-rooms,5,A* tĩnh (bỏ qua vật cản),True,0,28.0,153,1.0929999989457428,28.0
-rooms,5,A* replan (không dự đoán),False,1,32.0,1992,13.73299999977462,28.0
-rooms,5,ST-A* (biết quỹ đạo),True,0,28.0,61,1.1023000006389339,28.0
-rooms,5,A* tĩnh (bỏ qua vật cản),True,0,28.0,32,0.41199999759555794,28.0
-rooms,5,A* replan (không dự đoán),True,0,28.0,455,5.822899998747744,28.0
-rooms,5,ST-A* (biết quỹ đạo),True,0,28.0,66,1.106900002923794,28.0
-rooms,5,A* tĩnh (bỏ qua vật cản),True,0,25.0,131,1.6680999979143962,25.0
-rooms,5,A* replan (không dự đoán),True,0,25.0,1168,12.752200000250014,25.0
-rooms,5,ST-A* (biết quỹ đạo),True,0,25.0,59,1.124599999457132,25.0
-rooms,5,A* tĩnh (bỏ qua vật cản),True,0,23.0,57,0.8610000004409812,23.0
-rooms,5,A* replan (không dự đoán),True,0,24.0,730,8.967800000391435,23.0
-rooms,5,ST-A* (biết quỹ đạo),True,0,23.0,68,1.162500000646105,23.0
-rooms,5,A* tĩnh (bỏ qua vật cản),True,0,40.0,359,2.106900003127521,40.0
-rooms,5,A* replan (không dự đoán),True,0,41.0,4899,37.975100000039674,40.0
-rooms,5,ST-A* (biết quỹ đạo),True,0,40.0,77,0.7646000012755394,40.0
-rooms,5,A* tĩnh (bỏ qua vật cản),True,0,32.0,270,1.9783999996434432,32.0
-rooms,5,A* replan (không dự đoán),True,0,38.0,2607,28.40279999873019,32.0
-rooms,5,ST-A* (biết quỹ đạo),True,0,32.0,128,2.0148000003246125,32.0
-rooms,5,A* tĩnh (bỏ qua vật cản),True,0,30.0,67,0.5244000021775719,30.0
-rooms,5,A* replan (không dự đoán),True,0,30.0,949,9.942199998477008,30.0
-rooms,5,ST-A* (biết quỹ đạo),True,0,30.0,86,1.2525999991339631,30.0
-rooms,5,A* tĩnh (bỏ qua vật cản),False,1,19.0,21,0.25579999783076346,19.0
-rooms,5,A* replan (không dự đoán),False,1,21.0,229,2.5869000019156374,19.0
-rooms,5,ST-A* (biết quỹ đạo),True,0,20.0,67,1.0274999985995237,19.0
-rooms,5,A* tĩnh (bỏ qua vật cản),True,0,22.0,118,0.9140000001934823,22.0
-rooms,5,A* replan (không dự đoán),True,0,22.0,594,7.119100002455525,22.0
-rooms,5,ST-A* (biết quỹ đạo),True,0,22.0,49,0.8228000006056391,22.0
-rooms,5,A* tĩnh (bỏ qua vật cản),True,0,19.0,82,1.044799999363022,19.0
-rooms,5,A* replan (không dự đoán),True,0,19.0,602,7.474699999875156,19.0
-rooms,5,ST-A* (biết quỹ đạo),True,0,19.0,52,0.8280999973067082,19.0
-rooms,5,A* tĩnh (bỏ qua vật cản),True,0,30.0,237,2.4665999990247656,30.0
-rooms,5,A* replan (không dự đoán),True,0,30.0,2679,27.32599999944796,30.0
-rooms,5,ST-A* (biết quỹ đạo),True,0,30.0,122,2.0948000019416213,30.0
-rooms,5,A* tĩnh (bỏ qua vật cản),True,0,21.0,88,0.5834999974467792,21.0
-rooms,5,A* replan (không dự đoán),True,0,21.0,776,5.0282000011065975,21.0
-rooms,5,ST-A* (biết quỹ đạo),True,0,21.0,36,0.3752000011445489,21.0
-rooms,5,A* tĩnh (bỏ qua vật cản),True,0,24.0,135,1.5840000014577527,24.0
-rooms,5,A* replan (không dự đoán),True,0,25.0,997,11.929799999052193,24.0
-rooms,5,ST-A* (biết quỹ đạo),True,0,24.0,41,0.7642999989911914,24.0
-rooms,5,A* tĩnh (bỏ qua vật cản),True,0,17.0,32,0.2537000000302214,17.0
-rooms,5,A* replan (không dự đoán),False,1,19.0,667,8.968099999037804,17.0
-rooms,5,ST-A* (biết quỹ đạo),True,0,17.0,35,0.37679999877582304,17.0
-rooms,10,A* tĩnh (bỏ qua vật cản),True,0,27.0,149,1.5271999982360285,27.0
-rooms,10,A* replan (không dự đoán),True,0,27.0,1578,16.85689999794704,27.0
-rooms,10,ST-A* (biết quỹ đạo),True,0,27.0,116,1.7526999981782865,27.0
-rooms,10,A* tĩnh (bỏ qua vật cản),True,0,21.0,110,0.7967000019561965,21.0
-rooms,10,A* replan (không dự đoán),True,0,23.0,739,5.261199999949895,21.0
-rooms,10,ST-A* (biết quỹ đạo),True,0,21.0,23,0.26960000104736537,21.0
-rooms,10,A* tĩnh (bỏ qua vật cản),False,1,20.0,82,0.98230000003241,20.0
-rooms,10,A* replan (không dự đoán),True,0,22.0,695,5.887199997232528,20.0
-rooms,10,ST-A* (biết quỹ đạo),True,0,20.0,46,0.9135000000242144,20.0
-rooms,10,A* tĩnh (bỏ qua vật cản),False,1,32.0,228,1.837399999203626,32.0
-rooms,10,A* replan (không dự đoán),True,0,34.0,3046,26.35999999984051,32.0
-rooms,10,ST-A* (biết quỹ đạo),True,0,32.0,52,0.7103000025381334,32.0
-rooms,10,A* tĩnh (bỏ qua vật cản),True,0,24.0,107,0.7172999976319261,24.0
-rooms,10,A* replan (không dự đoán),True,0,24.0,992,7.941799998661736,24.0
-rooms,10,ST-A* (biết quỹ đạo),True,0,24.0,52,0.4535000007308554,24.0
-rooms,10,A* tĩnh (bỏ qua vật cản),False,4,24.0,125,0.969600001553772,24.0
-rooms,10,A* replan (không dự đoán),False,1,36.0,2125,18.86650000233203,24.0
-rooms,10,ST-A* (biết quỹ đạo),True,0,25.0,103,1.4898000008543022,24.0
-rooms,10,A* tĩnh (bỏ qua vật cản),True,0,36.0,298,2.0500999999057967,36.0
-rooms,10,A* replan (không dự đoán),True,0,36.0,4001,46.440400001301896,36.0
-rooms,10,ST-A* (biết quỹ đạo),True,0,36.0,78,0.7627000013599172,36.0
-rooms,10,A* tĩnh (bỏ qua vật cản),True,0,22.0,97,1.7250999990210403,22.0
-rooms,10,A* replan (không dự đoán),True,0,22.0,692,9.33660000009695,22.0
-rooms,10,ST-A* (biết quỹ đạo),True,0,22.0,64,1.0731000002124347,22.0
-rooms,10,A* tĩnh (bỏ qua vật cản),False,4,21.0,25,0.31739999758428894,21.0
-rooms,10,A* replan (không dự đoán),True,0,21.0,314,4.047499998705462,21.0
-rooms,10,ST-A* (biết quỹ đạo),True,0,21.0,46,0.7642999989911914,21.0
-rooms,10,A* tĩnh (bỏ qua vật cản),True,0,28.0,159,1.0645999973348808,28.0
-rooms,10,A* replan (không dự đoán),False,2,45.0,3138,26.225499997963198,28.0
-rooms,10,ST-A* (biết quỹ đạo),True,0,28.0,46,0.5240999998932239,28.0
-rooms,10,A* tĩnh (bỏ qua vật cản),False,1,30.0,297,2.9615999992529396,30.0
-rooms,10,A* replan (không dự đoán),False,1,31.0,3372,23.288700002012774,30.0
-rooms,10,ST-A* (biết quỹ đạo),True,0,30.0,58,0.9645000027376227,30.0
-rooms,10,A* tĩnh (bỏ qua vật cản),False,1,26.0,154,1.62570000247797,26.0
-rooms,10,A* replan (không dự đoán),False,1,,36159,336.82799999951385,26.0
-rooms,10,ST-A* (biết quỹ đạo),True,0,27.0,140,2.1777000001748092,26.0
-rooms,10,A* tĩnh (bỏ qua vật cản),True,0,19.0,66,0.5266000007395633,19.0
-rooms,10,A* replan (không dự đoán),True,0,19.0,530,3.773399999772664,19.0
-rooms,10,ST-A* (biết quỹ đạo),True,0,19.0,25,0.3032000022358261,19.0
-rooms,10,A* tĩnh (bỏ qua vật cản),False,1,34.0,306,3.2976000002236106,34.0
-rooms,10,A* replan (không dự đoán),True,0,36.0,4659,44.967199999518925,34.0
-rooms,10,ST-A* (biết quỹ đạo),True,0,34.0,55,0.9829000009631272,34.0
-rooms,10,A* tĩnh (bỏ qua vật cản),False,1,22.0,33,0.4081999977643136,22.0
-rooms,10,A* replan (không dự đoán),True,0,23.0,725,8.603000002040062,22.0
-rooms,10,ST-A* (biết quỹ đạo),True,0,22.0,49,0.8651999996800441,22.0
-rooms,10,A* tĩnh (bỏ qua vật cản),False,1,25.0,114,0.9743000009621028,25.0
-rooms,10,A* replan (không dự đoán),True,0,29.0,1066,7.6432999994722195,25.0
-rooms,10,ST-A* (biết quỹ đạo),True,0,26.0,274,3.8471000007120892,25.0
-rooms,10,A* tĩnh (bỏ qua vật cản),True,0,19.0,80,0.9137999986705836,19.0
-rooms,10,A* replan (không dự đoán),True,0,22.0,1037,6.5993000025628135,19.0
-rooms,10,ST-A* (biết quỹ đạo),True,0,19.0,39,0.5868000007467344,19.0
-rooms,10,A* tĩnh (bỏ qua vật cản),True,0,27.0,143,1.776699999027187,27.0
-rooms,10,A* replan (không dự đoán),True,0,27.0,681,9.24230000237003,27.0
-rooms,10,ST-A* (biết quỹ đạo),True,0,27.0,59,1.0243000033369754,27.0
-rooms,10,A* tĩnh (bỏ qua vật cản),True,0,22.0,114,0.6831999999121763,22.0
-rooms,10,A* replan (không dự đoán),True,0,28.0,1154,7.49780000114697,22.0
-rooms,10,ST-A* (biết quỹ đạo),True,0,22.0,47,0.47959999938029796,22.0
-rooms,10,A* tĩnh (bỏ qua vật cản),True,0,18.0,44,0.6686000015179161,18.0
-rooms,10,A* replan (không dự đoán),True,0,18.0,466,6.179500000143889,18.0
-rooms,10,ST-A* (biết quỹ đạo),True,0,18.0,35,0.4991999994672369,18.0
-rooms,10,A* tĩnh (bỏ qua vật cản),True,0,22.0,107,1.2923000031150877,22.0
-rooms,10,A* replan (không dự đoán),True,0,22.0,903,11.341699999320554,22.0
-rooms,10,ST-A* (biết quỹ đạo),True,0,22.0,49,0.8969999980763532,22.0
-rooms,10,A* tĩnh (bỏ qua vật cản),True,0,25.0,117,1.498199999332428,25.0
-rooms,10,A* replan (không dự đoán),False,1,26.0,1051,8.902800000214484,25.0
-rooms,10,ST-A* (biết quỹ đạo),True,0,25.0,72,1.1369999992894009,25.0
-rooms,10,A* tĩnh (bỏ qua vật cản),True,0,22.0,96,0.6302000001596753,22.0
-rooms,10,A* replan (không dự đoán),True,0,22.0,378,2.6709000012488104,22.0
-rooms,10,ST-A* (biết quỹ đạo),True,0,22.0,56,0.5751000026066322,22.0
-rooms,10,A* tĩnh (bỏ qua vật cản),False,2,30.0,279,1.7656999989412725,30.0
-rooms,10,A* replan (không dự đoán),True,0,44.0,5784,43.13969999930123,30.0
-rooms,10,ST-A* (biết quỹ đạo),True,0,32.0,227,2.428799998597242,30.0
-rooms,10,A* tĩnh (bỏ qua vật cản),True,0,31.0,203,1.426700000592973,31.0
-rooms,10,A* replan (không dự đoán),True,0,32.0,2304,18.494199997803662,31.0
-rooms,10,ST-A* (biết quỹ đạo),True,0,31.0,72,1.339499998721294,31.0
-rooms,10,A* tĩnh (bỏ qua vật cản),True,0,20.0,48,0.6164000005810522,20.0
-rooms,10,A* replan (không dự đoán),True,0,20.0,447,3.959400000894675,20.0
-rooms,10,ST-A* (biết quỹ đạo),True,0,20.0,50,1.0075999998662155,20.0
-rooms,10,A* tĩnh (bỏ qua vật cản),True,0,28.0,237,1.8960999987029936,28.0
-rooms,10,A* replan (không dự đoán),True,0,28.0,2521,24.96389999942039,28.0
-rooms,10,ST-A* (biết quỹ đạo),True,0,28.0,56,0.5010999993828591,28.0
-rooms,10,A* tĩnh (bỏ qua vật cản),False,2,23.0,55,0.7067999977152795,23.0
-rooms,10,A* replan (không dự đoán),True,0,28.0,1620,19.19600000110222,23.0
-rooms,10,ST-A* (biết quỹ đạo),True,0,25.0,244,3.406399999221321,23.0
-rooms,10,A* tĩnh (bỏ qua vật cản),True,0,28.0,156,1.2113999982830137,28.0
-rooms,10,A* replan (không dự đoán),True,0,34.0,3216,32.690500000171596,28.0
-rooms,10,ST-A* (biết quỹ đạo),True,0,28.0,73,0.7026000021141954,28.0
-rooms,10,A* tĩnh (bỏ qua vật cản),True,0,21.0,99,0.7829999995010439,21.0
-rooms,10,A* replan (không dự đoán),True,0,31.0,2173,22.384500000043772,21.0
-rooms,10,ST-A* (biết quỹ đạo),True,0,21.0,32,0.3728000010596588,21.0
-rooms,20,A* tĩnh (bỏ qua vật cản),True,0,30.0,190,2.0425999973667786,30.0
-rooms,20,A* replan (không dự đoán),True,0,37.0,3119,18.7657999995281,30.0
-rooms,20,ST-A* (biết quỹ đạo),True,0,30.0,111,1.914500000566477,30.0
-rooms,20,A* tĩnh (bỏ qua vật cản),False,1,32.0,173,1.5738999973109458,32.0
-rooms,20,A* replan (không dự đoán),True,0,48.0,3211,26.647399998182664,32.0
-rooms,20,ST-A* (biết quỹ đạo),True,0,33.0,128,2.6270000016666017,32.0
-rooms,20,A* tĩnh (bỏ qua vật cản),False,1,34.0,235,2.1075000004202593,34.0
-rooms,20,A* replan (không dự đoán),False,3,170.0,22610,137.42290000300272,34.0
-rooms,20,ST-A* (biết quỹ đạo),True,0,34.0,66,0.7392000006802846,34.0
-rooms,20,A* tĩnh (bỏ qua vật cản),False,6,29.0,270,3.180100000463426,29.0
-rooms,20,A* replan (không dự đoán),True,0,43.0,7632,51.29759999908856,29.0
-rooms,20,ST-A* (biết quỹ đạo),True,0,36.0,772,9.453999999095686,29.0
-rooms,20,A* tĩnh (bỏ qua vật cản),False,3,35.0,356,2.0709999989776406,35.0
-rooms,20,A* replan (không dự đoán),False,1,44.0,9432,75.96039999771165,35.0
-rooms,20,ST-A* (biết quỹ đạo),True,0,36.0,132,1.1319000004732516,35.0
-rooms,20,A* tĩnh (bỏ qua vật cản),False,1,25.0,149,0.9502000029897317,25.0
-rooms,20,A* replan (không dự đoán),True,0,27.0,1502,9.199500000249827,25.0
-rooms,20,ST-A* (biết quỹ đạo),True,0,25.0,55,0.5596000009973068,25.0
-rooms,20,A* tĩnh (bỏ qua vật cản),False,3,25.0,104,0.6742000005033333,25.0
-rooms,20,A* replan (không dự đoán),False,1,37.0,2392,23.740799999359297,25.0
-rooms,20,ST-A* (biết quỹ đạo),True,0,28.0,107,1.8216999997093808,25.0
-rooms,20,A* tĩnh (bỏ qua vật cản),False,1,32.0,221,2.439899999444606,32.0
-rooms,20,A* replan (không dự đoán),True,0,34.0,2692,28.247900001588278,32.0
-rooms,20,ST-A* (biết quỹ đạo),True,0,33.0,123,1.8082999995385762,32.0
-rooms,20,A* tĩnh (bỏ qua vật cản),True,0,25.0,37,0.45790000149281695,25.0
-rooms,20,A* replan (không dự đoán),False,1,48.0,3577,38.65439999935916,25.0
-rooms,20,ST-A* (biết quỹ đạo),True,0,25.0,71,1.16139999954612,25.0
-rooms,20,A* tĩnh (bỏ qua vật cản),False,1,20.0,28,0.3518999983498361,20.0
-rooms,20,A* replan (không dự đoán),True,0,21.0,358,4.418500000610948,20.0
-rooms,20,ST-A* (biết quỹ đạo),True,0,20.0,59,0.9327000007033348,20.0
-rooms,20,A* tĩnh (bỏ qua vật cản),True,0,34.0,189,2.0576999995682854,34.0
-rooms,20,A* replan (không dự đoán),False,2,38.0,2959,31.250700001692167,34.0
-rooms,20,ST-A* (biết quỹ đạo),True,0,34.0,67,1.0690999988582917,34.0
-rooms,20,A* tĩnh (bỏ qua vật cản),False,2,22.0,101,1.2107999973522965,22.0
-rooms,20,A* replan (không dự đoán),False,1,23.0,1113,12.89060000272002,22.0
-rooms,20,ST-A* (biết quỹ đạo),True,0,22.0,33,0.678100001096027,22.0
-rooms,20,A* tĩnh (bỏ qua vật cản),True,0,16.0,36,0.5237999976088759,16.0
-rooms,20,A* replan (không dự đoán),True,0,16.0,250,3.7488999987544958,16.0
-rooms,20,ST-A* (biết quỹ đạo),True,0,16.0,57,0.9014000024762936,16.0
-rooms,20,A* tĩnh (bỏ qua vật cản),True,0,29.0,175,1.2935000013385434,29.0
-rooms,20,A* replan (không dự đoán),True,0,39.0,8340,72.93570000183536,29.0
-rooms,20,ST-A* (biết quỹ đạo),True,0,29.0,60,1.253400001587579,29.0
-rooms,20,A* tĩnh (bỏ qua vật cản),False,1,31.0,251,1.8013000008068047,31.0
-rooms,20,A* replan (không dự đoán),True,0,33.0,2724,18.21650000056252,31.0
-rooms,20,ST-A* (biết quỹ đạo),True,0,31.0,54,0.8374999997613486,31.0
-rooms,20,A* tĩnh (bỏ qua vật cản),True,0,21.0,94,1.1449000012362376,21.0
-rooms,20,A* replan (không dự đoán),True,0,22.0,848,8.733599999686703,21.0
-rooms,20,ST-A* (biết quỹ đạo),True,0,21.0,53,0.9616000024834648,21.0
-rooms,20,A* tĩnh (bỏ qua vật cản),True,0,23.0,121,1.4288999991549645,23.0
-rooms,20,A* replan (không dự đoán),True,0,23.0,851,12.54470000276342,23.0
-rooms,20,ST-A* (biết quỹ đạo),True,0,23.0,37,1.947599997947691,23.0
-rooms,20,A* tĩnh (bỏ qua vật cản),True,0,20.0,38,0.2632000032463111,20.0
-rooms,20,A* replan (không dự đoán),False,1,22.0,854,8.878500000719214,20.0
-rooms,20,ST-A* (biết quỹ đạo),True,0,20.0,50,0.7175999999162741,20.0
-rooms,20,A* tĩnh (bỏ qua vật cản),True,0,26.0,106,1.364899999316549,26.0
-rooms,20,A* replan (không dự đoán),True,0,27.0,1275,10.79799999934039,26.0
-rooms,20,ST-A* (biết quỹ đạo),True,0,26.0,50,0.7199000028776936,26.0
-rooms,20,A* tĩnh (bỏ qua vật cản),False,1,20.0,42,0.6313000012596603,20.0
-rooms,20,A* replan (không dự đoán),False,2,26.0,626,8.981499999208609,20.0
-rooms,20,ST-A* (biết quỹ đạo),True,0,21.0,49,0.9481999986746814,20.0
-rooms,20,A* tĩnh (bỏ qua vật cản),False,1,31.0,229,2.2810999980720226,31.0
-rooms,20,A* replan (không dự đoán),True,0,55.0,8701,68.59310000072583,31.0
-rooms,20,ST-A* (biết quỹ đạo),True,0,32.0,144,2.040100000158418,31.0
-rooms,20,A* tĩnh (bỏ qua vật cản),True,0,26.0,96,0.6877000014355872,26.0
-rooms,20,A* replan (không dự đoán),True,0,26.0,652,5.0625999974727165,26.0
-rooms,20,ST-A* (biết quỹ đạo),True,0,26.0,83,0.8258999987447169,26.0
-rooms,20,A* tĩnh (bỏ qua vật cản),False,2,26.0,227,2.5060999978450127,26.0
-rooms,20,A* replan (không dự đoán),False,1,37.0,3504,26.818399997864617,26.0
-rooms,20,ST-A* (biết quỹ đạo),True,0,27.0,140,2.120700002706144,26.0
-rooms,20,A* tĩnh (bỏ qua vật cản),False,3,29.0,163,1.1259000020800158,29.0
-rooms,20,A* replan (không dự đoán),True,0,54.0,7970,83.47219999996014,29.0
-rooms,20,ST-A* (biết quỹ đạo),True,0,32.0,108,0.8994999989226926,29.0
-rooms,20,A* tĩnh (bỏ qua vật cản),True,0,29.0,287,3.019200001290301,29.0
-rooms,20,A* replan (không dự đoán),True,0,29.0,3055,30.391600001166807,29.0
-rooms,20,ST-A* (biết quỹ đạo),True,0,29.0,50,1.2507999999797903,29.0
-rooms,20,A* tĩnh (bỏ qua vật cản),False,2,28.0,46,0.5044999998062849,28.0
-rooms,20,A* replan (không dự đoán),True,0,33.0,1493,9.773400000995025,28.0
-rooms,20,ST-A* (biết quỹ đạo),True,0,28.0,80,0.765499997214647,28.0
-rooms,20,A* tĩnh (bỏ qua vật cản),False,2,23.0,98,1.2341000001470093,23.0
-rooms,20,A* replan (không dự đoán),True,0,38.0,3432,28.267699999560136,23.0
-rooms,20,ST-A* (biết quỹ đạo),True,0,28.0,148,1.9997000017610844,23.0
-rooms,20,A* tĩnh (bỏ qua vật cản),False,1,23.0,182,2.0564000005833805,23.0
-rooms,20,A* replan (không dự đoán),False,1,37.0,2533,16.978699997707736,23.0
-rooms,20,ST-A* (biết quỹ đạo),True,0,23.0,57,0.9694000000308733,23.0
-rooms,20,A* tĩnh (bỏ qua vật cản),False,1,32.0,71,0.5340999996406026,32.0
-rooms,20,A* replan (không dự đoán),True,0,34.0,1315,10.146600001462502,32.0
-rooms,20,ST-A* (biết quỹ đạo),True,0,32.0,100,0.9505000016361009,32.0
-rooms,20,A* tĩnh (bỏ qua vật cản),False,1,27.0,173,1.8933999999717344,27.0
-rooms,20,A* replan (không dự đoán),True,0,29.0,1702,19.23519999763812,27.0
-rooms,20,ST-A* (biết quỹ đạo),True,0,28.0,169,2.573499998106854,27.0
-maze,5,A* tĩnh (bỏ qua vật cản),False,1,38.0,110,0.7445000010193326,38.0
-maze,5,A* replan (không dự đoán),True,0,50.0,3968,25.02670000103535,38.0
-maze,5,ST-A* (biết quỹ đạo),True,0,50.0,635,4.027099999802886,38.0
-maze,5,A* tĩnh (bỏ qua vật cản),False,6,42.0,153,0.6273999970289879,42.0
-maze,5,A* replan (không dự đoán),True,0,52.0,4210,16.661900001054164,42.0
-maze,5,ST-A* (biết quỹ đạo),True,0,43.0,53,0.2944999978353735,42.0
-maze,5,A* tĩnh (bỏ qua vật cản),True,0,42.0,130,0.5553999981202651,42.0
-maze,5,A* replan (không dự đoán),True,0,42.0,2598,14.652600002591498,42.0
-maze,5,ST-A* (biết quỹ đạo),True,0,42.0,43,0.3357999994477723,42.0
-maze,5,A* tĩnh (bỏ qua vật cản),True,0,55.0,268,1.8519000004744157,55.0
-maze,5,A* replan (không dự đoán),True,0,55.0,5606,40.11759999775677,55.0
-maze,5,ST-A* (biết quỹ đạo),True,0,55.0,56,0.6971000002522487,55.0
-maze,5,A* tĩnh (bỏ qua vật cản),False,1,38.0,189,1.4489999994111713,38.0
-maze,5,A* replan (không dự đoán),False,1,77.0,7409,42.99379999793018,38.0
-maze,5,ST-A* (biết quỹ đạo),True,0,40.0,152,1.3875000004190952,38.0
-maze,5,A* tĩnh (bỏ qua vật cản),True,0,23.0,36,0.29540000105043873,23.0
-maze,5,A* replan (không dự đoán),True,0,23.0,384,2.7707999979611486,23.0
-maze,5,ST-A* (biết quỹ đạo),True,0,23.0,24,0.276400001894217,23.0
-maze,5,A* tĩnh (bỏ qua vật cản),True,0,45.0,258,2.0343999967735726,45.0
-maze,5,A* replan (không dự đoán),True,0,45.0,4555,34.59579999980633,45.0
-maze,5,ST-A* (biết quỹ đạo),True,0,45.0,80,0.9655999965616502,45.0
-maze,5,A* tĩnh (bỏ qua vật cản),True,0,27.0,79,0.768699999753153,27.0
-maze,5,A* replan (không dự đoán),True,0,27.0,788,4.056500001752283,27.0
-maze,5,ST-A* (biết quỹ đạo),True,0,27.0,36,0.5261000005702954,27.0
-maze,5,A* tĩnh (bỏ qua vật cản),True,0,66.0,360,2.57670000064536,66.0
-maze,5,A* replan (không dự đoán),True,0,66.0,12620,70.60900000215042,66.0
-maze,5,ST-A* (biết quỹ đạo),True,0,66.0,75,0.9124000025622081,66.0
-maze,5,A* tĩnh (bỏ qua vật cản),True,0,65.0,289,1.9676000010804273,65.0
-maze,5,A* replan (không dự đoán),True,0,65.0,7031,36.233200000424404,65.0
-maze,5,ST-A* (biết quỹ đạo),True,0,65.0,68,0.8325000017066486,65.0
-maze,5,A* tĩnh (bỏ qua vật cản),False,1,60.0,361,2.5260000002162997,60.0
-maze,5,A* replan (không dự đoán),True,0,76.0,8939,59.36609999844222,60.0
-maze,5,ST-A* (biết quỹ đạo),True,0,66.0,204,1.852999997936422,60.0
-maze,5,A* tĩnh (bỏ qua vật cản),True,0,41.0,177,1.0022999995271675,41.0
-maze,5,A* replan (không dự đoán),False,0,,32839,194.69670000034967,41.0
-maze,5,ST-A* (biết quỹ đạo),True,0,41.0,52,0.5144000024301931,41.0
-maze,5,A* tĩnh (bỏ qua vật cản),True,0,49.0,269,1.1059999997087289,49.0
-maze,5,A* replan (không dự đoán),True,0,49.0,4689,32.24889999910374,49.0
-maze,5,ST-A* (biết quỹ đạo),True,0,49.0,62,0.45650000174646266,49.0
-maze,5,A* tĩnh (bỏ qua vật cản),True,0,57.0,376,3.0469000012089964,57.0
-maze,5,A* replan (không dự đoán),True,0,57.0,8638,58.41799999689101,57.0
-maze,5,ST-A* (biết quỹ đạo),True,0,57.0,69,0.8560999995097518,57.0
-maze,5,A* tĩnh (bỏ qua vật cản),True,0,37.0,116,0.8012999969650991,37.0
-maze,5,A* replan (không dự đoán),True,0,73.0,6270,40.47210000135237,37.0
-maze,5,ST-A* (biết quỹ đạo),True,0,37.0,38,0.48210000022663735,37.0
-maze,5,A* tĩnh (bỏ qua vật cản),True,0,42.0,176,1.2051000012434088,42.0
-maze,5,A* replan (không dự đoán),True,0,42.0,2579,11.392500000511063,42.0
-maze,5,ST-A* (biết quỹ đạo),True,0,42.0,67,0.7572999966214411,42.0
-maze,5,A* tĩnh (bỏ qua vật cản),False,1,52.0,247,1.2562999982037582,52.0
-maze,5,A* replan (không dự đoán),True,0,58.0,6954,34.36069999952451,52.0
-maze,5,ST-A* (biết quỹ đạo),True,0,53.0,78,0.9673000022303313,52.0
-maze,5,A* tĩnh (bỏ qua vật cản),False,1,57.0,329,1.4469000016106293,57.0
-maze,5,A* replan (không dự đoán),False,1,174.0,56830,388.9509000000544,57.0
-maze,5,ST-A* (biết quỹ đạo),True,0,62.0,403,2.594999998109415,57.0
-maze,5,A* tĩnh (bỏ qua vật cản),True,0,42.0,196,1.485000000684522,42.0
-maze,5,A* replan (không dự đoán),True,0,42.0,3336,23.72330000071088,42.0
-maze,5,ST-A* (biết quỹ đạo),True,0,42.0,43,0.5442999972729012,42.0
-maze,5,A* tĩnh (bỏ qua vật cản),True,0,37.0,155,1.1713000021700282,37.0
-maze,5,A* replan (không dự đoán),True,0,37.0,1958,15.30079999793088,37.0
-maze,5,ST-A* (biết quỹ đạo),True,0,37.0,38,0.4530000005615875,37.0
-maze,5,A* tĩnh (bỏ qua vật cản),True,0,47.0,166,0.6673999996564817,47.0
-maze,5,A* replan (không dự đoán),True,0,47.0,2921,17.278799998166505,47.0
-maze,5,ST-A* (biết quỹ đạo),True,0,47.0,48,0.294700002996251,47.0
-maze,5,A* tĩnh (bỏ qua vật cản),True,0,66.0,281,1.5133000015339348,66.0
-maze,5,A* replan (không dự đoán),True,0,66.0,9017,50.06599999978789,66.0
-maze,5,ST-A* (biết quỹ đạo),True,0,66.0,70,0.8920000000216532,66.0
-maze,5,A* tĩnh (bỏ qua vật cản),True,0,49.0,221,0.9393000000272878,49.0
-maze,5,A* replan (không dự đoán),True,0,49.0,3832,23.007600000710227,49.0
-maze,5,ST-A* (biết quỹ đạo),True,0,49.0,50,0.35489999936544336,49.0
-maze,5,A* tĩnh (bỏ qua vật cản),True,0,36.0,184,0.7721000001765788,36.0
-maze,5,A* replan (không dự đoán),True,0,36.0,2405,11.40310000118916,36.0
-maze,5,ST-A* (biết quỹ đạo),True,0,36.0,59,0.3907999998773448,36.0
-maze,5,A* tĩnh (bỏ qua vật cản),False,2,33.0,93,0.37710000106017105,33.0
-maze,5,A* replan (không dự đoán),True,0,51.0,4135,16.414600002462976,33.0
-maze,5,ST-A* (biết quỹ đạo),True,0,51.0,497,2.3705000021436717,33.0
-maze,5,A* tĩnh (bỏ qua vật cản),False,1,45.0,316,1.3548999995691702,45.0
-maze,5,A* replan (không dự đoán),True,0,47.0,5641,38.56639999867184,45.0
-maze,5,ST-A* (biết quỹ đạo),True,0,47.0,51,0.3685000010591466,45.0
-maze,5,A* tĩnh (bỏ qua vật cản),True,0,42.0,164,0.5995999999868218,42.0
-maze,5,A* replan (không dự đoán),True,0,42.0,2532,11.006900000211317,42.0
-maze,5,ST-A* (biết quỹ đạo),True,0,42.0,43,0.3757999984372873,42.0
-maze,5,A* tĩnh (bỏ qua vật cản),True,0,29.0,111,0.4941000006510876,29.0
-maze,5,A* replan (không dự đoán),True,0,29.0,1267,6.650999999692431,29.0
-maze,5,ST-A* (biết quỹ đạo),True,0,29.0,50,0.3451999982644338,29.0
-maze,5,A* tĩnh (bỏ qua vật cản),False,1,45.0,219,1.5715000008640345,45.0
-maze,5,A* replan (không dự đoán),True,0,45.0,3208,21.708000000216998,45.0
-maze,5,ST-A* (biết quỹ đạo),True,0,45.0,78,1.0984000000462402,45.0
-maze,5,A* tĩnh (bỏ qua vật cản),True,0,60.0,236,1.7487000004621223,60.0
-maze,5,A* replan (không dự đoán),True,0,60.0,6951,51.64440000226023,60.0
-maze,5,ST-A* (biết quỹ đạo),True,0,60.0,64,0.8109999980661087,60.0
-maze,10,A* tĩnh (bỏ qua vật cản),False,1,35.0,170,0.9180999986710958,35.0
-maze,10,A* replan (không dự đoán),True,0,73.0,9930,61.57779999921331,35.0
-maze,10,ST-A* (biết quỹ đạo),True,0,46.0,809,4.19770000007702,35.0
-maze,10,A* tĩnh (bỏ qua vật cản),False,2,52.0,301,2.3517999979958404,52.0
-maze,10,A* replan (không dự đoán),False,0,,29943,166.83760000159964,52.0
-maze,10,ST-A* (biết quỹ đạo),True,0,55.0,105,1.1400999974284787,52.0
-maze,10,A* tĩnh (bỏ qua vật cản),False,1,39.0,139,1.2239999996381812,39.0
-maze,10,A* replan (không dự đoán),False,1,52.0,4380,30.71079999790527,39.0
-maze,10,ST-A* (biết quỹ đạo),True,0,48.0,409,3.3356999992975034,39.0
-maze,10,A* tĩnh (bỏ qua vật cản),True,0,25.0,44,0.27299999783281237,25.0
-maze,10,A* replan (không dự đoán),True,0,25.0,449,2.899500002968125,25.0
-maze,10,ST-A* (biết quỹ đạo),True,0,25.0,26,0.22510000053443946,25.0
-maze,10,A* tĩnh (bỏ qua vật cản),True,0,57.0,358,2.8452000005927403,57.0
-maze,10,A* replan (không dự đoán),True,0,57.0,8015,53.16029999812599,57.0
-maze,10,ST-A* (biết quỹ đạo),True,0,57.0,79,1.0685999986890238,57.0
-maze,10,A* tĩnh (bỏ qua vật cản),False,3,26.0,60,0.4489999992074445,26.0
-maze,10,A* replan (không dự đoán),False,1,33.0,1240,9.245799999916926,26.0
-maze,10,ST-A* (biết quỹ đạo),True,0,31.0,46,0.5338000009942334,26.0
-maze,10,A* tĩnh (bỏ qua vật cản),False,3,53.0,299,2.333199998247437,53.0
-maze,10,A* replan (không dự đoán),True,0,87.0,18246,143.50330000161193,53.0
-maze,10,ST-A* (biết quỹ đạo),True,0,83.0,2973,33.665599999949336,53.0
-maze,10,A* tĩnh (bỏ qua vật cản),True,0,27.0,89,0.6591999990632758,27.0
-maze,10,A* replan (không dự đoán),False,0,,47796,304.9511999997776,27.0
-maze,10,ST-A* (biết quỹ đạo),True,0,27.0,31,0.374700000975281,27.0
-maze,10,A* tĩnh (bỏ qua vật cản),False,1,39.0,180,0.8189000000129454,39.0
-maze,10,A* replan (không dự đoán),True,0,61.0,7042,41.14839999965625,39.0
-maze,10,ST-A* (biết quỹ đạo),True,0,55.0,347,1.71309999859659,39.0
-maze,10,A* tĩnh (bỏ qua vật cản),True,0,41.0,128,0.5681000002368819,41.0
-maze,10,A* replan (không dự đoán),True,0,83.0,5933,41.093600000749575,41.0
-maze,10,ST-A* (biết quỹ đạo),True,0,41.0,42,0.29689999792026356,41.0
-maze,10,A* tĩnh (bỏ qua vật cản),False,2,32.0,101,0.4766000020026695,32.0
-maze,10,A* replan (không dự đoán),False,0,,19373,111.64759999883245,32.0
-maze,10,ST-A* (biết quỹ đạo),True,0,84.0,5120,24.537999997846782,32.0
-maze,10,A* tĩnh (bỏ qua vật cản),False,5,56.0,331,1.504299998487113,56.0
-maze,10,A* replan (không dự đoán),False,0,,81445,454.9647999992885,56.0
-maze,10,ST-A* (biết quỹ đạo),True,0,90.0,8418,43.37229999873671,56.0
-maze,10,A* tĩnh (bỏ qua vật cản),False,1,37.0,189,0.847399998747278,37.0
-maze,10,A* replan (không dự đoán),True,0,41.0,3106,13.898100001824787,37.0
-maze,10,ST-A* (biết quỹ đạo),True,0,41.0,176,1.0436000011395663,37.0
-maze,10,A* tĩnh (bỏ qua vật cản),False,1,33.0,68,0.3372999999555759,33.0
-maze,10,A* replan (không dự đoán),False,1,,39669,251.4986999995017,33.0
-maze,10,ST-A* (biết quỹ đạo),True,0,37.0,171,0.9467999989283271,33.0
-maze,10,A* tĩnh (bỏ qua vật cản),False,1,39.0,225,0.9989999998651911,39.0
-maze,10,A* replan (không dự đoán),True,0,43.0,3842,21.071999999549007,39.0
-maze,10,ST-A* (biết quỹ đạo),True,0,39.0,40,0.30750000223633833,39.0
-maze,10,A* tĩnh (bỏ qua vật cản),True,0,48.0,134,1.0186999970756005,48.0
-maze,10,A* replan (không dự đoán),True,0,48.0,2830,19.898999998986255,48.0
-maze,10,ST-A* (biết quỹ đạo),True,0,48.0,78,0.9542999978293665,48.0
-maze,10,A* tĩnh (bỏ qua vật cản),False,1,66.0,403,2.6566000015009195,66.0
-maze,10,A* replan (không dự đoán),False,2,200.0,67371,351.25239999979385,66.0
-maze,10,ST-A* (biết quỹ đạo),True,0,70.0,475,4.7814999998081475,66.0
-maze,10,A* tĩnh (bỏ qua vật cản),False,1,47.0,274,1.9572999990487006,47.0
-maze,10,A* replan (không dự đoán),False,0,,52278,325.957400000334,47.0
-maze,10,ST-A* (biết quỹ đạo),True,0,51.0,246,2.433599998767022,47.0
-maze,10,A* tĩnh (bỏ qua vật cản),True,0,54.0,313,2.3123999999370426,54.0
-maze,10,A* replan (không dự đoán),True,0,58.0,6581,45.55389999950421,54.0
-maze,10,ST-A* (biết quỹ đạo),True,0,54.0,66,0.7861000012781005,54.0
-maze,10,A* tĩnh (bỏ qua vật cản),False,2,31.0,113,0.4824999996344559,31.0
-maze,10,A* replan (không dự đoán),True,0,55.0,7703,46.26339999958873,31.0
-maze,10,ST-A* (biết quỹ đạo),True,0,40.0,275,1.4229999978851993,31.0
-maze,10,A* tĩnh (bỏ qua vật cản),True,0,34.0,136,1.0059999985969625,34.0
-maze,10,A* replan (không dự đoán),False,1,51.0,7781,41.90210000160732,34.0
-maze,10,ST-A* (biết quỹ đạo),True,0,34.0,35,0.44659999912255444,34.0
-maze,10,A* tĩnh (bỏ qua vật cản),False,6,51.0,224,1.528400000097463,51.0
-maze,10,A* replan (không dự đoán),False,2,167.0,16380,85.0023000020883,51.0
-maze,10,ST-A* (biết quỹ đạo),True,0,79.0,597,6.133400001999689,51.0
-maze,10,A* tĩnh (bỏ qua vật cản),True,0,33.0,120,0.8546999997633975,33.0
-maze,10,A* replan (không dự đoán),False,2,44.0,2106,11.234699999477016,33.0
-maze,10,ST-A* (biết quỹ đạo),True,0,33.0,43,0.5261999976937659,33.0
-maze,10,A* tĩnh (bỏ qua vật cản),True,0,50.0,219,1.73960000029183,50.0
-maze,10,A* replan (không dự đoán),True,0,50.0,4214,19.718200001079822,50.0
-maze,10,ST-A* (biết quỹ đạo),True,0,50.0,51,0.7488000010198448,50.0
-maze,10,A* tĩnh (bỏ qua vật cản),False,1,60.0,380,1.6328000019711908,60.0
-maze,10,A* replan (không dự đoán),False,1,65.0,5415,37.55939999973634,60.0
-maze,10,ST-A* (biết quỹ đạo),True,0,65.0,378,2.031899999565212,60.0
-maze,10,A* tĩnh (bỏ qua vật cản),False,1,46.0,225,1.6324999996868428,46.0
-maze,10,A* replan (không dự đoán),True,0,138.0,3344,17.29960000011488,46.0
-maze,10,ST-A* (biết quỹ đạo),True,0,47.0,99,1.016999998682877,46.0
-maze,10,A* tĩnh (bỏ qua vật cản),False,1,42.0,158,0.8412999995925929,42.0
-maze,10,A* replan (không dự đoán),False,2,99.0,22641,140.61099999889848,42.0
-maze,10,ST-A* (biết quỹ đạo),True,0,62.0,1870,14.001700001244899,42.0
-maze,10,A* tĩnh (bỏ qua vật cản),True,0,26.0,67,0.5362000010791235,26.0
-maze,10,A* replan (không dự đoán),True,0,27.0,1247,7.811900002707262,26.0
-maze,10,ST-A* (biết quỹ đạo),True,0,26.0,34,0.44830000115325674,26.0
-maze,10,A* tĩnh (bỏ qua vật cản),False,1,46.0,112,0.8520000010321382,46.0
-maze,10,A* replan (không dự đoán),False,2,91.0,4335,27.78079999916372,46.0
-maze,10,ST-A* (biết quỹ đạo),True,0,49.0,117,0.8005999989109114,46.0
-maze,10,A* tĩnh (bỏ qua vật cản),True,0,62.0,466,3.2193999977607746,62.0
-maze,10,A* replan (không dự đoán),True,0,62.0,10918,53.99770000076387,62.0
-maze,10,ST-A* (biết quỹ đạo),True,0,62.0,88,1.0077000006276648,62.0
-maze,20,A* tĩnh (bỏ qua vật cản),False,1,34.0,80,0.3642999981821049,34.0
-maze,20,A* replan (không dự đoán),False,0,,21499,114.5312999979069,34.0
-maze,20,ST-A* (biết quỹ đạo),True,0,37.0,59,0.3485999986878596,34.0
-maze,20,A* tĩnh (bỏ qua vật cản),False,3,67.0,455,3.4090999979525805,67.0
-maze,20,A* replan (không dự đoán),False,1,,58601,355.1733000022068,67.0
-maze,20,ST-A* (biết quỹ đạo),True,0,71.0,205,1.9867000009980984,67.0
-maze,20,A* tĩnh (bỏ qua vật cản),False,7,52.0,211,1.425599999492988,52.0
-maze,20,A* replan (không dự đoán),False,9,125.0,13444,84.9196999988635,52.0
-maze,20,ST-A* (biết quỹ đạo),True,0,56.0,254,2.321500000107335,52.0
-maze,20,A* tĩnh (bỏ qua vật cản),False,3,46.0,179,0.8035999999265186,46.0
-maze,20,A* replan (không dự đoán),True,0,54.0,4519,19.894299999577925,46.0
-maze,20,ST-A* (biết quỹ đạo),True,0,53.0,291,1.5841999993426725,46.0
-maze,20,A* tĩnh (bỏ qua vật cản),False,5,67.0,448,2.2285999984887894,67.0
-maze,20,A* replan (không dự đoán),False,3,183.0,32583,204.72700000027544,67.0
-maze,20,ST-A* (biết quỹ đạo),True,0,70.0,606,3.634699998656288,67.0
-maze,20,A* tĩnh (bỏ qua vật cản),False,1,31.0,64,0.2813000028254464,31.0
-maze,20,A* replan (không dự đoán),False,2,88.0,2446,11.041900001146132,31.0
-maze,20,ST-A* (biết quỹ đạo),True,0,36.0,114,0.5884999991394579,31.0
-maze,20,A* tĩnh (bỏ qua vật cản),False,4,53.0,212,0.9344999998575076,53.0
-maze,20,A* replan (không dự đoán),False,1,164.0,16509,106.46379999889177,53.0
-maze,20,ST-A* (biết quỹ đạo),True,0,55.0,90,0.5400999980338383,53.0
-maze,20,A* tĩnh (bỏ qua vật cản),False,2,77.0,196,1.2396999991324265,77.0
-maze,20,A* replan (không dự đoán),True,0,79.0,8437,50.936199997522635,77.0
-maze,20,ST-A* (biết quỹ đạo),True,0,79.0,83,0.6738000010955147,77.0
-maze,20,A* tĩnh (bỏ qua vật cản),False,2,64.0,400,1.688699998339871,64.0
-maze,20,A* replan (không dự đoán),False,0,,64799,361.03739999816753,64.0
-maze,20,ST-A* (biết quỹ đạo),True,0,70.0,576,3.187000002071727,64.0
-maze,20,A* tĩnh (bỏ qua vật cản),True,0,39.0,188,1.22660000124597,39.0
-maze,20,A* replan (không dự đoán),True,0,48.0,4193,17.856700000265846,39.0
-maze,20,ST-A* (biết quỹ đạo),True,0,39.0,41,0.3044000004592817,39.0
-maze,20,A* tĩnh (bỏ qua vật cản),False,14,35.0,90,0.714400001015747,35.0
-maze,20,A* replan (không dự đoán),False,1,127.0,13156,79.30929999929504,35.0
-maze,20,ST-A* (biết quỹ đạo),True,0,50.0,534,4.919500002870336,35.0
-maze,20,A* tĩnh (bỏ qua vật cản),False,6,60.0,274,2.0447999995667487,60.0
-maze,20,A* replan (không dự đoán),False,2,123.0,21871,137.80039999983273,60.0
-maze,20,ST-A* (biết quỹ đạo),True,0,70.0,606,5.417799999122508,60.0
-maze,20,A* tĩnh (bỏ qua vật cản),False,1,65.0,240,1.7283999986830167,65.0
-maze,20,A* replan (không dự đoán),False,0,,26620,148.9681000020937,65.0
-maze,20,ST-A* (biết quỹ đạo),True,0,75.0,663,4.548799999611219,65.0
-maze,20,A* tĩnh (bỏ qua vật cản),False,7,37.0,206,1.4172000010148622,37.0
-maze,20,A* replan (không dự đoán),False,1,92.0,13738,83.34470000045258,37.0
-maze,20,ST-A* (biết quỹ đạo),True,0,39.0,69,0.659499997709645,37.0
-maze,20,A* tĩnh (bỏ qua vật cản),False,3,42.0,227,1.030499999615131,42.0
-maze,20,A* replan (không dự đoán),True,0,50.0,5149,30.85819999978412,42.0
-maze,20,ST-A* (biết quỹ đạo),True,0,48.0,426,2.300299998751143,42.0
-maze,20,A* tĩnh (bỏ qua vật cản),False,4,45.0,325,1.5935000010358635,45.0
-maze,20,A* replan (không dự đoán),False,0,,54960,332.0515000013984,45.0
-maze,20,ST-A* (biết quỹ đạo),True,0,50.0,336,1.9709000007424038,45.0
-maze,20,A* tĩnh (bỏ qua vật cản),False,10,48.0,204,1.2632999969355296,48.0
-maze,20,A* replan (không dự đoán),False,3,140.0,12220,82.31050000176765,48.0
-maze,20,ST-A* (biết quỹ đạo),True,0,59.0,508,3.2033000024966896,48.0
-maze,20,A* tĩnh (bỏ qua vật cản),False,6,60.0,263,1.6548999992664903,60.0
-maze,20,A* replan (không dự đoán),True,0,73.0,9938,63.48399999842513,60.0
-maze,20,ST-A* (biết quỹ đạo),True,0,68.0,431,4.048400001920527,60.0
-maze,20,A* tĩnh (bỏ qua vật cản),False,2,33.0,155,0.8631000018795021,33.0
-maze,20,A* replan (không dự đoán),False,1,43.0,3181,16.988800001854543,33.0
-maze,20,ST-A* (biết quỹ đạo),True,0,43.0,350,2.0672999999078456,33.0
-maze,20,A* tĩnh (bỏ qua vật cản),False,1,53.0,280,1.1758000000554603,53.0
-maze,20,A* replan (không dự đoán),False,0,,39315,181.0373999978765,53.0
-maze,20,ST-A* (biết quỹ đạo),True,0,63.0,1139,5.563099999562837,53.0
-maze,20,A* tĩnh (bỏ qua vật cản),False,2,40.0,113,0.8340999993379228,40.0
-maze,20,A* replan (không dự đoán),False,0,,43426,227.10139999981038,40.0
-maze,20,ST-A* (biết quỹ đạo),True,0,45.0,264,2.059999998891726,40.0
-maze,20,A* tĩnh (bỏ qua vật cản),False,2,40.0,99,0.7835000033082906,40.0
-maze,20,A* replan (không dự đoán),False,4,,24001,143.8983999978518,40.0
-maze,20,ST-A* (biết quỹ đạo),True,0,41.0,118,1.1901999969268218,40.0
-maze,20,A* tĩnh (bỏ qua vật cản),False,1,40.0,238,1.2728000001516193,40.0
-maze,20,A* replan (không dự đoán),True,0,80.0,10888,74.24340000216034,40.0
-maze,20,ST-A* (biết quỹ đạo),True,0,55.0,994,6.97040000159177,40.0
-maze,20,A* tĩnh (bỏ qua vật cản),False,5,71.0,322,1.5836999991734046,71.0
-maze,20,A* replan (không dự đoán),False,10,,30558,179.18959999951767,71.0
-maze,20,ST-A* (biết quỹ đạo),True,0,78.0,566,3.5182999999960884,71.0
-maze,20,A* tĩnh (bỏ qua vật cản),False,2,45.0,147,1.2161999984527938,45.0
-maze,20,A* replan (không dự đoán),False,1,150.0,18150,99.29089999786811,45.0
-maze,20,ST-A* (biết quỹ đạo),True,0,60.0,344,2.864800000679679,45.0
-maze,20,A* tĩnh (bỏ qua vật cản),False,3,65.0,340,2.274599999509519,65.0
-maze,20,A* replan (không dự đoán),False,0,,36964,218.00110000185668,65.0
-maze,20,ST-A* (biết quỹ đạo),True,0,77.0,1093,9.69989999794052,65.0
-maze,20,A* tĩnh (bỏ qua vật cản),False,2,29.0,84,0.6806999990658369,29.0
-maze,20,A* replan (không dự đoán),True,0,74.0,7199,46.26070000085747,29.0
-maze,20,ST-A* (biết quỹ đạo),True,0,37.0,102,1.3275999990582932,29.0
-maze,20,A* tĩnh (bỏ qua vật cản),False,9,50.0,246,1.6259999974863604,50.0
-maze,20,A* replan (không dự đoán),True,0,59.0,5637,34.76980000050389,50.0
-maze,20,ST-A* (biết quỹ đạo),True,0,54.0,138,0.840000000607688,50.0
-maze,20,A* tĩnh (bỏ qua vật cản),False,12,53.0,307,2.5393999967491254,53.0
-maze,20,A* replan (không dự đoán),False,3,86.0,5330,34.95130000010249,53.0
-maze,20,ST-A* (biết quỹ đạo),True,0,62.0,295,3.187000002071727,53.0
-maze,20,A* tĩnh (bỏ qua vật cản),True,0,43.0,193,1.6821999997773673,43.0
-maze,20,A* replan (không dự đoán),True,0,43.0,2223,17.299700000876328,43.0
-maze,20,ST-A* (biết quỹ đạo),True,0,43.0,55,0.7987999997567385,43.0
+map,n_obs,algo,ok,collisions,time_steps,expansions,ms,lb,max_open,states_stored
+random-10,5,A* tĩnh (bỏ qua vật cản),False,1,26.0,41,0.7277000004251022,26.0,84,124
+random-10,5,A* replan (không dự đoán),True,0,28.0,510,8.300800000142772,26.0,83,123
+random-10,5,ST-A* (biết quỹ đạo),True,0,26.0,43,1.138899999205023,26.0,213,255
+random-10,5,A* tĩnh (bỏ qua vật cản),True,0,16.0,21,0.46930000098655,16.0,36,56
+random-10,5,A* replan (không dự đoán),True,0,16.0,197,2.2938000001886394,16.0,36,56
+random-10,5,ST-A* (biết quỹ đạo),True,0,16.0,17,0.4755000009026844,16.0,96,112
+random-10,5,A* tĩnh (bỏ qua vật cản),True,0,26.0,88,1.0723000013967976,26.0,166,168
+random-10,5,A* replan (không dự đoán),True,0,26.0,611,5.723099999158876,26.0,154,164
+random-10,5,ST-A* (biết quỹ đạo),True,0,26.0,27,0.6747000006726012,26.0,187,213
+random-10,5,A* tĩnh (bỏ qua vật cản),True,0,21.0,96,0.7286000000021886,21.0,113,157
+random-10,5,A* replan (không dự đoán),True,0,21.0,676,5.941899999015732,21.0,113,157
+random-10,5,ST-A* (biết quỹ đạo),True,0,21.0,22,0.34619999860296957,21.0,128,149
+random-10,5,A* tĩnh (bỏ qua vật cản),True,0,19.0,60,0.7840000034775585,19.0,45,96
+random-10,5,A* replan (không dự đoán),True,0,19.0,475,5.821400001877919,19.0,45,96
+random-10,5,ST-A* (biết quỹ đạo),True,0,19.0,20,0.5240999998932239,19.0,123,142
+random-10,5,A* tĩnh (bỏ qua vật cản),True,0,16.0,59,0.5540999991353601,16.0,75,91
+random-10,5,A* replan (không dự đoán),True,0,16.0,402,4.621399999450659,16.0,76,91
+random-10,5,ST-A* (biết quỹ đạo),True,0,16.0,17,0.3324999997857958,16.0,100,116
+random-10,5,A* tĩnh (bỏ qua vật cản),True,0,21.0,91,1.4880000017001294,21.0,143,147
+random-10,5,A* replan (không dự đoán),True,0,21.0,647,8.597899999585934,21.0,123,137
+random-10,5,ST-A* (biết quỹ đạo),True,0,21.0,22,0.6319999993138481,21.0,144,165
+random-10,5,A* tĩnh (bỏ qua vật cản),True,0,22.0,131,1.5109999985725153,22.0,181,203
+random-10,5,A* replan (không dự đoán),True,0,22.0,1198,17.141199998150114,22.0,181,203
+random-10,5,ST-A* (biết quỹ đạo),True,0,22.0,23,0.6680000005871989,22.0,153,175
+random-10,5,A* tĩnh (bỏ qua vật cản),True,0,23.0,80,1.039300001139054,23.0,126,144
+random-10,5,A* replan (không dự đoán),True,0,23.0,708,8.195999998861225,23.0,126,144
+random-10,5,ST-A* (biết quỹ đạo),True,0,23.0,24,0.6189999985508621,23.0,146,169
+random-10,5,A* tĩnh (bỏ qua vật cản),False,1,18.0,54,0.794700001279125,18.0,89,111
+random-10,5,A* replan (không dự đoán),False,1,27.0,652,8.993300001748139,18.0,84,108
+random-10,5,ST-A* (biết quỹ đạo),True,0,18.0,20,0.5544999985431787,18.0,101,120
+random-10,5,A* tĩnh (bỏ qua vật cản),True,0,17.0,18,0.19289999909233302,17.0,53,70
+random-10,5,A* replan (không dự đoán),True,0,18.0,332,4.63589999708347,17.0,107,143
+random-10,5,ST-A* (biết quỹ đạo),True,0,17.0,18,0.38750000021536835,17.0,120,137
+random-10,5,A* tĩnh (bỏ qua vật cản),True,0,17.0,18,0.3144000002066605,17.0,63,80
+random-10,5,A* replan (không dự đoán),True,0,17.0,170,2.4152000005415175,17.0,63,80
+random-10,5,ST-A* (biết quỹ đạo),True,0,17.0,18,0.6375000011757948,17.0,128,145
+random-10,5,A* tĩnh (bỏ qua vật cản),True,0,21.0,93,1.3337999989744276,21.0,87,147
+random-10,5,A* replan (không dự đoán),True,0,21.0,659,9.203400000842521,21.0,87,147
+random-10,5,ST-A* (biết quỹ đạo),True,0,21.0,22,0.6062000029487535,21.0,142,163
+random-10,5,A* tĩnh (bỏ qua vật cản),True,0,27.0,248,3.6094999995839316,27.0,305,330
+random-10,5,A* replan (không dự đoán),True,0,27.0,1779,23.895300000731368,27.0,297,326
+random-10,5,ST-A* (biết quỹ đạo),True,0,27.0,28,0.39929999911691993,27.0,162,189
+random-10,5,A* tĩnh (bỏ qua vật cản),True,0,19.0,22,0.4112999995413702,19.0,56,77
+random-10,5,A* replan (không dự đoán),True,0,19.0,221,3.2638999982737005,19.0,56,77
+random-10,5,ST-A* (biết quỹ đạo),True,0,19.0,20,0.5636999994749203,19.0,133,152
+random-10,5,A* tĩnh (bỏ qua vật cản),True,0,25.0,109,1.224999999976717,25.0,92,164
+random-10,5,A* replan (không dự đoán),True,0,27.0,1161,11.673600001813611,25.0,94,232
+random-10,5,ST-A* (biết quỹ đạo),True,0,25.0,26,0.6924999979673885,25.0,161,186
+random-10,5,A* tĩnh (bỏ qua vật cản),True,0,27.0,32,0.4411000008985866,27.0,79,110
+random-10,5,A* replan (không dự đoán),True,0,27.0,454,5.116100001032464,27.0,79,110
+random-10,5,ST-A* (biết quỹ đạo),True,0,27.0,28,0.5337000002327841,27.0,185,212
+random-10,5,A* tĩnh (bỏ qua vật cản),True,0,18.0,22,0.2088999972329475,18.0,31,52
+random-10,5,A* replan (không dự đoán),True,0,18.0,220,1.70810000054189,18.0,31,52
+random-10,5,ST-A* (biết quỹ đạo),True,0,18.0,19,0.2687999985937495,18.0,102,120
+random-10,5,A* tĩnh (bỏ qua vật cản),True,0,21.0,58,0.5044999998062849,21.0,98,117
+random-10,5,A* replan (không dự đoán),True,0,21.0,611,7.243100000778213,21.0,93,114
+random-10,5,ST-A* (biết quỹ đạo),True,0,21.0,22,0.4178000017418526,21.0,139,160
+random-10,5,A* tĩnh (bỏ qua vật cản),True,0,16.0,18,0.27830000180983916,16.0,43,60
+random-10,5,A* replan (không dự đoán),True,0,16.0,155,2.3908000002847984,16.0,43,60
+random-10,5,ST-A* (biết quỹ đạo),True,0,16.0,17,0.4168999985267874,16.0,101,117
+random-10,5,A* tĩnh (bỏ qua vật cản),True,0,22.0,134,1.001900000119349,22.0,87,196
+random-10,5,A* replan (không dự đoán),True,0,24.0,1232,14.573099997505778,22.0,83,220
+random-10,5,ST-A* (biết quỹ đạo),True,0,22.0,23,0.4515000000537839,22.0,150,172
+random-10,5,A* tĩnh (bỏ qua vật cản),True,0,17.0,95,1.355700002022786,17.0,151,156
+random-10,5,A* replan (không dự đoán),True,0,17.0,575,7.370800001808675,17.0,142,151
+random-10,5,ST-A* (biết quỹ đạo),True,0,17.0,18,0.5147000010765623,17.0,110,127
+random-10,5,A* tĩnh (bỏ qua vật cản),True,0,20.0,113,1.227400000061607,20.0,108,172
+random-10,5,A* replan (không dự đoán),True,0,20.0,830,9.5954000025813,20.0,106,169
+random-10,5,ST-A* (biết quỹ đạo),True,0,20.0,21,0.5393999999796506,20.0,143,163
+random-10,5,A* tĩnh (bỏ qua vật cản),False,1,19.0,52,0.6405999993148725,19.0,67,108
+random-10,5,A* replan (không dự đoán),True,0,19.0,436,5.666800003382377,19.0,60,95
+random-10,5,ST-A* (biết quỹ đạo),True,0,19.0,20,0.5436999999801628,19.0,114,133
+random-10,5,A* tĩnh (bỏ qua vật cản),True,0,19.0,75,0.6154000002425164,19.0,110,129
+random-10,5,A* replan (không dự đoán),True,0,19.0,582,7.7431999998225365,19.0,110,129
+random-10,5,ST-A* (biết quỹ đạo),True,0,19.0,20,0.32140000257641077,19.0,124,143
+random-10,5,A* tĩnh (bỏ qua vật cản),False,1,20.0,75,0.5019999989599455,20.0,75,128
+random-10,5,A* replan (không dự đoán),False,1,23.0,770,7.804400000168243,20.0,67,137
+random-10,5,ST-A* (biết quỹ đạo),True,0,20.0,22,0.3299999989394564,20.0,119,140
+random-10,5,A* tĩnh (bỏ qua vật cản),True,0,28.0,43,0.5903999990550801,28.0,115,136
+random-10,5,A* replan (không dự đoán),True,0,28.0,844,11.813799999799812,28.0,128,145
+random-10,5,ST-A* (biết quỹ đạo),True,0,28.0,29,0.7673999971302692,28.0,198,226
+random-10,5,A* tĩnh (bỏ qua vật cản),True,0,18.0,21,0.3037999995285645,18.0,55,75
+random-10,5,A* replan (không dự đoán),True,0,18.0,202,2.022599997872021,18.0,54,74
+random-10,5,ST-A* (biết quỹ đạo),True,0,18.0,19,0.5563000013353303,18.0,129,147
+random-10,5,A* tĩnh (bỏ qua vật cản),True,0,25.0,93,0.7573999973828904,25.0,151,173
+random-10,5,A* replan (không dự đoán),True,0,26.0,1309,15.933599999698345,25.0,152,202
+random-10,5,ST-A* (biết quỹ đạo),True,0,25.0,26,0.5453000012494158,25.0,159,184
+random-10,5,A* tĩnh (bỏ qua vật cản),True,0,28.0,38,0.5918999995628837,28.0,76,107
+random-10,5,A* replan (không dự đoán),True,0,28.0,556,8.250800001405878,28.0,76,107
+random-10,5,ST-A* (biết quỹ đạo),True,0,28.0,29,0.7753000027150847,28.0,175,203
+random-10,10,A* tĩnh (bỏ qua vật cản),True,0,23.0,55,0.5958000001555774,23.0,100,131
+random-10,10,A* replan (không dự đoán),True,0,23.0,622,8.1462999987707,23.0,87,148
+random-10,10,ST-A* (biết quỹ đạo),True,0,23.0,24,0.5458999985421542,23.0,135,158
+random-10,10,A* tĩnh (bỏ qua vật cản),True,0,21.0,76,0.8159000026353169,21.0,113,144
+random-10,10,A* replan (không dự đoán),True,0,21.0,593,5.728299998736475,21.0,91,126
+random-10,10,ST-A* (biết quỹ đạo),True,0,21.0,22,0.4149000014876947,21.0,141,162
+random-10,10,A* tĩnh (bỏ qua vật cản),True,0,22.0,25,0.3583999969123397,22.0,60,84
+random-10,10,A* replan (không dự đoán),True,0,22.0,296,3.4116000024368986,22.0,60,84
+random-10,10,ST-A* (biết quỹ đạo),True,0,22.0,23,0.6582000023627188,22.0,144,166
+random-10,10,A* tĩnh (bỏ qua vật cản),True,0,17.0,30,0.28810000003431924,17.0,62,85
+random-10,10,A* replan (không dự đoán),True,0,17.0,284,3.957799999625422,17.0,63,85
+random-10,10,ST-A* (biết quỹ đạo),True,0,17.0,18,0.2973000009660609,17.0,114,131
+random-10,10,A* tĩnh (bỏ qua vật cản),False,1,19.0,40,0.37710000106017105,19.0,67,102
+random-10,10,A* replan (không dự đoán),True,0,21.0,361,3.5181000021111686,19.0,66,101
+random-10,10,ST-A* (biết quỹ đạo),True,0,20.0,23,0.39290000131586567,19.0,130,152
+random-10,10,A* tĩnh (bỏ qua vật cản),True,0,17.0,38,0.5436999999801628,17.0,70,89
+random-10,10,A* replan (không dự đoán),True,0,21.0,357,4.1645999990578275,17.0,62,89
+random-10,10,ST-A* (biết quỹ đạo),True,0,17.0,18,0.37150000207475387,17.0,109,126
+random-10,10,A* tĩnh (bỏ qua vật cản),False,1,18.0,47,0.6117999982961919,18.0,93,115
+random-10,10,A* replan (không dự đoán),False,1,24.0,509,6.753900001058355,18.0,128,137
+random-10,10,ST-A* (biết quỹ đạo),True,0,18.0,35,0.772399998822948,18.0,165,199
+random-10,10,A* tĩnh (bỏ qua vật cản),True,0,20.0,23,0.3985999974247534,20.0,56,78
+random-10,10,A* replan (không dự đoán),False,1,33.0,550,7.5474000004760455,20.0,132,144
+random-10,10,ST-A* (biết quỹ đạo),True,0,20.0,21,0.46970000039436854,20.0,133,153
+random-10,10,A* tĩnh (bỏ qua vật cản),True,0,17.0,18,0.17080000179703347,17.0,33,50
+random-10,10,A* replan (không dự đoán),True,0,17.0,170,1.4738000027136877,17.0,33,50
+random-10,10,ST-A* (biết quỹ đạo),True,0,17.0,18,0.32410000130767,17.0,93,110
+random-10,10,A* tĩnh (bỏ qua vật cản),True,0,19.0,35,0.5340999996406026,19.0,75,102
+random-10,10,A* replan (không dự đoán),True,0,20.0,282,4.436600000190083,19.0,75,102
+random-10,10,ST-A* (biết quỹ đạo),True,0,19.0,20,0.44690000140690245,19.0,128,147
+random-10,10,A* tĩnh (bỏ qua vật cản),True,0,20.0,37,0.47220000124070793,20.0,67,95
+random-10,10,A* replan (không dự đoán),True,0,22.0,348,5.401599999458995,20.0,64,93
+random-10,10,ST-A* (biết quỹ đạo),True,0,20.0,21,0.5257000011624768,20.0,123,143
+random-10,10,A* tĩnh (bỏ qua vật cản),False,1,19.0,79,1.3020000005781185,19.0,105,147
+random-10,10,A* replan (không dự đoán),True,0,19.0,474,6.4338999982282985,19.0,102,144
+random-10,10,ST-A* (biết quỹ đạo),True,0,19.0,20,0.5686000004061498,19.0,115,134
+random-10,10,A* tĩnh (bỏ qua vật cản),True,0,24.0,172,2.252899997984059,24.0,201,221
+random-10,10,A* replan (không dự đoán),True,0,24.0,1527,19.81549999982235,24.0,199,218
+random-10,10,ST-A* (biết quỹ đạo),True,0,24.0,25,0.5992000005790032,24.0,157,181
+random-10,10,A* tĩnh (bỏ qua vật cản),True,0,26.0,163,2.5639000014052726,26.0,109,238
+random-10,10,A* replan (không dự đoán),True,0,26.0,1122,10.947200000373414,26.0,104,231
+random-10,10,ST-A* (biết quỹ đạo),True,0,26.0,31,0.6802999996580184,26.0,161,191
+random-10,10,A* tĩnh (bỏ qua vật cản),True,0,27.0,156,1.4813999987381976,27.0,110,232
+random-10,10,A* replan (không dự đoán),True,0,27.0,1462,15.684599999076454,27.0,109,212
+random-10,10,ST-A* (biết quỹ đạo),True,0,27.0,32,1.0479000011400785,27.0,204,235
+random-10,10,A* tĩnh (bỏ qua vật cản),True,0,27.0,84,0.6124999999883585,27.0,107,158
+random-10,10,A* replan (không dự đoán),True,0,31.0,1191,14.985900001192931,27.0,114,210
+random-10,10,ST-A* (biết quỹ đạo),True,0,27.0,28,0.45310000132303685,27.0,176,203
+random-10,10,A* tĩnh (bỏ qua vật cản),True,0,26.0,33,0.49339999895892106,26.0,81,113
+random-10,10,A* replan (không dự đoán),True,0,26.0,475,6.582900001376402,26.0,81,113
+random-10,10,ST-A* (biết quỹ đạo),True,0,26.0,27,0.8393999996769708,26.0,180,206
+random-10,10,A* tĩnh (bỏ qua vật cản),True,0,16.0,17,0.39169999945443124,16.0,53,69
+random-10,10,A* replan (không dự đoán),True,0,16.0,153,2.995700000610668,16.0,52,68
+random-10,10,ST-A* (biết quỹ đạo),True,0,16.0,17,0.48800000149640255,16.0,110,126
+random-10,10,A* tĩnh (bỏ qua vật cản),True,0,25.0,86,1.2437000004865695,25.0,125,162
+random-10,10,A* replan (không dự đoán),False,2,31.0,1358,17.714400000841124,25.0,154,240
+random-10,10,ST-A* (biết quỹ đạo),True,0,25.0,26,0.7998000000952743,25.0,160,185
+random-10,10,A* tĩnh (bỏ qua vật cản),True,0,27.0,110,0.7889000007708091,27.0,111,177
+random-10,10,A* replan (không dự đoán),True,0,27.0,1108,9.144899999228073,27.0,114,173
+random-10,10,ST-A* (biết quỹ đạo),True,0,27.0,28,0.5990999998175539,27.0,176,203
+random-10,10,A* tĩnh (bỏ qua vật cản),False,1,26.0,101,0.8433000002696645,26.0,141,176
+random-10,10,A* replan (không dự đoán),True,0,27.0,992,11.07380000030389,26.0,139,175
+random-10,10,ST-A* (biết quỹ đạo),True,0,26.0,28,0.4803000010724645,26.0,168,195
+random-10,10,A* tĩnh (bỏ qua vật cản),True,0,30.0,178,1.7834999998740386,30.0,214,249
+random-10,10,A* replan (không dự đoán),True,0,34.0,2030,16.344899999239715,30.0,198,247
+random-10,10,ST-A* (biết quỹ đạo),True,0,30.0,31,0.39820000165491365,30.0,149,179
+random-10,10,A* tĩnh (bỏ qua vật cản),True,0,25.0,51,0.4493000014917925,25.0,97,124
+random-10,10,A* replan (không dự đoán),True,0,26.0,779,10.010400001192465,25.0,117,143
+random-10,10,ST-A* (biết quỹ đạo),True,0,25.0,26,0.42069999835803173,25.0,162,187
+random-10,10,A* tĩnh (bỏ qua vật cản),True,0,21.0,119,1.551199999084929,21.0,155,190
+random-10,10,A* replan (không dự đoán),True,0,21.0,1006,12.439899997843895,21.0,154,189
+random-10,10,ST-A* (biết quỹ đạo),True,0,21.0,22,0.5997000007482711,21.0,142,163
+random-10,10,A* tĩnh (bỏ qua vật cản),True,0,26.0,45,0.6088000009185635,26.0,79,122
+random-10,10,A* replan (không dự đoán),True,0,26.0,664,9.490000000369037,26.0,78,121
+random-10,10,ST-A* (biết quỹ đạo),True,0,26.0,27,0.6786999983887654,26.0,170,196
+random-10,10,A* tĩnh (bỏ qua vật cản),True,0,17.0,28,0.37090000114403665,17.0,61,76
+random-10,10,A* replan (không dự đoán),True,0,20.0,320,4.173400000581751,17.0,64,79
+random-10,10,ST-A* (biết quỹ đạo),True,0,17.0,18,0.4158000010647811,17.0,107,124
+random-10,10,A* tĩnh (bỏ qua vật cản),False,1,17.0,118,1.0290999998687766,17.0,176,161
+random-10,10,A* replan (không dự đoán),True,0,22.0,917,8.029199998418335,17.0,158,162
+random-10,10,ST-A* (biết quỹ đạo),True,0,17.0,18,0.27570000020205043,17.0,117,134
+random-10,10,A* tĩnh (bỏ qua vật cản),True,0,29.0,112,1.5703999997640494,29.0,178,203
+random-10,10,A* replan (không dự đoán),True,0,29.0,1556,16.487400000187336,29.0,177,204
+random-10,10,ST-A* (biết quỹ đạo),True,0,29.0,30,0.49539999963599257,29.0,188,217
+random-10,10,A* tĩnh (bỏ qua vật cản),True,0,18.0,19,0.23489999875891954,18.0,68,86
+random-10,10,A* replan (không dự đoán),True,0,18.0,194,3.562899997632485,18.0,67,85
+random-10,10,ST-A* (biết quỹ đạo),True,0,18.0,19,0.35740000021178275,18.0,138,156
+random-10,10,A* tĩnh (bỏ qua vật cản),True,0,21.0,29,0.31230000240611844,21.0,75,93
+random-10,10,A* replan (không dự đoán),True,0,21.0,362,5.9351999989303295,21.0,72,90
+random-10,10,ST-A* (biết quỹ đạo),True,0,21.0,22,0.4714999995485414,21.0,144,165
+random-10,20,A* tĩnh (bỏ qua vật cản),True,0,19.0,65,0.9610999986762181,19.0,87,110
+random-10,20,A* replan (không dự đoán),True,0,20.0,660,8.285800002340693,19.0,85,108
+random-10,20,ST-A* (biết quỹ đạo),True,0,19.0,20,0.5710000004910398,19.0,114,133
+random-10,20,A* tĩnh (bỏ qua vật cản),False,2,24.0,47,0.7740999972156715,24.0,96,126
+random-10,20,A* replan (không dự đoán),True,0,26.0,817,13.502300000254763,24.0,125,179
+random-10,20,ST-A* (biết quỹ đạo),True,0,24.0,28,0.6893000027048402,24.0,162,189
+random-10,20,A* tĩnh (bỏ qua vật cản),False,1,25.0,64,1.0597000000416301,25.0,107,144
+random-10,20,A* replan (không dự đoán),True,0,27.0,1067,14.860700001008809,25.0,106,143
+random-10,20,ST-A* (biết quỹ đạo),True,0,25.0,27,0.7444000002578832,25.0,175,201
+random-10,20,A* tĩnh (bỏ qua vật cản),False,1,16.0,23,0.47529999937978573,16.0,67,86
+random-10,20,A* replan (không dự đoán),False,1,22.0,312,6.537500001286389,16.0,77,100
+random-10,20,ST-A* (biết quỹ đạo),True,0,17.0,33,0.7450000011886004,16.0,154,186
+random-10,20,A* tĩnh (bỏ qua vật cản),False,1,18.0,36,0.618199999735225,18.0,69,86
+random-10,20,A* replan (không dự đoán),True,0,20.0,412,6.342399999994086,18.0,67,84
+random-10,20,ST-A* (biết quỹ đạo),True,0,18.0,19,0.9210000025632326,18.0,118,136
+random-10,20,A* tĩnh (bỏ qua vật cản),True,0,18.0,66,0.9195000020554289,18.0,90,114
+random-10,20,A* replan (không dự đoán),True,0,18.0,507,10.827600002812687,18.0,81,108
+random-10,20,ST-A* (biết quỹ đạo),True,0,18.0,19,0.5813999996462371,18.0,114,132
+random-10,20,A* tĩnh (bỏ qua vật cản),True,0,22.0,62,1.842399997258326,22.0,98,124
+random-10,20,A* replan (không dự đoán),False,1,27.0,811,14.95960000102059,22.0,151,194
+random-10,20,ST-A* (biết quỹ đạo),True,0,22.0,23,0.434600002336083,22.0,130,152
+random-10,20,A* tĩnh (bỏ qua vật cản),False,1,29.0,126,2.747899998212233,29.0,116,208
+random-10,20,A* replan (không dự đoán),False,1,38.0,2285,29.46650000012596,29.0,116,407
+random-10,20,ST-A* (biết quỹ đạo),True,0,29.0,31,1.1994999986200128,29.0,200,230
+random-10,20,A* tĩnh (bỏ qua vật cản),True,0,26.0,59,0.8745000013732351,26.0,109,117
+random-10,20,A* replan (không dự đoán),True,0,30.0,961,14.587599998776568,26.0,110,117
+random-10,20,ST-A* (biết quỹ đạo),True,0,26.0,27,0.7557999997516163,26.0,162,188
+random-10,20,A* tĩnh (bỏ qua vật cản),True,0,17.0,27,0.30160000096657313,17.0,54,75
+random-10,20,A* replan (không dự đoán),True,0,17.0,232,2.622500000143191,17.0,53,73
+random-10,20,ST-A* (biết quỹ đạo),True,0,17.0,18,0.7273000010172836,17.0,111,128
+random-10,20,A* tĩnh (bỏ qua vật cản),False,2,28.0,32,0.4697999975178391,28.0,69,100
+random-10,20,A* replan (không dự đoán),True,0,32.0,2144,28.952700002264464,28.0,167,339
+random-10,20,ST-A* (biết quỹ đạo),True,0,30.0,141,3.6383000006026123,28.0,288,428
+random-10,20,A* tĩnh (bỏ qua vật cản),True,0,26.0,91,2.482299998519011,26.0,127,170
+random-10,20,A* replan (không dự đoán),True,0,30.0,1419,23.4734000005119,26.0,124,178
+random-10,20,ST-A* (biết quỹ đạo),True,0,26.0,27,0.6047000024409499,26.0,146,172
+random-10,20,A* tĩnh (bỏ qua vật cản),False,3,21.0,24,0.6876999977976084,21.0,76,97
+random-10,20,A* replan (không dự đoán),False,1,25.0,344,14.184700001351302,21.0,65,87
+random-10,20,ST-A* (biết quỹ đạo),True,0,21.0,22,0.5533999974431936,21.0,148,169
+random-10,20,A* tĩnh (bỏ qua vật cản),False,5,27.0,30,0.42329999996582046,27.0,77,106
+random-10,20,A* replan (không dự đoán),False,3,31.0,680,19.42330000019865,27.0,126,183
+random-10,20,ST-A* (biết quỹ đạo),True,0,27.0,28,1.82199999835575,27.0,180,207
+random-10,20,A* tĩnh (bỏ qua vật cản),True,0,24.0,32,0.6425000028684735,24.0,69,94
+random-10,20,A* replan (không dự đoán),True,0,24.0,440,12.074800000846153,24.0,68,92
+random-10,20,ST-A* (biết quỹ đạo),True,0,24.0,25,3.919899998436449,24.0,159,183
+random-10,20,A* tĩnh (bỏ qua vật cản),False,1,18.0,37,0.44299999717622995,18.0,74,95
+random-10,20,A* replan (không dự đoán),False,2,20.0,381,8.322199999383884,18.0,77,95
+random-10,20,ST-A* (biết quỹ đạo),True,0,18.0,19,0.4714999995485414,18.0,121,139
+random-10,20,A* tĩnh (bỏ qua vật cản),True,0,22.0,27,0.33460000122431666,22.0,70,94
+random-10,20,A* replan (không dự đoán),False,1,23.0,338,11.740400001144735,22.0,65,89
+random-10,20,ST-A* (biết quỹ đạo),True,0,22.0,23,0.5500000006577466,22.0,151,173
+random-10,20,A* tĩnh (bỏ qua vật cản),False,1,17.0,18,1.4005000011820812,17.0,51,68
+random-10,20,A* replan (không dự đoán),True,0,22.0,494,10.172799997235416,17.0,83,128
+random-10,20,ST-A* (biết quỹ đạo),True,0,17.0,18,0.7316999981412664,17.0,111,128
+random-10,20,A* tĩnh (bỏ qua vật cản),True,0,21.0,63,5.914200002735015,21.0,74,125
+random-10,20,A* replan (không dự đoán),False,1,26.0,809,91.95809999800986,21.0,87,146
+random-10,20,ST-A* (biết quỹ đạo),True,0,21.0,22,0.5481000007421244,21.0,124,145
+random-10,20,A* tĩnh (bỏ qua vật cản),True,0,29.0,34,0.7660000010218937,29.0,88,117
+random-10,20,A* replan (không dự đoán),True,0,30.0,572,78.48999999987427,29.0,85,114
+random-10,20,ST-A* (biết quỹ đạo),True,0,29.0,30,1.46139999924344,29.0,199,228
+random-10,20,A* tĩnh (bỏ qua vật cản),True,0,20.0,58,0.6868000018585008,20.0,79,125
+random-10,20,A* replan (không dự đoán),True,0,20.0,379,79.13859999825945,20.0,64,105
+random-10,20,ST-A* (biết quỹ đạo),True,0,20.0,21,0.9270999980799388,20.0,126,146
+random-10,20,A* tĩnh (bỏ qua vật cản),True,0,20.0,121,7.752699999400647,20.0,102,156
+random-10,20,A* replan (không dự đoán),True,0,20.0,1082,97.67139999894425,20.0,96,153
+random-10,20,ST-A* (biết quỹ đạo),True,0,20.0,21,0.6613000005017966,20.0,129,149
+random-10,20,A* tĩnh (bỏ qua vật cản),True,0,18.0,25,2.3712000001978595,18.0,46,69
+random-10,20,A* replan (không dự đoán),True,0,19.0,275,32.05589999924996,18.0,45,68
+random-10,20,ST-A* (biết quỹ đạo),True,0,18.0,19,0.46189999920898117,18.0,115,133
+random-10,20,A* tĩnh (bỏ qua vật cản),False,1,24.0,41,11.004100000718608,24.0,84,117
+random-10,20,A* replan (không dự đoán),True,0,36.0,702,72.23090000115917,24.0,171,204
+random-10,20,ST-A* (biết quỹ đạo),True,0,24.0,27,0.645500000246102,24.0,158,184
+random-10,20,A* tĩnh (bỏ qua vật cản),False,4,23.0,33,0.49190000208909623,23.0,68,94
+random-10,20,A* replan (không dự đoán),False,1,25.0,511,36.854999998467974,23.0,67,103
+random-10,20,ST-A* (biết quỹ đạo),True,0,23.0,31,4.522499999438878,23.0,165,195
+random-10,20,A* tĩnh (bỏ qua vật cản),True,0,23.0,24,12.462200000300072,23.0,91,114
+random-10,20,A* replan (không dự đoán),False,1,30.0,726,43.05469999962952,23.0,83,125
+random-10,20,ST-A* (biết quỹ đạo),True,0,23.0,24,0.5438000007416122,23.0,168,191
+random-10,20,A* tĩnh (bỏ qua vật cản),False,1,21.0,47,0.5048000020906329,21.0,85,114
+random-10,20,A* replan (không dự đoán),False,2,26.0,420,58.373300002131145,21.0,85,124
+random-10,20,ST-A* (biết quỹ đạo),True,0,21.0,27,16.342299997631926,21.0,165,191
+random-10,20,A* tĩnh (bỏ qua vật cản),True,0,24.0,214,4.45910000053118,24.0,232,260
+random-10,20,A* replan (không dự đoán),True,0,24.0,1650,34.4628000020748,24.0,202,243
+random-10,20,ST-A* (biết quỹ đạo),True,0,24.0,25,0.6552999984705821,24.0,135,159
+random-10,20,A* tĩnh (bỏ qua vật cản),True,0,18.0,20,1.1215999984415248,18.0,57,76
+random-10,20,A* replan (không dự đoán),True,0,31.0,579,11.827700000139885,18.0,102,156
+random-10,20,ST-A* (biết quỹ đạo),True,0,18.0,19,0.68710000050487,18.0,127,145
+random-10,20,A* tĩnh (bỏ qua vật cản),True,0,20.0,55,0.8500000003550667,20.0,91,120
+random-10,20,A* replan (không dự đoán),True,0,20.0,376,10.464599999977509,20.0,79,132
+random-10,20,ST-A* (biết quỹ đạo),True,0,20.0,21,0.6580000008398201,20.0,132,152
+rooms,5,A* tĩnh (bỏ qua vật cản),True,0,26.0,168,2.926699999079574,26.0,86,205
+rooms,5,A* replan (không dự đoán),True,0,26.0,1649,42.15490000206046,26.0,98,205
+rooms,5,ST-A* (biết quỹ đạo),True,0,26.0,27,1.4587000005121808,26.0,140,166
+rooms,5,A* tĩnh (bỏ qua vật cản),True,0,30.0,178,1.6960000029939692,30.0,111,249
+rooms,5,A* replan (không dự đoán),True,0,31.0,1950,25.311000001238426,30.0,102,252
+rooms,5,ST-A* (biết quỹ đạo),True,0,30.0,31,0.6644999994023237,30.0,179,209
+rooms,5,A* tĩnh (bỏ qua vật cản),True,0,28.0,172,2.0234999974491075,28.0,106,246
+rooms,5,A* replan (không dự đoán),True,0,28.0,1972,22.628099999565165,28.0,105,243
+rooms,5,ST-A* (biết quỹ đạo),True,0,28.0,29,1.0129000002052635,28.0,167,195
+rooms,5,A* tĩnh (bỏ qua vật cản),True,0,32.0,187,2.6607999971020035,32.0,162,244
+rooms,5,A* replan (không dự đoán),True,0,36.0,2697,27.93509999901289,32.0,151,326
+rooms,5,ST-A* (biết quỹ đạo),True,0,32.0,33,0.7901000026322436,32.0,202,234
+rooms,5,A* tĩnh (bỏ qua vật cản),True,0,20.0,69,1.0054999984276947,20.0,73,117
+rooms,5,A* replan (không dự đoán),True,0,20.0,546,5.510899998625973,20.0,73,117
+rooms,5,ST-A* (biết quỹ đạo),True,0,20.0,21,0.7733999991614837,20.0,128,148
+rooms,5,A* tĩnh (bỏ qua vật cản),False,1,28.0,93,0.6816999994043726,28.0,86,153
+rooms,5,A* replan (không dự đoán),True,0,36.0,2259,23.856899999373127,28.0,99,237
+rooms,5,ST-A* (biết quỹ đạo),True,0,29.0,39,0.7268999979714863,28.0,184,222
+rooms,5,A* tĩnh (bỏ qua vật cản),True,0,21.0,86,1.1567000001377892,21.0,58,143
+rooms,5,A* replan (không dự đoán),True,0,21.0,646,7.641799998964416,21.0,58,143
+rooms,5,ST-A* (biết quỹ đạo),True,0,21.0,22,0.6640999999945052,21.0,124,145
+rooms,5,A* tĩnh (bỏ qua vật cản),True,0,20.0,92,0.9919000003719702,20.0,59,149
+rooms,5,A* replan (không dự đoán),True,0,20.0,660,7.417600001645042,20.0,59,149
+rooms,5,ST-A* (biết quỹ đạo),True,0,20.0,21,0.6633999983023386,20.0,131,151
+rooms,5,A* tĩnh (bỏ qua vật cản),False,2,28.0,183,1.970899997104425,28.0,92,255
+rooms,5,A* replan (không dự đoán),True,0,33.0,2077,24.590799999714363,28.0,92,256
+rooms,5,ST-A* (biết quỹ đạo),True,0,29.0,46,0.8488999992550816,28.0,210,255
+rooms,5,A* tĩnh (bỏ qua vật cản),False,1,27.0,113,1.4856000016152393,27.0,169,165
+rooms,5,A* replan (không dự đoán),False,1,44.0,4869,62.52429999949527,27.0,145,443
+rooms,5,ST-A* (biết quỹ đạo),True,0,27.0,28,0.7652999993297271,27.0,157,184
+rooms,5,A* tĩnh (bỏ qua vật cản),True,0,18.0,75,0.5473000019264873,18.0,81,109
+rooms,5,A* replan (không dự đoán),True,0,20.0,645,5.658699999912642,18.0,81,123
+rooms,5,ST-A* (biết quỹ đạo),True,0,18.0,19,0.3223999992769677,18.0,115,133
+rooms,5,A* tĩnh (bỏ qua vật cản),True,0,25.0,70,0.8657999969727825,25.0,115,128
+rooms,5,A* replan (không dự đoán),True,0,25.0,881,11.639399999694433,25.0,115,128
+rooms,5,ST-A* (biết quỹ đạo),True,0,25.0,26,0.6498000002466142,25.0,160,185
+rooms,5,A* tĩnh (bỏ qua vật cản),True,0,17.0,22,0.2069000001938548,17.0,41,60
+rooms,5,A* replan (không dự đoán),True,0,17.0,204,2.4713999991945457,17.0,41,60
+rooms,5,ST-A* (biết quỹ đạo),True,0,17.0,18,0.32029999783844687,17.0,102,119
+rooms,5,A* tĩnh (bỏ qua vật cản),False,1,28.0,195,1.7114000002038665,28.0,78,260
+rooms,5,A* replan (không dự đoán),False,1,32.0,2573,25.06589999757125,28.0,76,313
+rooms,5,ST-A* (biết quỹ đạo),True,0,32.0,242,2.1159999996598344,28.0,306,547
+rooms,5,A* tĩnh (bỏ qua vật cản),True,0,32.0,129,1.8190000009781215,32.0,162,235
+rooms,5,A* replan (không dự đoán),True,0,32.0,821,10.997100001986837,32.0,161,234
+rooms,5,ST-A* (biết quỹ đạo),True,0,32.0,33,0.8421999991696794,32.0,188,220
+rooms,5,A* tĩnh (bỏ qua vật cản),False,1,19.0,41,0.6098000012570992,19.0,79,89
+rooms,5,A* replan (không dự đoán),True,0,34.0,1264,14.240799999242881,19.0,73,195
+rooms,5,ST-A* (biết quỹ đạo),True,0,20.0,32,0.6342999986372888,19.0,148,179
+rooms,5,A* tĩnh (bỏ qua vật cản),True,0,28.0,153,1.45400000110385,28.0,88,230
+rooms,5,A* replan (không dự đoán),False,1,32.0,1992,19.08200000252691,28.0,94,310
+rooms,5,ST-A* (biết quỹ đạo),True,0,28.0,29,0.46520000250893645,28.0,166,194
+rooms,5,A* tĩnh (bỏ qua vật cản),True,0,28.0,32,0.4991999994672369,28.0,63,94
+rooms,5,A* replan (không dự đoán),True,0,28.0,455,4.278899999917485,28.0,63,94
+rooms,5,ST-A* (biết quỹ đạo),True,0,28.0,29,0.7255000018631108,28.0,163,191
+rooms,5,A* tĩnh (bỏ qua vật cản),True,0,25.0,131,1.6448999995191116,25.0,140,181
+rooms,5,A* replan (không dự đoán),True,0,25.0,1168,11.157900000398513,25.0,140,180
+rooms,5,ST-A* (biết quỹ đạo),True,0,25.0,26,0.7126000018615741,25.0,147,172
+rooms,5,A* tĩnh (bỏ qua vật cản),True,0,23.0,57,0.48299999980372377,23.0,100,119
+rooms,5,A* replan (không dự đoán),True,0,24.0,730,9.67809999929159,23.0,101,118
+rooms,5,ST-A* (biết quỹ đạo),True,0,23.0,24,0.49820000276668,23.0,156,179
+rooms,5,A* tĩnh (bỏ qua vật cản),True,0,40.0,359,3.611700001783902,40.0,98,440
+rooms,5,A* replan (không dự đoán),True,0,41.0,4899,53.519799999776296,40.0,121,438
+rooms,5,ST-A* (biết quỹ đạo),True,0,40.0,41,1.2962999971932732,40.0,254,294
+rooms,5,A* tĩnh (bỏ qua vật cản),True,0,32.0,270,2.3313999990932643,32.0,179,332
+rooms,5,A* replan (không dự đoán),True,0,38.0,2607,29.405299999780254,32.0,193,325
+rooms,5,ST-A* (biết quỹ đạo),True,0,32.0,33,0.527600001078099,32.0,167,199
+rooms,5,A* tĩnh (bỏ qua vật cản),True,0,30.0,67,0.6739999989804346,30.0,118,154
+rooms,5,A* replan (không dự đoán),True,0,30.0,949,12.161700000433484,30.0,118,154
+rooms,5,ST-A* (biết quỹ đạo),True,0,30.0,31,0.7977999994182028,30.0,205,235
+rooms,5,A* tĩnh (bỏ qua vật cản),False,1,19.0,21,0.176199999259552,19.0,30,50
+rooms,5,A* replan (không dự đoán),False,1,21.0,229,2.2374000000127126,19.0,29,49
+rooms,5,ST-A* (biết quỹ đạo),True,0,20.0,28,0.4360000020824373,19.0,110,137
+rooms,5,A* tĩnh (bỏ qua vật cản),True,0,22.0,118,1.1087999992014375,22.0,95,196
+rooms,5,A* replan (không dự đoán),True,0,22.0,594,7.443100003001746,22.0,115,188
+rooms,5,ST-A* (biết quỹ đạo),True,0,22.0,23,0.49790000048233196,22.0,141,163
+rooms,5,A* tĩnh (bỏ qua vật cản),True,0,19.0,82,0.985999999102205,19.0,98,118
+rooms,5,A* replan (không dự đoán),True,0,19.0,602,8.172300000296673,19.0,98,118
+rooms,5,ST-A* (biết quỹ đạo),True,0,19.0,20,0.4611000003933441,19.0,109,128
+rooms,5,A* tĩnh (bỏ qua vật cản),True,0,30.0,237,2.2233000017877202,30.0,97,299
+rooms,5,A* replan (không dự đoán),True,0,30.0,2679,26.504500001465203,30.0,100,268
+rooms,5,ST-A* (biết quỹ đạo),True,0,30.0,31,1.0001000009651762,30.0,177,207
+rooms,5,A* tĩnh (bỏ qua vật cản),True,0,21.0,88,0.9866999971563928,21.0,62,127
+rooms,5,A* replan (không dự đoán),True,0,21.0,776,8.612900001025992,21.0,60,126
+rooms,5,ST-A* (biết quỹ đạo),True,0,21.0,22,0.5277000018395483,21.0,123,144
+rooms,5,A* tĩnh (bỏ qua vật cản),True,0,24.0,135,1.589899999089539,24.0,169,191
+rooms,5,A* replan (không dự đoán),True,0,25.0,997,11.525400001119124,24.0,108,205
+rooms,5,ST-A* (biết quỹ đạo),True,0,24.0,25,0.6200000025273766,24.0,138,162
+rooms,5,A* tĩnh (bỏ qua vật cản),True,0,17.0,32,0.4588000010699034,17.0,52,63
+rooms,5,A* replan (không dự đoán),False,1,19.0,667,7.345499998336891,17.0,65,281
+rooms,5,ST-A* (biết quỹ đạo),True,0,17.0,18,0.4063000014866702,17.0,95,112
+rooms,10,A* tĩnh (bỏ qua vật cản),True,0,27.0,149,1.672300000791438,27.0,105,192
+rooms,10,A* replan (không dự đoán),True,0,27.0,1578,16.29979999779607,27.0,105,192
+rooms,10,ST-A* (biết quỹ đạo),True,0,27.0,28,0.6743000012647826,27.0,168,195
+rooms,10,A* tĩnh (bỏ qua vật cản),True,0,21.0,110,1.053299998602597,21.0,170,182
+rooms,10,A* replan (không dự đoán),True,0,23.0,739,10.384099998191232,21.0,160,184
+rooms,10,ST-A* (biết quỹ đạo),True,0,21.0,22,0.3440999971644487,21.0,129,150
+rooms,10,A* tĩnh (bỏ qua vật cản),False,1,20.0,82,1.1868000001413748,20.0,50,130
+rooms,10,A* replan (không dự đoán),True,0,22.0,695,9.796900001674658,20.0,50,124
+rooms,10,ST-A* (biết quỹ đạo),True,0,20.0,21,0.627199999144068,20.0,135,155
+rooms,10,A* tĩnh (bỏ qua vật cản),False,1,32.0,228,2.7617999985523056,32.0,96,291
+rooms,10,A* replan (không dự đoán),True,0,34.0,3046,32.06149999823538,32.0,96,298
+rooms,10,ST-A* (biết quỹ đạo),True,0,32.0,33,0.9009999994304962,32.0,181,213
+rooms,10,A* tĩnh (bỏ qua vật cản),True,0,24.0,107,0.7719999994151294,24.0,89,152
+rooms,10,A* replan (không dự đoán),True,0,24.0,992,10.781400000269059,24.0,86,151
+rooms,10,ST-A* (biết quỹ đạo),True,0,24.0,25,0.39199999810080044,24.0,141,165
+rooms,10,A* tĩnh (bỏ qua vật cản),False,4,24.0,125,0.8931999982451089,24.0,58,173
+rooms,10,A* replan (không dự đoán),False,1,36.0,2125,19.194500000594417,24.0,61,248
+rooms,10,ST-A* (biết quỹ đạo),True,0,25.0,41,0.5906000005779788,24.0,173,213
+rooms,10,A* tĩnh (bỏ qua vật cản),True,0,36.0,298,2.7680999992298894,36.0,126,359
+rooms,10,A* replan (không dự đoán),True,0,36.0,4001,38.00339999725111,36.0,126,357
+rooms,10,ST-A* (biết quỹ đạo),True,0,36.0,37,1.0254999979224522,36.0,200,236
+rooms,10,A* tĩnh (bỏ qua vật cản),True,0,22.0,97,1.1491000004753005,22.0,149,137
+rooms,10,A* replan (không dự đoán),True,0,22.0,692,8.415400003286777,22.0,129,125
+rooms,10,ST-A* (biết quỹ đạo),True,0,22.0,23,0.4991000023437664,22.0,123,145
+rooms,10,A* tĩnh (bỏ qua vật cản),False,4,21.0,25,0.3408999982639216,21.0,39,61
+rooms,10,A* replan (không dự đoán),True,0,21.0,314,3.407599997444777,21.0,39,62
+rooms,10,ST-A* (biết quỹ đạo),True,0,21.0,22,0.607599999057129,21.0,117,138
+rooms,10,A* tĩnh (bỏ qua vật cản),True,0,28.0,159,1.6221000005316455,28.0,110,213
+rooms,10,A* replan (không dự đoán),False,2,45.0,3138,33.141100000648294,28.0,102,370
+rooms,10,ST-A* (biết quỹ đạo),True,0,28.0,29,0.5347000005713198,28.0,176,204
+rooms,10,A* tĩnh (bỏ qua vật cản),False,1,30.0,297,3.5793000024568755,30.0,94,365
+rooms,10,A* replan (không dự đoán),False,1,31.0,3372,30.728599998838035,30.0,106,356
+rooms,10,ST-A* (biết quỹ đạo),True,0,30.0,31,0.8521000017935876,30.0,171,201
+rooms,10,A* tĩnh (bỏ qua vật cản),False,1,26.0,154,0.9959999988495838,26.0,92,215
+rooms,10,A* replan (không dự đoán),False,1,,36159,335.19840000008116,26.0,103,627
+rooms,10,ST-A* (biết quỹ đạo),True,0,27.0,84,1.1215000013180543,26.0,256,339
+rooms,10,A* tĩnh (bỏ qua vật cản),True,0,19.0,66,0.8802000011201017,19.0,69,105
+rooms,10,A* replan (không dự đoán),True,0,19.0,530,6.90740000209189,19.0,66,102
+rooms,10,ST-A* (biết quỹ đạo),True,0,19.0,20,0.4576999999699183,19.0,120,139
+rooms,10,A* tĩnh (bỏ qua vật cản),False,1,34.0,306,3.6982000019634143,34.0,108,367
+rooms,10,A* replan (không dự đoán),True,0,36.0,4659,44.700800001010066,34.0,122,442
+rooms,10,ST-A* (biết quỹ đạo),True,0,34.0,36,0.7435000006807968,34.0,210,245
+rooms,10,A* tĩnh (bỏ qua vật cản),False,1,22.0,33,0.29090000316500664,22.0,46,66
+rooms,10,A* replan (không dự đoán),True,0,23.0,725,7.807099998899503,22.0,66,311
+rooms,10,ST-A* (biết quỹ đạo),True,0,22.0,23,0.585900001169648,22.0,113,135
+rooms,10,A* tĩnh (bỏ qua vật cản),False,1,25.0,114,0.842400000692578,25.0,133,154
+rooms,10,A* replan (không dự đoán),True,0,29.0,1066,8.845100001053652,25.0,117,152
+rooms,10,ST-A* (biết quỹ đạo),True,0,26.0,113,1.3486999996530358,25.0,362,474
+rooms,10,A* tĩnh (bỏ qua vật cản),True,0,19.0,80,0.623199997789925,19.0,81,117
+rooms,10,A* replan (không dự đoán),True,0,22.0,1037,11.924599999474594,19.0,74,167
+rooms,10,ST-A* (biết quỹ đạo),True,0,19.0,20,0.3550000001268927,19.0,108,127
+rooms,10,A* tĩnh (bỏ qua vật cản),True,0,27.0,143,1.3102000011713244,27.0,126,232
+rooms,10,A* replan (không dự đoán),True,0,27.0,681,6.639000002905959,27.0,126,232
+rooms,10,ST-A* (biết quỹ đạo),True,0,27.0,28,0.7566000022052322,27.0,155,182
+rooms,10,A* tĩnh (bỏ qua vật cản),True,0,22.0,114,1.4176000004226808,22.0,48,151
+rooms,10,A* replan (không dự đoán),True,0,28.0,1154,12.008599998807767,22.0,85,214
+rooms,10,ST-A* (biết quỹ đạo),True,0,22.0,23,0.6547000011778437,22.0,128,150
+rooms,10,A* tĩnh (bỏ qua vật cản),True,0,18.0,44,0.8147000007738825,18.0,86,92
+rooms,10,A* replan (không dự đoán),True,0,18.0,466,5.104399999254383,18.0,86,92
+rooms,10,ST-A* (biết quỹ đạo),True,0,18.0,19,0.37819999852217734,18.0,121,139
+rooms,10,A* tĩnh (bỏ qua vật cản),True,0,22.0,107,2.0580000018526334,22.0,86,157
+rooms,10,A* replan (không dự đoán),True,0,22.0,903,11.256699999648845,22.0,77,155
+rooms,10,ST-A* (biết quỹ đạo),True,0,22.0,23,0.6676000011793803,22.0,149,171
+rooms,10,A* tĩnh (bỏ qua vật cản),True,0,25.0,117,1.4372000005096197,25.0,109,154
+rooms,10,A* replan (không dự đoán),False,1,26.0,1051,10.312999998859596,25.0,104,150
+rooms,10,ST-A* (biết quỹ đạo),True,0,25.0,26,0.5748999974457547,25.0,142,167
+rooms,10,A* tĩnh (bỏ qua vật cản),True,0,22.0,96,0.7425999974657316,22.0,77,172
+rooms,10,A* replan (không dự đoán),True,0,22.0,378,3.158799998345785,22.0,75,168
+rooms,10,ST-A* (biết quỹ đạo),True,0,22.0,23,0.3501999999571126,22.0,124,146
+rooms,10,A* tĩnh (bỏ qua vật cản),False,2,30.0,279,2.6719999987108167,30.0,119,352
+rooms,10,A* replan (không dự đoán),True,0,44.0,5784,53.51920000248356,30.0,111,513
+rooms,10,ST-A* (biết quỹ đạo),True,0,32.0,122,1.5628999972250313,30.0,278,399
+rooms,10,A* tĩnh (bỏ qua vật cản),True,0,31.0,203,1.5261000007740222,31.0,142,267
+rooms,10,A* replan (không dự đoán),True,0,32.0,2304,19.88060000076075,31.0,127,257
+rooms,10,ST-A* (biết quỹ đạo),True,0,31.0,32,0.5425000017567072,31.0,205,236
+rooms,10,A* tĩnh (bỏ qua vật cản),True,0,20.0,48,0.6887999988975935,20.0,89,111
+rooms,10,A* replan (không dự đoán),True,0,20.0,447,4.850699999224162,20.0,81,108
+rooms,10,ST-A* (biết quỹ đạo),True,0,20.0,21,0.41480000072624534,20.0,141,161
+rooms,10,A* tĩnh (bỏ qua vật cản),True,0,28.0,237,1.7366000029142015,28.0,80,272
+rooms,10,A* replan (không dự đoán),True,0,28.0,2521,24.998500000947388,28.0,80,270
+rooms,10,ST-A* (biết quỹ đạo),True,0,28.0,29,0.6661000006715767,28.0,164,192
+rooms,10,A* tĩnh (bỏ qua vật cản),False,2,23.0,55,0.45109999700798653,23.0,71,113
+rooms,10,A* replan (không dự đoán),True,0,28.0,1620,15.19469999766443,23.0,164,270
+rooms,10,ST-A* (biết quỹ đạo),True,0,25.0,217,3.0149000012897886,23.0,335,551
+rooms,10,A* tĩnh (bỏ qua vật cản),True,0,28.0,156,2.0237999997334555,28.0,134,207
+rooms,10,A* replan (không dự đoán),True,0,34.0,3216,30.922399997507455,28.0,127,457
+rooms,10,ST-A* (biết quỹ đạo),True,0,28.0,33,0.4306999981054105,28.0,149,181
+rooms,10,A* tĩnh (bỏ qua vật cản),True,0,21.0,99,1.1079999967478216,21.0,85,153
+rooms,10,A* replan (không dự đoán),True,0,31.0,2173,22.52030000090599,21.0,93,338
+rooms,10,ST-A* (biết quỹ đạo),True,0,21.0,22,0.5165000002307352,21.0,122,143
+rooms,20,A* tĩnh (bỏ qua vật cản),True,0,30.0,190,2.0693999977083877,30.0,87,260
+rooms,20,A* replan (không dự đoán),True,0,37.0,3119,28.3657999971183,30.0,86,377
+rooms,20,ST-A* (biết quỹ đạo),True,0,30.0,31,1.0016999985964503,30.0,165,195
+rooms,20,A* tĩnh (bỏ qua vật cản),False,1,32.0,173,1.7600999999558553,32.0,53,221
+rooms,20,A* replan (không dự đoán),True,0,48.0,3211,31.37540000170702,32.0,113,325
+rooms,20,ST-A* (biết quỹ đạo),True,0,33.0,56,1.0453000031702686,32.0,222,277
+rooms,20,A* tĩnh (bỏ qua vật cản),False,1,34.0,235,2.4551999995310325,34.0,80,302
+rooms,20,A* replan (không dự đoán),False,3,170.0,22610,177.0345000004454,34.0,90,322
+rooms,20,ST-A* (biết quỹ đạo),True,0,34.0,35,0.8029999989958014,34.0,186,220
+rooms,20,A* tĩnh (bỏ qua vật cản),False,6,29.0,270,2.5676000004750676,29.0,139,327
+rooms,20,A* replan (không dự đoán),True,0,43.0,7632,66.00260000050184,29.0,151,512
+rooms,20,ST-A* (biết quỹ đạo),True,0,36.0,530,4.149000000325032,29.0,586,1115
+rooms,20,A* tĩnh (bỏ qua vật cản),False,3,35.0,356,3.075700002227677,35.0,94,420
+rooms,20,A* replan (không dự đoán),False,1,44.0,9432,74.97180000063963,35.0,137,755
+rooms,20,ST-A* (biết quỹ đạo),True,0,36.0,50,0.703499998053303,35.0,220,269
+rooms,20,A* tĩnh (bỏ qua vật cản),False,1,25.0,149,1.5614000003552064,25.0,77,212
+rooms,20,A* replan (không dự đoán),True,0,27.0,1502,13.942199999291915,25.0,65,359
+rooms,20,ST-A* (biết quỹ đạo),True,0,25.0,26,0.5464999994728714,25.0,130,155
+rooms,20,A* tĩnh (bỏ qua vật cản),False,3,25.0,104,1.3099999996484257,25.0,80,181
+rooms,20,A* replan (không dự đoán),False,1,37.0,2392,23.830399997677887,25.0,73,235
+rooms,20,ST-A* (biết quỹ đạo),True,0,28.0,50,1.0250999985146336,25.0,171,220
+rooms,20,A* tĩnh (bỏ qua vật cản),False,1,32.0,221,2.871299999242183,32.0,94,300
+rooms,20,A* replan (không dự đoán),True,0,34.0,2692,24.48990000266349,32.0,88,304
+rooms,20,ST-A* (biết quỹ đạo),True,0,33.0,61,1.1733000028470997,32.0,245,305
+rooms,20,A* tĩnh (bỏ qua vật cản),True,0,25.0,37,0.31909999961499125,25.0,63,87
+rooms,20,A* replan (không dự đoán),False,1,48.0,3577,36.05469999820343,25.0,97,313
+rooms,20,ST-A* (biết quỹ đạo),True,0,25.0,26,0.40979999903356656,25.0,144,169
+rooms,20,A* tĩnh (bỏ qua vật cản),False,1,20.0,28,0.39480000123148784,20.0,47,68
+rooms,20,A* replan (không dự đoán),True,0,21.0,358,4.831400001421571,20.0,44,67
+rooms,20,ST-A* (biết quỹ đạo),True,0,20.0,21,0.5083999967609998,20.0,114,134
+rooms,20,A* tĩnh (bỏ qua vật cản),True,0,34.0,189,4.171600001427578,34.0,79,263
+rooms,20,A* replan (không dự đoán),False,2,38.0,2959,30.86070000063046,34.0,113,384
+rooms,20,ST-A* (biết quỹ đạo),True,0,34.0,35,0.8520999981556088,34.0,200,234
+rooms,20,A* tĩnh (bỏ qua vật cản),False,2,22.0,101,0.790699999924982,22.0,84,147
+rooms,20,A* replan (không dự đoán),False,1,23.0,1113,9.722300001158146,22.0,73,179
+rooms,20,ST-A* (biết quỹ đạo),True,0,22.0,23,0.40330000047106296,22.0,140,162
+rooms,20,A* tĩnh (bỏ qua vật cản),True,0,16.0,36,0.5519000005733687,16.0,73,84
+rooms,20,A* replan (không dự đoán),True,0,16.0,250,3.96069999987958,16.0,72,82
+rooms,20,ST-A* (biết quỹ đạo),True,0,16.0,17,0.5908000021008775,16.0,115,131
+rooms,20,A* tĩnh (bỏ qua vật cản),True,0,29.0,175,1.8277999988640659,29.0,72,244
+rooms,20,A* replan (không dự đoán),True,0,39.0,8340,86.74909999899683,29.0,108,756
+rooms,20,ST-A* (biết quỹ đạo),True,0,29.0,30,0.712799999746494,29.0,175,204
+rooms,20,A* tĩnh (bỏ qua vật cản),False,1,31.0,251,1.796299999114126,31.0,140,324
+rooms,20,A* replan (không dự đoán),True,0,33.0,2724,29.66730000116513,31.0,155,346
+rooms,20,ST-A* (biết quỹ đạo),True,0,31.0,32,0.6711000023642555,31.0,183,214
+rooms,20,A* tĩnh (bỏ qua vật cản),True,0,21.0,94,0.8121000028040726,21.0,62,127
+rooms,20,A* replan (không dự đoán),True,0,22.0,848,9.24970000050962,21.0,63,124
+rooms,20,ST-A* (biết quỹ đạo),True,0,21.0,22,0.5653000007441733,21.0,130,151
+rooms,20,A* tĩnh (bỏ qua vật cản),True,0,23.0,121,1.5252999983204063,23.0,138,172
+rooms,20,A* replan (không dự đoán),True,0,23.0,851,9.886300002108328,23.0,122,153
+rooms,20,ST-A* (biết quỹ đạo),True,0,23.0,24,0.5726999988837633,23.0,121,144
+rooms,20,A* tĩnh (bỏ qua vật cản),True,0,20.0,38,0.5029999992984813,20.0,76,100
+rooms,20,A* replan (không dự đoán),False,1,22.0,854,9.182199999486329,20.0,69,242
+rooms,20,ST-A* (biết quỹ đạo),True,0,20.0,21,0.558299998374423,20.0,137,157
+rooms,20,A* tĩnh (bỏ qua vật cản),True,0,26.0,106,0.9817000027396716,26.0,43,148
+rooms,20,A* replan (không dự đoán),True,0,27.0,1275,9.984000000258675,26.0,47,151
+rooms,20,ST-A* (biết quỹ đạo),True,0,26.0,27,0.6624999987252522,26.0,147,173
+rooms,20,A* tĩnh (bỏ qua vật cản),False,1,20.0,42,0.6910999982210342,20.0,85,96
+rooms,20,A* replan (không dự đoán),False,2,26.0,626,6.827599998359801,20.0,82,104
+rooms,20,ST-A* (biết quỹ đạo),True,0,21.0,22,0.6384000007528812,20.0,140,161
+rooms,20,A* tĩnh (bỏ qua vật cản),False,1,31.0,229,2.3698999975749757,31.0,90,272
+rooms,20,A* replan (không dự đoán),True,0,55.0,8701,80.33449999857112,31.0,137,531
+rooms,20,ST-A* (biết quỹ đạo),True,0,32.0,99,1.5224000017042272,31.0,267,365
+rooms,20,A* tĩnh (bỏ qua vật cản),True,0,26.0,96,0.7535000004281756,26.0,97,156
+rooms,20,A* replan (không dự đoán),True,0,26.0,652,8.057099999859929,26.0,90,131
+rooms,20,ST-A* (biết quỹ đạo),True,0,26.0,27,0.6560000001627486,26.0,155,181
+rooms,20,A* tĩnh (bỏ qua vật cản),False,2,26.0,227,2.2992000012891367,26.0,72,286
+rooms,20,A* replan (không dự đoán),False,1,37.0,3504,32.66760000042268,26.0,83,398
+rooms,20,ST-A* (biết quỹ đạo),True,0,27.0,47,0.68450000253506,26.0,186,232
+rooms,20,A* tĩnh (bỏ qua vật cản),False,3,29.0,163,1.9683999998960644,29.0,128,227
+rooms,20,A* replan (không dự đoán),True,0,54.0,7970,90.8698999992339,29.0,169,525
+rooms,20,ST-A* (biết quỹ đạo),True,0,32.0,58,1.0232999993604608,29.0,195,252
+rooms,20,A* tĩnh (bỏ qua vật cản),True,0,29.0,287,3.8071999988460448,29.0,100,341
+rooms,20,A* replan (không dự đoán),True,0,29.0,3055,37.30340000038268,29.0,114,323
+rooms,20,ST-A* (biết quỹ đạo),True,0,29.0,30,0.704100002621999,29.0,168,197
+rooms,20,A* tĩnh (bỏ qua vật cản),False,2,28.0,46,0.4495000030146912,28.0,90,120
+rooms,20,A* replan (không dự đoán),True,0,33.0,1493,19.641800001409138,28.0,85,193
+rooms,20,ST-A* (biết quỹ đạo),True,0,28.0,33,0.5511999988812022,28.0,183,215
+rooms,20,A* tĩnh (bỏ qua vật cản),False,2,23.0,98,1.2075999984517694,23.0,149,142
+rooms,20,A* replan (không dự đoán),True,0,38.0,3432,35.47030000117957,23.0,165,233
+rooms,20,ST-A* (biết quỹ đạo),True,0,28.0,89,1.2065999981132336,23.0,167,255
+rooms,20,A* tĩnh (bỏ qua vật cản),False,1,23.0,182,1.4367999974638224,23.0,101,245
+rooms,20,A* replan (không dự đoán),False,1,37.0,2533,22.679399997286964,23.0,93,231
+rooms,20,ST-A* (biết quỹ đạo),True,0,23.0,25,0.3834000017377548,23.0,149,173
+rooms,20,A* tĩnh (bỏ qua vật cản),False,1,32.0,71,0.5534000010811724,32.0,116,156
+rooms,20,A* replan (không dự đoán),True,0,34.0,1315,15.1506000001973,32.0,146,183
+rooms,20,ST-A* (biết quỹ đạo),True,0,32.0,34,0.532599999132799,32.0,213,246
+rooms,20,A* tĩnh (bỏ qua vật cản),False,1,27.0,173,1.8872999971790705,27.0,82,241
+rooms,20,A* replan (không dự đoán),True,0,29.0,1702,15.028300000267336,27.0,79,223
+rooms,20,ST-A* (biết quỹ đạo),True,0,28.0,67,1.2720000013359822,27.0,242,308
+maze,5,A* tĩnh (bỏ qua vật cản),False,1,38.0,110,0.6305999995674938,38.0,13,122
+maze,5,A* replan (không dự đoán),True,0,50.0,3968,20.82710000104271,38.0,25,252
+maze,5,ST-A* (biết quỹ đạo),True,0,50.0,591,4.3501000000105705,38.0,174,764
+maze,5,A* tĩnh (bỏ qua vật cản),False,6,42.0,153,0.9989999998651911,42.0,13,160
+maze,5,A* replan (không dự đoán),True,0,52.0,4210,24.34039999934612,42.0,14,242
+maze,5,ST-A* (biết quỹ đạo),True,0,43.0,44,0.5479000028572045,42.0,96,139
+maze,5,A* tĩnh (bỏ qua vật cản),True,0,42.0,130,0.6524999989778735,42.0,12,139
+maze,5,A* replan (không dự đoán),True,0,42.0,2598,14.78530000167666,42.0,14,132
+maze,5,ST-A* (biết quỹ đạo),True,0,42.0,43,0.40499999886378646,42.0,95,137
+maze,5,A* tĩnh (bỏ qua vật cản),True,0,55.0,268,1.3429999999061693,55.0,18,285
+maze,5,A* replan (không dự đoán),True,0,55.0,5606,37.39819999827887,55.0,21,262
+maze,5,ST-A* (biết quỹ đạo),True,0,55.0,56,0.7296000003407244,55.0,122,177
+maze,5,A* tĩnh (bỏ qua vật cản),False,1,38.0,189,1.337400000920752,38.0,19,205
+maze,5,A* replan (không dự đoán),False,1,77.0,7409,44.691300001431955,38.0,21,462
+maze,5,ST-A* (biết quỹ đạo),True,0,40.0,98,0.9390999985043891,38.0,113,210
+maze,5,A* tĩnh (bỏ qua vật cản),True,0,23.0,36,0.15699999858043157,23.0,5,40
+maze,5,A* replan (không dự đoán),True,0,23.0,384,2.0092000013391953,23.0,5,40
+maze,5,ST-A* (biết quỹ đạo),True,0,23.0,24,0.17840000145952217,23.0,50,73
+maze,5,A* tĩnh (bỏ qua vật cản),True,0,45.0,258,1.8156000005546957,45.0,26,279
+maze,5,A* replan (không dự đoán),True,0,45.0,4555,27.59360000345623,45.0,21,260
+maze,5,ST-A* (biết quỹ đạo),True,0,45.0,46,0.6369999973685481,45.0,106,151
+maze,5,A* tĩnh (bỏ qua vật cản),True,0,27.0,79,0.7675000015296973,27.0,14,91
+maze,5,A* replan (không dự đoán),True,0,27.0,788,5.905899997742381,27.0,12,73
+maze,5,ST-A* (biết quỹ đạo),True,0,27.0,28,0.3801000020757783,27.0,66,93
+maze,5,A* tĩnh (bỏ qua vật cản),True,0,66.0,360,2.6800000014191028,66.0,23,370
+maze,5,A* replan (không dự đoán),True,0,66.0,12620,88.15510000204085,66.0,26,363
+maze,5,ST-A* (biết quỹ đạo),True,0,66.0,67,0.9868999986792915,66.0,152,218
+maze,5,A* tĩnh (bỏ qua vật cản),True,0,65.0,289,2.2470999974757433,65.0,13,300
+maze,5,A* replan (không dự đoán),True,0,65.0,7031,40.8315999993647,65.0,18,292
+maze,5,ST-A* (biết quỹ đạo),True,0,65.0,68,0.8154999995895196,65.0,144,211
+maze,5,A* tĩnh (bỏ qua vật cản),False,1,60.0,361,2.203299998654984,60.0,18,376
+maze,5,A* replan (không dự đoán),True,0,76.0,8939,55.755400000634836,60.0,22,338
+maze,5,ST-A* (biết quỹ đạo),True,0,66.0,178,1.5209000011964235,60.0,159,336
+maze,5,A* tĩnh (bỏ qua vật cản),True,0,41.0,177,0.8688999987498391,41.0,19,195
+maze,5,A* replan (không dự đoán),False,0,,32839,202.34500000151456,41.0,22,388
+maze,5,ST-A* (biết quỹ đạo),True,0,41.0,42,0.5208000002312474,41.0,96,137
+maze,5,A* tĩnh (bỏ qua vật cản),True,0,49.0,269,1.6016999979910906,49.0,21,282
+maze,5,A* replan (không dự đoán),True,0,49.0,4689,33.177100001921644,49.0,25,270
+maze,5,ST-A* (biết quỹ đạo),True,0,49.0,50,0.5110000020067673,49.0,115,164
+maze,5,A* tĩnh (bỏ qua vật cản),True,0,57.0,376,1.6463000029034447,57.0,26,382
+maze,5,A* replan (không dự đoán),True,0,57.0,8638,57.981300000392366,57.0,31,362
+maze,5,ST-A* (biết quỹ đạo),True,0,57.0,58,0.5950000013399404,57.0,132,189
+maze,5,A* tĩnh (bỏ qua vật cản),True,0,37.0,116,0.5559000019275118,37.0,9,121
+maze,5,A* replan (không dự đoán),True,0,73.0,6270,42.56199999872479,37.0,11,402
+maze,5,ST-A* (biết quỹ đạo),True,0,37.0,38,0.33849999817903154,37.0,81,118
+maze,5,A* tĩnh (bỏ qua vật cản),True,0,42.0,176,0.7606999970448669,42.0,15,185
+maze,5,A* replan (không dự đoán),True,0,42.0,2579,33.12960000039311,42.0,12,146
+maze,5,ST-A* (biết quỹ đạo),True,0,42.0,43,0.32130000181496143,42.0,93,135
+maze,5,A* tĩnh (bỏ qua vật cản),False,1,52.0,247,1.5426000027218834,52.0,17,255
+maze,5,A* replan (không dự đoán),True,0,58.0,6954,50.27939999854425,52.0,16,311
+maze,5,ST-A* (biết quỹ đạo),True,0,53.0,54,0.4530000005615875,52.0,117,170
+maze,5,A* tĩnh (bỏ qua vật cản),False,1,57.0,329,2.3714999988442287,57.0,19,342
+maze,5,A* replan (không dự đoán),False,1,174.0,56830,357.0865000001504,57.0,22,451
+maze,5,ST-A* (biết quỹ đạo),True,0,62.0,322,3.230700000131037,57.0,194,515
+maze,5,A* tĩnh (bỏ qua vật cản),True,0,42.0,196,1.2996000004932284,42.0,21,212
+maze,5,A* replan (không dự đoán),True,0,42.0,3336,23.482900000090012,42.0,23,203
+maze,5,ST-A* (biết quỹ đạo),True,0,42.0,43,0.5906000005779788,42.0,98,140
+maze,5,A* tĩnh (bỏ qua vật cản),True,0,37.0,155,0.811400001111906,37.0,18,166
+maze,5,A* replan (không dự đoán),True,0,37.0,1958,13.312799997947877,37.0,16,161
+maze,5,ST-A* (biết quỹ đạo),True,0,37.0,38,0.4217000023345463,37.0,84,121
+maze,5,A* tĩnh (bỏ qua vật cản),True,0,47.0,166,1.2385000009089708,47.0,11,176
+maze,5,A* replan (không dự đoán),True,0,47.0,2921,19.84200000151759,47.0,14,156
+maze,5,ST-A* (biết quỹ đạo),True,0,47.0,48,0.6724000013491604,47.0,101,148
+maze,5,A* tĩnh (bỏ qua vật cản),True,0,66.0,281,1.6142999993462581,66.0,18,294
+maze,5,A* replan (không dự đoán),True,0,66.0,9017,67.90299999920535,66.0,22,291
+maze,5,ST-A* (biết quỹ đạo),True,0,66.0,67,1.0597000000416301,66.0,154,220
+maze,5,A* tĩnh (bỏ qua vật cản),True,0,49.0,221,1.6381000023102388,49.0,18,236
+maze,5,A* replan (không dự đoán),True,0,49.0,3832,29.291999999259133,49.0,21,235
+maze,5,ST-A* (biết quỹ đạo),True,0,49.0,50,0.5243999985395931,49.0,107,156
+maze,5,A* tĩnh (bỏ qua vật cản),True,0,36.0,184,0.9891000008792616,36.0,17,195
+maze,5,A* replan (không dự đoán),True,0,36.0,2405,16.81290000124136,36.0,17,193
+maze,5,ST-A* (biết quỹ đạo),True,0,36.0,37,0.4414000031829346,36.0,86,122
+maze,5,A* tĩnh (bỏ qua vật cản),False,2,33.0,93,0.3940999995393213,33.0,9,101
+maze,5,A* replan (không dự đoán),True,0,51.0,4135,23.926900001242757,33.0,13,198
+maze,5,ST-A* (biết quỹ đạo),True,0,51.0,496,2.5558999986969866,33.0,163,658
+maze,5,A* tĩnh (bỏ qua vật cản),False,1,45.0,316,1.5994000023056287,45.0,18,332
+maze,5,A* replan (không dự đoán),True,0,47.0,5641,39.2219000023033,45.0,24,308
+maze,5,ST-A* (biết quỹ đạo),True,0,47.0,48,0.4250999991199933,45.0,106,153
+maze,5,A* tĩnh (bỏ qua vật cản),True,0,42.0,164,0.8576000000175554,42.0,12,175
+maze,5,A* replan (không dự đoán),True,0,42.0,2532,14.452099996560719,42.0,12,146
+maze,5,ST-A* (biết quỹ đạo),True,0,42.0,43,0.4063000014866702,42.0,96,138
+maze,5,A* tĩnh (bỏ qua vật cản),True,0,29.0,111,0.8548999976483174,29.0,13,122
+maze,5,A* replan (không dự đoán),True,0,29.0,1267,7.531499999458902,29.0,13,112
+maze,5,ST-A* (biết quỹ đạo),True,0,29.0,30,0.4826000003959052,29.0,67,96
+maze,5,A* tĩnh (bỏ qua vật cản),False,1,45.0,219,1.235599997016834,45.0,16,232
+maze,5,A* replan (không dự đoán),True,0,45.0,3208,23.293099999136757,45.0,16,229
+maze,5,ST-A* (biết quỹ đạo),True,0,45.0,46,0.8197999995900318,45.0,103,148
+maze,5,A* tĩnh (bỏ qua vật cản),True,0,60.0,236,1.6330000034940895,60.0,18,247
+maze,5,A* replan (không dự đoán),True,0,60.0,6951,53.83269999947515,60.0,23,245
+maze,5,ST-A* (biết quỹ đạo),True,0,60.0,61,0.6902000022819266,60.0,135,195
+maze,10,A* tĩnh (bỏ qua vật cản),False,1,35.0,170,1.5186999989964534,35.0,19,187
+maze,10,A* replan (không dự đoán),True,0,73.0,9930,70.82420000006096,35.0,16,307
+maze,10,ST-A* (biết quỹ đạo),True,0,46.0,749,5.900899999687681,35.0,257,1005
+maze,10,A* tĩnh (bỏ qua vật cản),False,2,52.0,301,1.2760999998135958,52.0,17,310
+maze,10,A* replan (không dự đoán),False,0,,29943,172.58919999949285,52.0,20,261
+maze,10,ST-A* (biết quỹ đạo),True,0,55.0,86,0.5940999981248751,52.0,120,205
+maze,10,A* tĩnh (bỏ qua vật cản),False,1,39.0,139,1.0595999992801808,39.0,18,155
+maze,10,A* replan (không dự đoán),False,1,52.0,4380,33.615299998928094,39.0,15,264
+maze,10,ST-A* (biết quỹ đạo),True,0,48.0,362,3.362100000231294,39.0,155,516
+maze,10,A* tĩnh (bỏ qua vật cản),True,0,25.0,44,0.3246000014769379,25.0,9,52
+maze,10,A* replan (không dự đoán),True,0,25.0,449,3.407200001674937,25.0,9,52
+maze,10,ST-A* (biết quỹ đạo),True,0,25.0,26,0.41419999979552813,25.0,58,83
+maze,10,A* tĩnh (bỏ qua vật cản),True,0,57.0,358,2.5867000003927387,57.0,19,369
+maze,10,A* replan (không dự đoán),True,0,57.0,8015,54.325500001141336,57.0,21,333
+maze,10,ST-A* (biết quỹ đạo),True,0,57.0,58,0.9654999994381797,57.0,129,186
+maze,10,A* tĩnh (bỏ qua vật cản),False,3,26.0,60,0.3741000000445638,26.0,12,71
+maze,10,A* replan (không dự đoán),False,1,33.0,1240,6.731700003001606,26.0,11,126
+maze,10,ST-A* (biết quỹ đạo),True,0,31.0,42,0.794399998994777,26.0,69,110
+maze,10,A* tĩnh (bỏ qua vật cản),False,3,53.0,299,2.0374999985506292,53.0,14,309
+maze,10,A* replan (không dự đoán),True,0,87.0,18246,121.60940000103437,53.0,26,419
+maze,10,ST-A* (biết quỹ đạo),True,0,83.0,2767,24.29159999883268,53.0,401,3167
+maze,10,A* tĩnh (bỏ qua vật cản),True,0,27.0,89,0.6352999989758246,27.0,16,103
+maze,10,A* replan (không dự đoán),False,0,,47796,349.65050000027986,27.0,22,363
+maze,10,ST-A* (biết quỹ đạo),True,0,27.0,28,0.3867999985232018,27.0,64,91
+maze,10,A* tĩnh (bỏ qua vật cản),False,1,39.0,180,1.4832999986538198,39.0,20,196
+maze,10,A* replan (không dự đoán),True,0,61.0,7042,41.77479999998468,39.0,21,311
+maze,10,ST-A* (biết quỹ đạo),True,0,55.0,332,2.860200002032798,39.0,166,497
+maze,10,A* tĩnh (bỏ qua vật cản),True,0,41.0,128,0.6732000001647975,41.0,15,141
+maze,10,A* replan (không dự đoán),True,0,83.0,5933,37.78709999824059,41.0,19,179
+maze,10,ST-A* (biết quỹ đạo),True,0,41.0,42,0.4363000007288065,41.0,96,137
+maze,10,A* tĩnh (bỏ qua vật cản),False,2,32.0,101,0.4968999965058174,32.0,10,109
+maze,10,A* replan (không dự đoán),False,0,,19373,104.58830000061425,32.0,8,125
+maze,10,ST-A* (biết quỹ đạo),True,0,84.0,5108,38.77990000182763,32.0,418,5525
+maze,10,A* tĩnh (bỏ qua vật cản),False,5,56.0,331,1.9247000018367544,56.0,17,340
+maze,10,A* replan (không dự đoán),False,0,,81445,475.682100000995,56.0,17,451
+maze,10,ST-A* (biết quỹ đạo),True,0,90.0,8035,69.16300000011688,56.0,765,8787
+maze,10,A* tĩnh (bỏ qua vật cản),False,1,37.0,189,1.0000000002037268,37.0,20,204
+maze,10,A* replan (không dự đoán),True,0,41.0,3106,19.27629999772762,37.0,23,205
+maze,10,ST-A* (biết quỹ đạo),True,0,41.0,138,1.3794000005873386,37.0,147,284
+maze,10,A* tĩnh (bỏ qua vật cản),False,1,33.0,68,0.6166000021039508,33.0,21,87
+maze,10,A* replan (không dự đoán),False,1,,39669,233.64800000126706,33.0,18,335
+maze,10,ST-A* (biết quỹ đạo),True,0,37.0,125,0.9776000006240793,33.0,102,226
+maze,10,A* tĩnh (bỏ qua vật cản),False,1,39.0,225,1.8748000002233312,39.0,27,247
+maze,10,A* replan (không dự đoán),True,0,43.0,3842,24.937099999078782,39.0,26,247
+maze,10,ST-A* (biết quỹ đạo),True,0,39.0,40,0.5546000029426068,39.0,87,126
+maze,10,A* tĩnh (bỏ qua vật cản),True,0,48.0,134,0.6442999983846676,48.0,8,138
+maze,10,A* replan (không dự đoán),True,0,48.0,2830,18.2691000009072,48.0,11,138
+maze,10,ST-A* (biết quỹ đạo),True,0,48.0,49,0.43480000022100285,48.0,109,157
+maze,10,A* tĩnh (bỏ qua vật cản),False,1,66.0,403,3.011199998582015,66.0,16,409
+maze,10,A* replan (không dự đoán),False,2,200.0,67371,431.413700000121,66.0,19,445
+maze,10,ST-A* (biết quỹ đạo),True,0,70.0,357,3.065299999434501,66.0,237,593
+maze,10,A* tĩnh (bỏ qua vật cản),False,1,47.0,274,1.8242000005557202,47.0,16,281
+maze,10,A* replan (không dự đoán),False,0,,52278,366.4613000000827,47.0,19,388
+maze,10,ST-A* (biết quỹ đạo),True,0,51.0,152,1.1569999987841584,47.0,131,282
+maze,10,A* tĩnh (bỏ qua vật cản),True,0,54.0,313,1.4084000031289179,54.0,29,337
+maze,10,A* replan (không dự đoán),True,0,58.0,6581,45.303399998374516,54.0,24,293
+maze,10,ST-A* (biết quỹ đạo),True,0,54.0,66,0.5850999987160321,54.0,144,209
+maze,10,A* tĩnh (bỏ qua vật cản),False,2,31.0,113,1.0197000010521151,31.0,12,124
+maze,10,A* replan (không dự đoán),True,0,55.0,7703,53.78829999972368,31.0,19,439
+maze,10,ST-A* (biết quỹ đạo),True,0,40.0,201,1.4752999995835125,31.0,141,341
+maze,10,A* tĩnh (bỏ qua vật cản),True,0,34.0,136,1.2036000007356051,34.0,13,147
+maze,10,A* replan (không dự đoán),False,1,51.0,7781,72.34039999821107,34.0,20,453
+maze,10,ST-A* (biết quỹ đạo),True,0,34.0,35,0.5879999989701901,34.0,76,110
+maze,10,A* tĩnh (bỏ qua vật cản),False,6,51.0,224,2.302400000189664,51.0,16,234
+maze,10,A* replan (không dự đoán),False,2,167.0,16380,113.00789999950211,51.0,18,213
+maze,10,ST-A* (biết quỹ đạo),True,0,79.0,531,4.542400001810165,51.0,194,724
+maze,10,A* tĩnh (bỏ qua vật cản),True,0,33.0,120,0.9447999982512556,33.0,14,130
+maze,10,A* replan (không dự đoán),False,2,44.0,2106,13.551100000768201,33.0,12,109
+maze,10,ST-A* (biết quỹ đạo),True,0,33.0,34,0.6031999982951675,33.0,73,106
+maze,10,A* tĩnh (bỏ qua vật cản),True,0,50.0,219,2.7720999969460536,50.0,17,224
+maze,10,A* replan (không dự đoán),True,0,50.0,4214,34.32080000129645,50.0,14,188
+maze,10,ST-A* (biết quỹ đạo),True,0,50.0,51,1.041899999108864,50.0,110,160
+maze,10,A* tĩnh (bỏ qua vật cản),False,1,60.0,380,2.436800001305528,60.0,20,395
+maze,10,A* replan (không dự đoán),False,1,65.0,5415,40.669900001375936,60.0,14,334
+maze,10,ST-A* (biết quỹ đạo),True,0,65.0,371,2.6816999998118263,60.0,264,634
+maze,10,A* tĩnh (bỏ qua vật cản),False,1,46.0,225,1.7370999994454905,46.0,26,247
+maze,10,A* replan (không dự đoán),True,0,138.0,3344,26.097800000570714,46.0,18,172
+maze,10,ST-A* (biết quỹ đạo),True,0,47.0,52,0.9187000032397918,46.0,113,164
+maze,10,A* tĩnh (bỏ qua vật cản),False,1,42.0,158,1.0155000018130522,42.0,17,172
+maze,10,A* replan (không dự đoán),False,2,99.0,22641,158.43949999907636,42.0,20,455
+maze,10,ST-A* (biết quỹ đạo),True,0,62.0,1735,13.260399999126093,42.0,365,2099
+maze,10,A* tĩnh (bỏ qua vật cản),True,0,26.0,67,0.3328000020701438,26.0,13,78
+maze,10,A* replan (không dự đoán),True,0,27.0,1247,7.785300000250572,26.0,19,451
+maze,10,ST-A* (biết quỹ đạo),True,0,26.0,27,0.24020000273594633,26.0,60,86
+maze,10,A* tĩnh (bỏ qua vật cản),False,1,46.0,112,0.835999999253545,46.0,7,117
+maze,10,A* replan (không dự đoán),False,2,91.0,4335,27.408900001319125,46.0,11,115
+maze,10,ST-A* (biết quỹ đạo),True,0,49.0,95,0.9667999984230846,46.0,121,215
+maze,10,A* tĩnh (bỏ qua vật cản),True,0,62.0,466,3.185899997333763,62.0,18,469
+maze,10,A* replan (không dự đoán),True,0,62.0,10918,77.55069999984698,62.0,24,443
+maze,10,ST-A* (biết quỹ đạo),True,0,62.0,63,0.8051999975577928,62.0,142,204
+maze,20,A* tĩnh (bỏ qua vật cản),False,1,34.0,80,0.3595000016503036,34.0,11,87
+maze,20,A* replan (không dự đoán),False,0,,21499,126.07240000215825,34.0,15,188
+maze,20,ST-A* (biết quỹ đạo),True,0,37.0,51,0.3369999976712279,34.0,85,135
+maze,20,A* tĩnh (bỏ qua vật cản),False,3,67.0,455,3.246000000217464,67.0,23,459
+maze,20,A* replan (không dự đoán),False,1,,58601,371.6119999990042,67.0,20,397
+maze,20,ST-A* (biết quỹ đạo),True,0,71.0,159,1.2943000001541805,67.0,161,319
+maze,20,A* tĩnh (bỏ qua vật cản),False,7,52.0,211,1.0641000008035917,52.0,12,219
+maze,20,A* replan (không dự đoán),False,9,125.0,13444,86.76399999967543,52.0,15,262
+maze,20,ST-A* (biết quỹ đạo),True,0,56.0,181,1.3461000016832259,52.0,133,313
+maze,20,A* tĩnh (bỏ qua vật cản),False,3,46.0,179,0.7588999978906941,46.0,15,189
+maze,20,A* replan (không dự đoán),True,0,54.0,4519,30.96720000030473,46.0,14,201
+maze,20,ST-A* (biết quỹ đạo),True,0,53.0,243,2.086199998302618,46.0,160,402
+maze,20,A* tĩnh (bỏ qua vật cản),False,5,67.0,448,4.866800001764204,67.0,22,457
+maze,20,A* replan (không dự đoán),False,3,183.0,32583,481.66300000229967,67.0,16,436
+maze,20,ST-A* (biết quỹ đạo),True,0,70.0,409,5.549700003030011,67.0,375,783
+maze,20,A* tĩnh (bỏ qua vật cản),False,1,31.0,64,0.4369000016595237,31.0,9,71
+maze,20,A* replan (không dự đoán),False,2,88.0,2446,22.49639999718056,31.0,8,70
+maze,20,ST-A* (biết quỹ đạo),True,0,36.0,94,0.8882000001904089,31.0,89,182
+maze,20,A* tĩnh (bỏ qua vật cản),False,4,53.0,212,3.107199998339638,53.0,17,218
+maze,20,A* replan (không dự đoán),False,1,164.0,16509,150.75839999917662,53.0,11,279
+maze,20,ST-A* (biết quỹ đạo),True,0,55.0,69,0.9799000035854988,53.0,121,189
+maze,20,A* tĩnh (bỏ qua vật cản),False,2,77.0,196,1.7722999982652254,77.0,13,208
+maze,20,A* replan (không dự đoán),True,0,79.0,8437,276.9861000015226,77.0,13,180
+maze,20,ST-A* (biết quỹ đạo),True,0,79.0,83,1.753900000039721,77.0,175,257
+maze,20,A* tĩnh (bỏ qua vật cản),False,2,64.0,400,16.673399997671368,64.0,18,407
+maze,20,A* replan (không dự đoán),False,0,,64799,2835.645099999965,64.0,22,428
+maze,20,ST-A* (biết quỹ đạo),True,0,70.0,461,79.93989999886253,64.0,282,742
+maze,20,A* tĩnh (bỏ qua vật cản),True,0,39.0,188,2.53560000055586,39.0,21,207
+maze,20,A* replan (không dự đoán),True,0,48.0,4193,40.12549999970361,39.0,15,224
+maze,20,ST-A* (biết quỹ đạo),True,0,39.0,41,1.0701999999582767,39.0,91,131
+maze,20,A* tĩnh (bỏ qua vật cản),False,14,35.0,90,0.6892999990668613,35.0,11,99
+maze,20,A* replan (không dự đoán),False,1,127.0,13156,108.1467000003613,35.0,20,386
+maze,20,ST-A* (biết quỹ đạo),True,0,50.0,469,4.358400001365226,35.0,153,621
+maze,20,A* tĩnh (bỏ qua vật cản),False,6,60.0,274,1.9892999989679083,60.0,17,289
+maze,20,A* replan (không dự đoán),False,2,123.0,21871,159.70670000024256,60.0,16,426
+maze,20,ST-A* (biết quỹ đạo),True,0,70.0,494,4.572599998937221,60.0,203,696
+maze,20,A* tĩnh (bỏ qua vật cản),False,1,65.0,240,1.1631999987002928,65.0,12,247
+maze,20,A* replan (không dự đoán),False,0,,26620,159.71140000328887,65.0,15,197
+maze,20,ST-A* (biết quỹ đạo),True,0,75.0,585,3.411900001083268,65.0,214,798
+maze,20,A* tĩnh (bỏ qua vật cản),False,7,37.0,206,1.6065000017988496,37.0,18,219
+maze,20,A* replan (không dự đoán),False,1,92.0,13738,86.82520000002114,37.0,15,384
+maze,20,ST-A* (biết quỹ đạo),True,0,39.0,55,0.6252999992284458,37.0,76,130
+maze,20,A* tĩnh (bỏ qua vật cản),False,3,42.0,227,1.148200000898214,42.0,19,245
+maze,20,A* replan (không dự đoán),True,0,50.0,5149,39.920299997902475,42.0,15,309
+maze,20,ST-A* (biết quỹ đạo),True,0,48.0,398,2.5348999988636933,42.0,270,667
+maze,20,A* tĩnh (bỏ qua vật cản),False,4,45.0,325,2.5632999968365766,45.0,19,337
+maze,20,A* replan (không dự đoán),False,0,,54960,359.68380000122124,45.0,19,372
+maze,20,ST-A* (biết quỹ đạo),True,0,50.0,264,2.6734999992186204,45.0,166,429
+maze,20,A* tĩnh (bỏ qua vật cản),False,10,48.0,204,1.9370999980310444,48.0,20,219
+maze,20,A* replan (không dự đoán),False,3,140.0,12220,73.25270000001183,48.0,15,235
+maze,20,ST-A* (biết quỹ đạo),True,0,59.0,440,4.046999998536194,48.0,165,604
+maze,20,A* tĩnh (bỏ qua vật cản),False,6,60.0,263,1.2033999992127065,60.0,20,281
+maze,20,A* replan (không dự đoán),True,0,73.0,9938,75.79039999836823,60.0,22,333
+maze,20,ST-A* (biết quỹ đạo),True,0,68.0,326,2.068200003122911,60.0,249,574
+maze,20,A* tĩnh (bỏ qua vật cản),False,2,33.0,155,1.0187999978370499,33.0,17,170
+maze,20,A* replan (không dự đoán),False,1,43.0,3181,19.933300001866883,33.0,22,211
+maze,20,ST-A* (biết quỹ đạo),True,0,43.0,331,3.277600000728853,33.0,178,508
+maze,20,A* tĩnh (bỏ qua vật cản),False,1,53.0,280,1.426700000592973,53.0,20,290
+maze,20,A* replan (không dự đoán),False,0,,39315,240.4110000024957,53.0,13,425
+maze,20,ST-A* (biết quỹ đạo),True,0,63.0,987,8.794399996986613,53.0,319,1305
+maze,20,A* tĩnh (bỏ qua vật cản),False,2,40.0,113,0.8081000014499296,40.0,13,125
+maze,20,A* replan (không dự đoán),False,0,,43426,284.27949999968405,40.0,12,349
+maze,20,ST-A* (biết quỹ đạo),True,0,45.0,205,1.7963999998755753,40.0,97,301
+maze,20,A* tĩnh (bỏ qua vật cản),False,2,40.0,99,0.5084000003989786,40.0,12,106
+maze,20,A* replan (không dự đoán),False,4,,24001,153.67870000045514,40.0,18,436
+maze,20,ST-A* (biết quỹ đạo),True,0,41.0,61,0.8226999998441897,40.0,124,184
+maze,20,A* tĩnh (bỏ qua vật cản),False,1,40.0,238,1.6676999985065777,40.0,23,257
+maze,20,A* replan (không dự đoán),True,0,80.0,10888,79.0564999988419,40.0,15,363
+maze,20,ST-A* (biết quỹ đạo),True,0,55.0,892,6.351399999402929,40.0,220,1111
+maze,20,A* tĩnh (bỏ qua vật cản),False,5,71.0,322,1.880299998447299,71.0,15,330
+maze,20,A* replan (không dự đoán),False,10,,30558,205.0126999965869,71.0,15,338
+maze,20,ST-A* (biết quỹ đạo),True,0,78.0,445,4.284700000425801,71.0,241,685
+maze,20,A* tĩnh (bỏ qua vật cản),False,2,45.0,147,1.0832000007212628,45.0,9,154
+maze,20,A* replan (không dự đoán),False,1,150.0,18150,126.30070000159321,45.0,17,385
+maze,20,ST-A* (biết quỹ đạo),True,0,60.0,300,2.4731999983487185,45.0,115,414
+maze,20,A* tĩnh (bỏ qua vật cản),False,3,65.0,340,2.8447000004234724,65.0,13,346
+maze,20,A* replan (không dự đoán),False,0,,36964,259.4527000001108,65.0,9,238
+maze,20,ST-A* (biết quỹ đạo),True,0,77.0,892,8.341800003108801,65.0,402,1293
+maze,20,A* tĩnh (bỏ qua vật cản),False,2,29.0,84,0.7492000004276633,29.0,13,96
+maze,20,A* replan (không dự đoán),True,0,74.0,7199,51.55849999937345,29.0,12,190
+maze,20,ST-A* (biết quỹ đạo),True,0,37.0,83,0.989200001640711,29.0,71,153
+maze,20,A* tĩnh (bỏ qua vật cản),False,9,50.0,246,2.676600000995677,50.0,16,259
+maze,20,A* replan (không dự đoán),True,0,59.0,5637,45.82279999885941,50.0,18,432
+maze,20,ST-A* (biết quỹ đạo),True,0,54.0,132,1.5103000005183276,50.0,166,297
+maze,20,A* tĩnh (bỏ qua vật cản),False,12,53.0,307,2.6240000006509945,53.0,26,328
+maze,20,A* replan (không dự đoán),False,3,86.0,5330,44.504900000902126,53.0,18,287
+maze,20,ST-A* (biết quỹ đạo),True,0,62.0,212,1.3020000005781185,53.0,150,361
+maze,20,A* tĩnh (bỏ qua vật cản),True,0,43.0,193,1.5987000006134622,43.0,15,206
+maze,20,A* replan (không dự đoán),True,0,43.0,2223,29.139700000087032,43.0,12,121
+maze,20,ST-A* (biết quỹ đạo),True,0,43.0,44,2.1104000006744172,43.0,96,139

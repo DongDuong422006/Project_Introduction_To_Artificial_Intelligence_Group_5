@@ -22,6 +22,7 @@ class AStarLazyAgent:
         self.belief, self.goal = belief, goal
         self.path, self.i = [], 0
         self.replans, self.expansions, self.plan_time = 0, 0, 0.0
+        self.max_open, self.max_states = 0, 0
         self._plan(start)
 
     def _plan(self, pos):
@@ -30,6 +31,10 @@ class AStarLazyAgent:
         self.plan_time += time.perf_counter() - t0
         self.replans += 1
         self.expansions += res.expansions
+        if res.max_open > self.max_open:
+            self.max_open = res.max_open
+        if res.states_stored > self.max_states:
+            self.max_states = res.states_stored
         self.path, self.i = res.path, 0
 
     def decide(self, pos, changed):
@@ -50,7 +55,15 @@ class AStarLazyAgent:
 class AStarEveryAgent(AStarLazyAgent):
     name = "A* replan (mỗi tick)"
 
+    def __init__(self, belief, start, goal):
+        super().__init__(belief, start, goal)
+        self._initial_ready = True
+
     def decide(self, pos, changed):
+        if self._initial_ready and not changed:
+            self._initial_ready = False
+            return self.path[1] if len(self.path) >= 2 else None
+        self._initial_ready = False
         self._plan(pos)
         return self.path[1] if len(self.path) >= 2 else None
 
@@ -64,6 +77,8 @@ class DStarLiteAgent:
         self.d = DStarLite(belief, start, goal)
         self.plan_time = time.perf_counter() - t0
         self.expansions = self.d.expansions
+        self.max_open = self.d.max_open
+        self.max_states = self.d.max_states
         self.replans = 1
 
     def decide(self, pos, changed):
@@ -73,6 +88,8 @@ class DStarLiteAgent:
             self.d.cells_changed(changed)
             self.replans += 1
         self.expansions = self.d.expansions
+        self.max_open = self.d.max_open
+        self.max_states = self.d.max_states
         self.plan_time += time.perf_counter() - t0
         return self.d.next_step()
 
@@ -117,7 +134,8 @@ def run_episode(walls, start, goal, agent_key, seed, n_movers=10, popup_rate=0.3
         t += 1
     out = dict(success=pos == goal, ticks=t, moves=moves, waits=waits, cost=cost,
                replans=agent.replans, expansions=agent.expansions,
-               plan_time=agent.plan_time)
+               plan_time=agent.plan_time, max_open=agent.max_open,
+               max_states=agent.max_states)
     if record:
         snaps.append((pos, set(env.dyn), set(seen)))   # khung cuối: trạng thái sau tick cuối
         out["traj"], out["snaps"], out["stats"] = traj, snaps, stats

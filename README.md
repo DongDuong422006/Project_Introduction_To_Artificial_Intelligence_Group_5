@@ -138,13 +138,13 @@ Engine không phụ thuộc vào notebook, giao diện web hay các thư viện 
 
 ### Mức 1 — Bản đồ ngẫu nhiên, mật độ vật cản 20%
 
-| Thuật toán | Nút mở rộng TB | Chi phí vượt tối ưu TB |
-|---|---:|---:|
-| Dijkstra | 2.357,32 | 0% |
-| A* Octile | 338,42 | 0% |
-| A* Manhattan | 128,80 | 2,86% |
-| Weighted A* (w = 1,5) | 64,84 | 3,59% |
-| Greedy | 57,46 | 7,76% |
+| Thuật toán | Nút mở rộng TB | Chi phí vượt tối ưu TB | OPEN đỉnh TB | Trạng thái lưu TB |
+|---|---:|---:|---:|---:|
+| Dijkstra | 2.357,32 | 0% | 100,28 | 2.415,92 |
+| A* Octile | 338,42 | 0% | 165,94 | 429,20 |
+| A* Manhattan | 128,80 | 2,86% | 113,72 | 200,94 |
+| Weighted A* (w = 1,5) | 64,84 | 3,59% | 92,44 | 152,56 |
+| Greedy | 57,46 | 7,76% | 91,54 | 147,66 |
 
 A* Octile giảm khoảng **85,6% số nút mở rộng** so với Dijkstra trong tập ca này, đồng thời giữ nguyên chi phí tối ưu. Nguồn: [level1_summary.csv](results/level1_summary.csv).
 
@@ -154,13 +154,13 @@ A* Octile giảm khoảng **85,6% số nút mở rộng** so với Dijkstra tron
 
 Tổng hợp 300 lượt cho mỗi tác tử trên các cấu hình thực nghiệm đã công bố:
 
-| Tác tử | Tỷ lệ đến đích | Nút mở rộng TB | Thời gian lập kế hoạch TB |
-|---|---:|---:|---:|
-| A* Lazy | 98,67% | 1.970 | 14,01 ms |
-| A* Every Tick | 99,33% | 13.937 | 100,30 ms |
-| D* Lite | 99,33% | 815 | 42,08 ms |
+| Tác tử | Tỷ lệ đến đích | Nút mở rộng TB | Thời gian lập kế hoạch TB | OPEN đỉnh TB | Trạng thái lưu TB |
+|---|---:|---:|---:|---:|---:|
+| A* Lazy | 98,67% | 1.970 | 17,06 ms | 131,27 | 464,27 |
+| A* Every Tick | 99,33% | 13.579 | 119,18 ms | 135,05 | 474,55 |
+| D* Lite | 99,33% | 814 | 59,64 ms | 106,89 | 610,59 |
 
-D* Lite giảm công sức tìm kiếm nhưng không luôn nhanh hơn A* Lazy do chi phí quản lý trạng thái tăng dần. Nguồn: [level3_raw.csv](results/level3_raw.csv). Thời gian phụ thuộc máy và cấu hình chạy.
+D* Lite giảm công sức tìm kiếm nhưng không luôn nhanh hơn A* Lazy do chi phí quản lý trạng thái tăng dần. Nguồn: [level3_raw.csv](results/level3_raw.csv). Chỉ số bộ nhớ đỉnh (`max_open`, `states_stored`/`max_states`) cũng đã được ghi đầy đủ trong cả 4 bộ CSV dưới `results/`. Thời gian phụ thuộc máy và cấu hình chạy.
 
 <p align="center"><img src="figures/fig6_level3.png" alt="Kết quả thực nghiệm tác tử ở mức 3" width="850"></p>
 

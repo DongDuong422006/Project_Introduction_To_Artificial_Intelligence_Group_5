@@ -24,6 +24,7 @@ import math
 import time
 
 from .astar import dijkstra_map, astar, SearchResult
+from .grid import Grid
 
 
 class PatrolObstacle:
@@ -80,7 +81,7 @@ def make_patrols(grid, rng, n, length=(4, 9), avoid=()):
         if any(grid.b[u] for u in ids):
             continue
         o = PatrolObstacle(ids, phase=rng.randrange(2 * (L - 1)))
-        if any(o.pos(0) in avoid for _ in [0]):
+        if o.pos(0) in avoid:
             continue
         obs.append(o)
     return obs
@@ -92,17 +93,23 @@ def st_astar(grid, start, goal, schedule, h_map=None, t_max=None):
     t0 = time.perf_counter()
     T = schedule.T if t_max is None else min(t_max, schedule.T)
     if not (0 <= start < grid.n and 0 <= goal < grid.n) or grid.b[start] or grid.b[goal] or start in schedule.occ[0]:
-        return SearchResult([], math.inf, 0, 0, time.perf_counter() - t0)
+        return SearchResult([], math.inf, 0, 0, time.perf_counter() - t0, max_open=0, states_stored=0)
     if h_map is None:
-        h_map = dijkstra_map(grid, goal)
+        if grid.diagonal and grid.diag_cost != 1.0:
+            h_grid = Grid(grid.h, grid.w, grid.b, diagonal=grid.diagonal, diag_cost=1.0)
+            h_map = dijkstra_map(h_grid, goal)
+        else:
+            h_map = dijkstra_map(grid, goal)
     if h_map[start] > T:
-        return SearchResult([], math.inf, 0, 0, time.perf_counter() - t0)
+        return SearchResult([], math.inf, 0, 0, time.perf_counter() - t0, max_open=0, states_stored=0)
     s0 = (start, 0)
     parent = {s0: None}
-    open_list = [(h_map[start], 0, start)]
-    expansions, generated = 0, 1
+    h0 = h_map[start]
+    # (f, h, t, u): hoà f thì ưu tiên h nhỏ hơn (gần đích hơn) -> ít nút mở rộng hơn
+    open_list = [(h0, h0, 0, start)]
+    expansions, generated, max_open = 0, 1, 1
     while open_list:
-        f, t, u = heapq.heappop(open_list)
+        f, hu, t, u = heapq.heappop(open_list)
         expansions += 1
         if u == goal:
             path, st = [], (u, t)
@@ -111,7 +118,8 @@ def st_astar(grid, start, goal, schedule, h_map=None, t_max=None):
                 st = parent[st]
             path.reverse()
             return SearchResult(path, float(t), expansions, generated,
-                                time.perf_counter() - t0)
+                                time.perf_counter() - t0,
+                                max_open=max_open, states_stored=len(parent))
         if t >= T:
             continue
         # hành động chờ + các hướng đi
@@ -119,12 +127,16 @@ def st_astar(grid, start, goal, schedule, h_map=None, t_max=None):
         for v in cand:
             if (v, t + 1) in parent or schedule.collides(u, v, t):
                 continue
-            if t + 1 + h_map[v] > T:
+            hv = h_map[v]
+            if t + 1 + hv > T:
                 continue
             parent[(v, t + 1)] = (u, t)
-            heapq.heappush(open_list, (t + 1 + h_map[v], t + 1, v))
+            heapq.heappush(open_list, (t + 1 + hv, hv, t + 1, v))
+            if len(open_list) > max_open:
+                max_open = len(open_list)
             generated += 1
-    return SearchResult([], math.inf, expansions, generated, time.perf_counter() - t0)
+    return SearchResult([], math.inf, expansions, generated, time.perf_counter() - t0,
+                        max_open=max_open, states_stored=len(parent))
 
 
 # --------------------------------------------------------------------------
@@ -153,6 +165,7 @@ def baseline_reactive_astar(grid, start, goal, schedule, max_ticks=None):
     T = schedule.T if max_ticks is None else min(max_ticks, schedule.T)
     snap = grid.copy()
     u, t, col, exp, plans = start, 0, 0, 0, 0
+    max_open, max_states = 0, 0
     path = [u]
     while u != goal and t < T:
         for c in schedule.occ[t]:
@@ -163,6 +176,10 @@ def baseline_reactive_astar(grid, start, goal, schedule, max_ticks=None):
         plans += 1
         if res is not None:
             exp += res.expansions
+            if res.max_open > max_open:
+                max_open = res.max_open
+            if res.states_stored > max_states:
+                max_states = res.states_stored
         if res is None or not res.found or len(res.path) < 2:
             v = u            # không có đường -> chờ
         else:
@@ -173,6 +190,6 @@ def baseline_reactive_astar(grid, start, goal, schedule, max_ticks=None):
         path.append(u)
     ok = (u == goal)
     res = SearchResult(path if ok else [], float(t) if ok else math.inf, exp, plans,
-                       time.perf_counter() - t0)
+                       time.perf_counter() - t0, max_open=max_open, states_stored=max_states)
     res.trajectory = path        # quỹ đạo đã đi, kể cả khi không tới đích (để phát lại trên web)
     return res, col

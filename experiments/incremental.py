@@ -26,6 +26,8 @@ def incremental(quick, hook=None):
                 prev = []
                 tot = dict(astar=0, lpa=0, dsl=0)
                 tms = dict(astar=0.0, lpa=0.0, dsl=0.0)
+                mopen = dict(astar=0, lpa=0, dsl=0)
+                mstates = dict(astar=0, lpa=0, dsl=0)
                 nb = 0
                 for _ in range(n_batches):
                     for attempt in range(20):
@@ -63,6 +65,10 @@ def incremental(quick, hook=None):
                     assert abs(cost_l - ref.cost) < 1e-6 and abs(dsl.cost_to_go() - ref.cost) < 1e-6
                     tot["astar"] += ref.expansions; tot["lpa"] += e_l; tot["dsl"] += e_d
                     tms["astar"] += ref.time; tms["lpa"] += tl; tms["dsl"] += td
+                    if ref.max_open > mopen["astar"]: mopen["astar"] = ref.max_open
+                    if ref.states_stored > mstates["astar"]: mstates["astar"] = ref.states_stored
+                    mopen["lpa"] = lpa.max_open; mstates["lpa"] = lpa.max_states
+                    mopen["dsl"] = dsl.max_open; mstates["dsl"] = dsl.max_states
                     if hook:
                         hook('batch', dict(idx=nb, prev=list(prev), new=list(new), ref=ref, cost=ref.cost,
                                            lpa_trace=list(lpa.trace), lpa_path=p_l,
@@ -75,7 +81,7 @@ def incremental(quick, hook=None):
                 for key, name in [("astar", "A* tính lại"), ("lpa", "LPA*"), ("dsl", "D* Lite")]:
                     rows.append(dict(map=kind, region=region, k=k, algo=name,
                                      exp_per_update=tot[key] / nb, ms_per_update=tms[key] / nb * 1000,
-                                     batches=nb))
+                                     batches=nb, max_open=mopen[key], max_states=mstates[key]))
     df = pd.DataFrame(rows)
     if not hook:          # chế độ hook (xuất web) không ghi đè CSV vì thời gian bị ảnh hưởng bởi việc ghi vết
         df.to_csv(f"{OUT}/incremental.csv", index=False)

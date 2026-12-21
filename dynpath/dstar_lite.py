@@ -25,6 +25,10 @@ INF = math.inf
 EPS = 1e-9
 
 
+def _val_eq(a, b):
+    return a == b or (not math.isinf(a) and not math.isinf(b) and abs(a - b) <= EPS)
+
+
 def key_less(a, b):
     """So sánh khoá từ điển CÓ DUNG SAI. Khoá của nút trên đường tối ưu thường HOÀ với
     khoá của đích ở thành phần thứ nhất (h chính xác dọc đường); sai số số thực ~1e-15
@@ -47,6 +51,8 @@ class DStarLite:
         self.g, self.rhs = {}, {goal: 0.0}
         self.U, self.inq = [], {}
         self.expansions = 0
+        self.max_open = 0
+        self.max_states = 0
         self.trace = None          # nếu là list: ghi lại các nút được mở rộng (để phát lại trên web)
         self._insert(goal, self._key(goal))
         self.compute_shortest_path()      # lần lập kế hoạch đầu tiên
@@ -58,6 +64,8 @@ class DStarLite:
 
     def _insert(self, u, k):
         self.inq[u] = k
+        if len(self.inq) > self.max_open:
+            self.max_open = len(self.inq)
         heapq.heappush(self.U, (k[0], k[1], u))
 
     def _top_key(self):
@@ -80,21 +88,21 @@ class DStarLite:
                     best = val
             self.rhs[u] = best
         self.inq.pop(u, None)
-        if self.g.get(u, INF) != self.rhs.get(u, INF):
+        if not _val_eq(self.g.get(u, INF), self.rhs.get(u, INF)):
             self._insert(u, self._key(u))
 
     def compute_shortest_path(self):
         g, rhs, s = self.g, self.rhs, self.s_start
         while True:
             top = self._top_key()
-            if not (key_less(top, self._key(s)) or rhs.get(s, INF) != g.get(s, INF)):
+            if not self.U or not (key_less(top, self._key(s)) or not _val_eq(rhs.get(s, INF), g.get(s, INF))):
                 break
             k_old = top
             u = self._pop()
             k_new = self._key(u)
             if key_less(k_old, k_new):                       # khoá đã cũ vì km tăng -> đẩy lại
                 self._insert(u, k_new)
-            elif g.get(u, INF) > rhs.get(u, INF):   # quá nhất quán
+            elif g.get(u, INF) > rhs.get(u, INF) + EPS:   # quá nhất quán
                 self.expansions += 1
                 if self.trace is not None:
                     self.trace.append(u)
@@ -109,6 +117,17 @@ class DStarLite:
                 self.update_vertex(u)
                 for v, _ in self.grid.neighbors(u):
                     self.update_vertex(v)
+        states = len(self.g.keys() | self.rhs.keys())
+        if states > self.max_states:
+            self.max_states = states
+
+    def memory_stats(self):
+        return {
+            "max_open": self.max_open,
+            "max_states": self.max_states,
+            "open_now": len(self.inq),
+            "states_now": len(self.g.keys() | self.rhs.keys()),
+        }
 
     # --- giao diện cho robot ---
     def move_to(self, pos):

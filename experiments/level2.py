@@ -30,14 +30,17 @@ def level2(quick):
                 rr, col_r = baseline_reactive_astar(g, s, t, sch)
                 rows.append(dict(map=kind, n_obs=n_obs, algo="A* tĩnh (bỏ qua vật cản)",
                                  ok=col_a == 0, collisions=col_a, time_steps=a.cost,
-                                 expansions=a.expansions, ms=a.time * 1000, lb=lb))
+                                 expansions=a.expansions, ms=a.time * 1000, lb=lb,
+                                 max_open=a.max_open, states_stored=a.states_stored))
                 rows.append(dict(map=kind, n_obs=n_obs, algo="A* replan (không dự đoán)",
                                  ok=(rr.found and col_r == 0), collisions=col_r,
                                  time_steps=rr.cost if rr.found else math.nan,
-                                 expansions=rr.expansions, ms=rr.time * 1000, lb=lb))
+                                 expansions=rr.expansions, ms=rr.time * 1000, lb=lb,
+                                 max_open=rr.max_open, states_stored=rr.states_stored))
                 rows.append(dict(map=kind, n_obs=n_obs, algo="ST-A* (biết quỹ đạo)",
                                  ok=True, collisions=0, time_steps=st.cost,
-                                 expansions=st.expansions, ms=st.time * 1000, lb=lb))
+                                 expansions=st.expansions, ms=st.time * 1000, lb=lb,
+                                 max_open=st.max_open, states_stored=st.states_stored))
     df = pd.DataFrame(rows)
     df.to_csv(f"{OUT}/level2_raw.csv", index=False)
     print("== MỨC 2 xong:", len(df), "dòng")

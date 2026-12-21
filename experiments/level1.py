@@ -33,12 +33,14 @@ def level1(quick, movingai=None):
                 r = fn(g, s, t)
                 rows.append(dict(map=kind, algo=name, expansions=r.expansions,
                                  cost=r.cost, opt=opt, ratio=r.cost / opt if opt else 1.0,
-                                 ms=r.time * 1000))
+                                 ms=r.time * 1000, max_open=r.max_open,
+                                 states_stored=r.states_stored))
     df = pd.DataFrame(rows)
     df.to_csv(f"{OUT}/level1_raw.csv", index=False)
     summ = df.groupby(["map", "algo"], sort=False).agg(
         expansions=("expansions", "mean"), ratio=("ratio", "mean"),
-        ratio_max=("ratio", "max"), ms=("ms", "mean")).reset_index()
+        ratio_max=("ratio", "max"), ms=("ms", "mean"),
+        max_open=("max_open", "mean"), states_stored=("states_stored", "mean")).reset_index()
     summ.to_csv(f"{OUT}/level1_summary.csv", index=False)
     print("== MỨC 1 xong:", len(df), "dòng")
     return df

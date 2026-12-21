@@ -30,6 +30,10 @@ INF = math.inf
 EPS = 1e-9
 
 
+def _val_eq(a, b):
+    return a == b or (not math.isinf(a) and not math.isinf(b) and abs(a - b) <= EPS)
+
+
 def key_less(a, b):
     """So sánh khoá từ điển CÓ DUNG SAI. Khoá của nút trên đường tối ưu thường HOÀ với
     khoá của đích ở thành phần thứ nhất (h chính xác dọc đường); sai số số thực ~1e-15
@@ -49,6 +53,8 @@ class LPAStar:
         self.g, self.rhs = {}, {start: 0.0}
         self.U, self.inq = [], {}
         self.expansions = 0
+        self.max_open = 0
+        self.max_states = 0
         self.trace = None          # nếu là list: ghi lại các nút được mở rộng (để phát lại trên web)
         self._insert(start, self._key(start))
 
@@ -60,6 +66,8 @@ class LPAStar:
 
     def _insert(self, u, k):
         self.inq[u] = k
+        if len(self.inq) > self.max_open:
+            self.max_open = len(self.inq)
         heapq.heappush(self.U, (k[0], k[1], u))
 
     def _top_key(self):
@@ -83,7 +91,7 @@ class LPAStar:
                     best = gv
             self.rhs[u] = best
         self.inq.pop(u, None)
-        if self.g.get(u, INF) != self.rhs.get(u, INF):
+        if not _val_eq(self.g.get(u, INF), self.rhs.get(u, INF)):
             self._insert(u, self._key(u))
 
     def compute_shortest_path(self):
@@ -91,13 +99,13 @@ class LPAStar:
         goal = self.goal
         while True:
             top = self._top_key()
-            if not (key_less(top, self._key(goal)) or rhs.get(goal, INF) != g.get(goal, INF)):
+            if not self.U or not (key_less(top, self._key(goal)) or not _val_eq(rhs.get(goal, INF), g.get(goal, INF))):
                 break
             u = self._pop()
             self.expansions += 1
             if self.trace is not None:
                 self.trace.append(u)
-            if g.get(u, INF) > rhs.get(u, INF):      # quá nhất quán -> hạ g xuống rhs
+            if g.get(u, INF) > rhs.get(u, INF) + EPS:      # quá nhất quán -> hạ g xuống rhs
                 g[u] = rhs[u]
                 for v, _ in self.grid.neighbors(u):
                     self.update_vertex(v)
@@ -106,6 +114,17 @@ class LPAStar:
                 self.update_vertex(u)
                 for v, _ in self.grid.neighbors(u):
                     self.update_vertex(v)
+        states = len(self.g.keys() | self.rhs.keys())
+        if states > self.max_states:
+            self.max_states = states
+
+    def memory_stats(self):
+        return {
+            "max_open": self.max_open,
+            "max_states": self.max_states,
+            "open_now": len(self.inq),
+            "states_now": len(self.g.keys() | self.rhs.keys()),
+        }
 
     # --- giao diện cho môi trường động ---
     def cells_changed(self, cells):
